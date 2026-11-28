@@ -1,4 +1,18 @@
 <!-- run -->
+# Assistant 2026-11-28 16:30 UTC
+
+**press.autos**: 14 pending engine drafts
+- FIA studies DRS return with push‑to‑pass for new 2.1‑L V8 power units: SEO 25/100
+- Marco Bezzecchi takes pole at Valencia MotoGP, beats Marc Marquez by 0.5s: SEO 25/100
+- Volvo EX60 electric SUV unveiled on 50th anniversary of Elbil: SEO 67/100
+- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
+**press.autos India**: 7 pending engine drafts
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
+
+Drafts checked this run: 6.
+
+<!-- run -->
 # Assistant 2026-11-28 15:30 UTC
 
 **press.autos**: 14 pending engine drafts
