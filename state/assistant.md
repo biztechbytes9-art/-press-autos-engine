@@ -1,4 +1,22 @@
 <!-- run -->
+# Assistant 2026-11-28 22:27 UTC
+
+**press.autos**: 8 pending engine drafts
+- Williams cost cap breach of £627,000 confirmed: SEO 58/100
+- Bajaj Pulsar leads 150‑200 cc segment with 65,292 units in Oct 2026: SEO 17/100
+- Hankook eyes F1 tyre supply contract as Pirelli’s reign continues: SEO 25/100
+- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
+- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
+**press.autos India**: 7 pending engine drafts
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
+
+Drafts checked this run: 10.
+
+<!-- run -->
 # Assistant 2026-11-28 21:28 UTC
 
 **press.autos**: 8 pending engine drafts
