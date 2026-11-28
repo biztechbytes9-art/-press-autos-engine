@@ -1,4 +1,14 @@
 <!-- run -->
+# Assistant 2026-11-28 19:38 UTC
+
+**press.autos**: 8 pending engine drafts
+- Volkswagen Golf GTI 1976 limited edition unveiled with 325 hp: SEO 75/100
+- Volkswagen ID. Cross R-Line adds GTI‑matching 223 hp power: SEO 42/100
+**press.autos India**: 7 pending engine drafts
+
+Drafts checked this run: 2.
+
+<!-- run -->
 # Assistant 2026-11-28 18:27 UTC
 
 **press.autos**: 8 pending engine drafts
