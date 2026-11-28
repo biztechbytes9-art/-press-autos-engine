@@ -1,4 +1,15 @@
 <!-- run -->
+# Assistant 2026-11-28 20:32 UTC
+
+**press.autos**: 8 pending engine drafts
+- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
+**press.autos India**: 7 pending engine drafts
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
+
+Drafts checked this run: 3.
+
+<!-- run -->
 # Assistant 2026-11-28 19:38 UTC
 
 **press.autos**: 8 pending engine drafts
