@@ -1,4 +1,18 @@
 <!-- run -->
+# Assistant 2026-11-28 18:27 UTC
+
+**press.autos**: 8 pending engine drafts
+- Williams cost cap breach of £627,000 confirmed: SEO 58/100
+- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
+- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
+**press.autos India**: 7 pending engine drafts
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
+
+Drafts checked this run: 6.
+
+<!-- run -->
 # Assistant 2026-11-28 17:30 UTC
 
 **press.autos**: 8 pending engine drafts
