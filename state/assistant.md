@@ -1,4 +1,24 @@
 <!-- run -->
+# Assistant 2026-11-28 13:52 UTC
+
+**press.autos**: 14 pending engine drafts
+- Volvo EX60 electric SUV unveiled on 50th anniversary of Elbil: SEO 67/100; did: 2 Wikimedia Commons photo(s) added with credits
+- FIA studies DRS return with push‑to‑pass for new 2.1‑L V8 power units: SEO 25/100
+- Marco Bezzecchi takes pole at Valencia MotoGP, beats Marc Marquez by 0.5s: SEO 25/100
+- Williams cost cap breach of £627,000 confirmed: SEO 58/100
+- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
+- Kimi Antonelli tops Qatar GP practice, 0.83s ahead of Verstappen: SEO 25/100
+- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
+- Proton S70 RS launch set for 1 December 2026 at Sepang (Malaysia): SEO 58/100
+- Marc Marquez retirement announced ahead of Valencia Grand Prix: SEO 58/100
+**press.autos India**: 7 pending engine drafts
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
+
+Drafts checked this run: 12.
+
+<!-- run -->
 # Assistant 2026-11-28 12:37 UTC
 
 **press.autos**: 11 pending engine drafts
