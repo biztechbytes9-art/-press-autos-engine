@@ -1,4 +1,15 @@
 <!-- run -->
+# Assistant 2026-11-29 19:39 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 11 pending engine drafts
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+
+Drafts checked this run: 3.
+
+<!-- run -->
 # Assistant 2026-11-29 18:28 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -417,14 +428,4 @@ Drafts checked this run: 4.
 - Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
 
 Drafts checked this run: 9.
-
-<!-- run -->
-# Assistant 2026-11-28 08:38 UTC
-
-**press.autos**: 8 pending engine drafts
-**press.autos India**: 5 pending engine drafts
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
-
-Drafts checked this run: 2.
 
