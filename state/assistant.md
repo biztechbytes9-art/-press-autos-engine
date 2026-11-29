@@ -1,4 +1,21 @@
 <!-- run -->
+# Assistant 2026-11-29 13:53 UTC
+
+**press.autos**: 17 pending engine drafts
+- Manuel Gonzalez clinches 2026 Moto2 championship by 2.5 points: SEO 58/100
+- BYD Whale MPV unveiled with over 900 km electric range: SEO 67/100
+- Leapmotor DX SUV filed in China with up to 734 PS power: SEO 58/100
+- Mexico launches ElectroPyME programme to fund 300 electric freight vehicles: SEO 67/100
+**press.autos India**: 13 pending engine drafts
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
+
+Drafts checked this run: 9.
+
+<!-- run -->
 # Assistant 2026-11-29 12:41 UTC
 
 **press.autos**: 15 pending engine drafts
@@ -402,16 +419,4 @@ Drafts checked this run: 8.
 - Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
 
 Drafts checked this run: 5.
-
-<!-- run -->
-# Assistant 2026-11-28 02:04 UTC
-
-**press.autos**: 6 pending engine drafts
-- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Kimi Antonelli tops Qatar GP practice, 0.83s ahead of Verstappen: SEO 25/100
-**press.autos India**: 2 pending engine drafts
-- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 4.
 
