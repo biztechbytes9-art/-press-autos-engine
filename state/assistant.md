@@ -1,4 +1,13 @@
 <!-- run -->
+# Assistant 2026-11-29 11:38 UTC
+
+**press.autos**: 15 pending engine drafts
+- Leapmotor DX SUV filed in China with up to 734 PS power: SEO 58/100
+**press.autos India**: 12 pending engine drafts
+
+Drafts checked this run: 1.
+
+<!-- run -->
 # Assistant 2026-11-29 10:41 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -396,13 +405,4 @@ Drafts checked this run: 4.
 **press.autos India**: 1 pending engine drafts
 
 Drafts checked this run: 3.
-
-<!-- run -->
-# Assistant 2026-11-27 23:38 UTC
-
-**press.autos**: 4 pending engine drafts
-- Volkswagen ID. Cross R-Line adds GTI‑matching 223 hp power: SEO 42/100
-**press.autos India**: 1 pending engine drafts
-
-Drafts checked this run: 1.
 
