@@ -1,4 +1,24 @@
 <!-- run -->
+# Assistant 2026-11-29 12:41 UTC
+
+**press.autos**: 15 pending engine drafts
+- Leapmotor DX SUV filed in China with up to 734 PS power: SEO 58/100
+- Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China: SEO 75/100
+- Broc Feeney clinches 2026 Supercars championship in Adelaide finale: SEO 25/100
+- Williams cost cap breach of £627,000 confirmed: SEO 58/100
+- Bajaj Pulsar leads 150‑200 cc segment with 65,292 units in Oct 2026: SEO 17/100
+- Hankook eyes F1 tyre supply contract as Pirelli’s reign continues: SEO 25/100
+- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
+- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
+**press.autos India**: 12 pending engine drafts
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+
+Drafts checked this run: 12.
+
+<!-- run -->
 # Assistant 2026-11-29 11:38 UTC
 
 **press.autos**: 15 pending engine drafts
@@ -394,15 +414,4 @@ Drafts checked this run: 5.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-11-28 00:38 UTC
-
-**press.autos**: 4 pending engine drafts
-- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
-- Proton S70 RS launch set for 1 December 2026 at Sepang (Malaysia): SEO 58/100
-- Marc Marquez retirement announced ahead of Valencia Grand Prix: SEO 58/100
-**press.autos India**: 1 pending engine drafts
-
-Drafts checked this run: 3.
 
