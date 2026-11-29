@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-11-29 11:01 UTC
+
+Discovered 107 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Sources not working: RushLane (failed (415)).
+Room left today: press.autos 4, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.61 | ev | CN | press.autos (main) | Leapmotor DX filed in China – five-seat SUV on D19 wheelbase, EREV or EV, up to 734 PS |
+| 0.59 | suvs | CN | press.autos (main) | Jetour R700 debuts in Guangzhou – boxy luxury SUV, softer G700 sibling; Chris Bangle consulted |
+| 0.56 | commercial | CN | press.autos (main) | Nissan NV200 finally facelifted in China – PHEV with 100 km EV range, AWD version with ladder |
+| 0.55 | suvs | CN | press.autos (main) | All-new Chery Tiggo 8 Plus revealed – longer wheelbase than Tiggo 9, 5.1 kWh non-plug-in hybrid |
+
+By site: press.autos (main) 4
+By category: suvs 2, ev 1, commercial 1
+- drafted for **press.autos**: Leapmotor DX SUV filed in China with up to 734 PS power (WordPress ID 4202, 3 review notes)
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-29 09:05 UTC
 
 Discovered 113 recent items, 9 candidate stories above score 0.45.
@@ -844,36 +869,6 @@ By category: ev 3, motorcycles 1, reviews 1
 - drafted for **press.autos**: Xpeng to launch five new EV models and 1 MW charging network in 2027 (WordPress ID 3912, 2 review notes)
 - drafted for **press.autos India**: Hyundai to launch compact electric SUV in India at Rs 10 lakh (India) (WordPress ID 1203, 3 review notes)
 - drafted for **press.autos**: Hyundai Mercury Concept unveiled in China, Ioniq M slated for 2025 (WordPress ID 3914, 3 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-27 01:35 UTC
-
-Discovered 170 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.57 | motorcycles | IN | press.autos India | BMW M 1000 RR India Launch Price Rs 59.90 Lakh – 218 Hp, 300 kmph |
-| 0.51 | ev | global | press.autos (main) | Suzuki Ignis EV Revealed With 310 Km Range, 91 HP Motor |
-| 0.51 | ev | IN | press.autos India | All-New Mahindra BE 07 Electric SUV Arriving Next Year – Key Info |
-| 0.49 | ev | IN | press.autos India | VinFast VF5 Facelift Spied Again Ahead Of India Launch – Interiors Revealed |
-| 0.45 | motorcycles | IN | press.autos India | Bajaj Pulsar 125 Old Model Updated For 2027 – Neon Edition Launched |
-| 0.44 | suvs | IN | press.autos India | JSW Jaecoo J5 Hybrid SUV Spied Undisguised – Debut With Combat On Dec 3? |
-
-By site: press.autos India 5, press.autos (main) 1
-By category: ev 3, motorcycles 2, suvs 1
-- drafted for **press.autos India**: BMW M 1000 RR price announced at Rs 59.90 lakh in India (WordPress ID 1199, 3 review notes)
-- drafted for **press.autos**: Suzuki Ignis EV unveiled with 310 km range and 91 hp motor (WordPress ID 3910, 3 review notes)
-- drafted for **press.autos India**: Mahindra BE 07 electric SUV to launch in India by June 2027 (India) (WordPress ID 1201, 3 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
