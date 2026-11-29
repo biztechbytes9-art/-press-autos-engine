@@ -1,4 +1,36 @@
 <!-- run -->
+# Run 2026-11-29 09:05 UTC
+
+Discovered 113 recent items, 9 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 2 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 6, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | ev | CN | press.autos (main) | Zeekr 8X EV filed in China – pure electric version of PHEV SUV gets 925 PS, 260 km/h top speed |
+| 0.62 | ev | IN | press.autos India | Honda Alpha Electric SUV Teased Again – Illuminated H Logo, LED Light, Big Touchscreen |
+| 0.60 | motorsport | global | press.autos (main) | Supercars Adelaide: Feeney seals title with victory in finale |
+| 0.55 | motorcycles | IN | press.autos India | Bajaj’s Upcoming Adventure And Electric Motorcycles |
+| 0.58 | motorsport | global | press.autos (main) | 2026 F1 Qatar Grand Prix starting grid |
+| 0.53 | motorsport | global | press.autos (main) | Marc Marquez ahead of MotoGP farewell: ‘Emotions making it difficult to perform’ |
+| 0.53 | motorsport | global | press.autos (main) | Alex Marquez to miss Valencia GP due to severe bronchospasm |
+
+By site: press.autos (main) 5, press.autos India 2
+By category: motorsport 4, ev 2, motorcycles 1
+- drafted for **press.autos**: Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China (WordPress ID 4197, 4 review notes)
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Teased Again – Illuminated H Logo, LED Light, Big Touchscreen
+- drafted for **press.autos**: Broc Feeney clinches 2026 Supercars championship in Adelaide finale (WordPress ID 4199, 2 review notes)
+- drafted for **press.autos India**: Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price (WordPress ID 1316, 4 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-29 07:28 UTC
 
 Discovered 114 recent items, 7 candidate stories above score 0.45.
@@ -846,14 +878,4 @@ By category: ev 3, motorcycles 2, suvs 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-26 23:08 UTC
-
-Discovered 183 recent items, 12 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
