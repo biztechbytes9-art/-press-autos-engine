@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-11-29 07:59 UTC
+
+**press.autos**: 12 pending engine drafts
+- Carro Auction to run twice‑weekly online auctions from December 2026: SEO 17/100
+- Schwinn Hurricane e-bike launched with 500 W motor and 40‑mile range: SEO 50/100
+- Mexico launches ElectroPyME programme to fund 300 electric freight vehicles: SEO 67/100
+- Williams cost cap breach of £627,000 confirmed: SEO 58/100
+- Bajaj Pulsar leads 150‑200 cc segment with 65,292 units in Oct 2026: SEO 17/100
+- Hankook eyes F1 tyre supply contract as Pirelli’s reign continues: SEO 25/100
+- Volkswagen Golf GTI 1976 limited edition unveiled with 325 hp: SEO 75/100
+- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
+- Volkswagen ID. Cross R-Line adds GTI‑matching 223 hp power: SEO 42/100
+- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
+**press.autos India**: 11 pending engine drafts
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-11-29 06:39 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -361,12 +384,4 @@ Drafts checked this run: 0.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
 
 Drafts checked this run: 1.
-
-<!-- run -->
-# Assistant 2026-11-27 20:41 UTC
-
-**press.autos**: 4 pending engine drafts
-**press.autos India**: 1 pending engine drafts
-
-Drafts checked this run: 0.
 
