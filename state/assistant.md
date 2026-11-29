@@ -1,4 +1,16 @@
 <!-- run -->
+# Assistant 2026-11-29 16:29 UTC
+
+**press.autos**: 18 pending engine drafts
+- MotoGP Valencia Grand Prix 2026: Raul Fernandez wins, Marc Marquez retires: SEO 58/100
+- BYD Whale MPV unveiled with over 900 km electric range: SEO 67/100
+- Manuel Gonzalez clinches 2026 Moto2 championship by 2.5 points: SEO 58/100
+**press.autos India**: 13 pending engine drafts
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+
+Drafts checked this run: 4.
+
+<!-- run -->
 # Assistant 2026-11-29 15:28 UTC
 
 **press.autos**: 18 pending engine drafts
@@ -412,20 +424,4 @@ Drafts checked this run: 4.
 - Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
 
 Drafts checked this run: 3.
-
-<!-- run -->
-# Assistant 2026-11-28 04:45 UTC
-
-**press.autos**: 7 pending engine drafts
-- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
-- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
-- Kimi Antonelli tops Qatar GP practice, 0.83s ahead of Verstappen: SEO 25/100
-- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
-- Proton S70 RS launch set for 1 December 2026 at Sepang (Malaysia): SEO 58/100
-- Marc Marquez retirement announced ahead of Valencia Grand Prix: SEO 58/100
-**press.autos India**: 3 pending engine drafts
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
-
-Drafts checked this run: 8.
 
