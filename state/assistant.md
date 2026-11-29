@@ -1,4 +1,19 @@
 <!-- run -->
+# Assistant 2026-11-29 17:29 UTC
+
+**press.autos**: 9 pending engine drafts
+- MotoGP Valencia Grand Prix 2026: Raul Fernandez wins, Marc Marquez retires: SEO 58/100
+- Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China: SEO 75/100
+- Broc Feeney clinches 2026 Supercars championship in Adelaide finale: SEO 25/100
+**press.autos India**: 13 pending engine drafts
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+
+Drafts checked this run: 7.
+
+<!-- run -->
 # Assistant 2026-11-29 16:29 UTC
 
 **press.autos**: 18 pending engine drafts
@@ -413,15 +428,4 @@ Drafts checked this run: 2.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-11-28 05:44 UTC
-
-**press.autos**: 8 pending engine drafts
-- Volkswagen Golf GTI 1976 limited edition unveiled with 325 hp: SEO 75/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Volkswagen ID. Cross R-Line adds GTI‑matching 223 hp power: SEO 42/100
-**press.autos India**: 4 pending engine drafts
-- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
-
-Drafts checked this run: 3.
 
