@@ -1,4 +1,26 @@
 <!-- run -->
+# Assistant 2026-11-29 15:28 UTC
+
+**press.autos**: 18 pending engine drafts
+- MotoGP Valencia Grand Prix 2026: Raul Fernandez wins, Marc Marquez retires: SEO 58/100
+- BYD Whale MPV unveiled with over 900 km electric range: SEO 67/100
+- Manuel Gonzalez clinches 2026 Moto2 championship by 2.5 points: SEO 58/100
+- Schwinn Hurricane e-bike launched with 500 W motor and 40‑mile range: SEO 50/100
+- Carro Auction to run twice‑weekly online auctions from December 2026: SEO 17/100
+- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
+- Volkswagen Golf GTI 1976 limited edition unveiled with 325 hp: SEO 75/100
+- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
+- Volkswagen ID. Cross R-Line adds GTI‑matching 223 hp power: SEO 42/100
+**press.autos India**: 13 pending engine drafts
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
+
+Drafts checked this run: 14.
+
+<!-- run -->
 # Assistant 2026-11-29 13:53 UTC
 
 **press.autos**: 17 pending engine drafts
@@ -406,17 +428,4 @@ Drafts checked this run: 3.
 - Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
 
 Drafts checked this run: 8.
-
-<!-- run -->
-# Assistant 2026-11-28 03:40 UTC
-
-**press.autos**: 7 pending engine drafts
-- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100; did: 1 Wikimedia Commons photo(s) added with credits
-- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
-- Kimi Antonelli tops Qatar GP practice, 0.83s ahead of Verstappen: SEO 25/100
-**press.autos India**: 3 pending engine drafts
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
-
-Drafts checked this run: 5.
 
