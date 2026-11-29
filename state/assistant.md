@@ -1,4 +1,19 @@
 <!-- run -->
+# Assistant 2026-11-29 06:39 UTC
+
+**press.autos**: 10 pending engine drafts
+- Mexico launches ElectroPyME programme to fund 300 electric freight vehicles: SEO 67/100
+- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
+- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
+**press.autos India**: 10 pending engine drafts
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
+
+Drafts checked this run: 7.
+
+<!-- run -->
 # Assistant 2026-11-29 04:49 UTC
 
 **press.autos**: 9 pending engine drafts
@@ -354,16 +369,4 @@ Drafts checked this run: 1.
 **press.autos India**: 1 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-11-27 19:45 UTC
-
-**press.autos**: 4 pending engine drafts
-- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
-- Proton S70 RS launch set for 1 December 2026 at Sepang (Malaysia): SEO 58/100
-- Marc Marquez retirement announced ahead of Valencia Grand Prix: SEO 58/100
-**press.autos India**: 1 pending engine drafts
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 4.
 
