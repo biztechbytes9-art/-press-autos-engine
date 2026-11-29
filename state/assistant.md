@@ -1,4 +1,23 @@
 <!-- run -->
+# Assistant 2026-11-29 10:41 UTC
+
+**press.autos**: 14 pending engine drafts
+- Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China: SEO 75/100
+- Broc Feeney clinches 2026 Supercars championship in Adelaide finale: SEO 25/100
+- Schwinn Hurricane e-bike launched with 500 W motor and 40‑mile range: SEO 50/100
+- Carro Auction to run twice‑weekly online auctions from December 2026: SEO 17/100
+- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
+- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
+**press.autos India**: 12 pending engine drafts
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
+
+Drafts checked this run: 11.
+
+<!-- run -->
 # Assistant 2026-11-29 09:40 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -386,12 +405,4 @@ Drafts checked this run: 3.
 **press.autos India**: 1 pending engine drafts
 
 Drafts checked this run: 1.
-
-<!-- run -->
-# Assistant 2026-11-27 22:42 UTC
-
-**press.autos**: 4 pending engine drafts
-**press.autos India**: 1 pending engine drafts
-
-Drafts checked this run: 0.
 
