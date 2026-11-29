@@ -1,4 +1,15 @@
 <!-- run -->
+# Assistant 2026-11-29 22:30 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 11 pending engine drafts
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+
+Drafts checked this run: 3.
+
+<!-- run -->
 # Assistant 2026-11-29 21:32 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -407,17 +418,4 @@ Drafts checked this run: 12.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 8.
-
-<!-- run -->
-# Assistant 2026-11-28 11:35 UTC
-
-**press.autos**: 11 pending engine drafts
-- Williams cost cap breach of £627,000 confirmed: SEO 58/100
-- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
-**press.autos India**: 7 pending engine drafts
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 5.
 
