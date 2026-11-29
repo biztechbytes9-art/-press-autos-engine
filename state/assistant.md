@@ -1,4 +1,23 @@
 <!-- run -->
+# Assistant 2026-11-29 09:40 UTC
+
+**press.autos**: 14 pending engine drafts
+- Broc Feeney clinches 2026 Supercars championship in Adelaide finale: SEO 25/100
+- Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China: SEO 75/100
+- Schwinn Hurricane e-bike launched with 500 W motor and 40‑mile range: SEO 50/100
+- Carro Auction to run twice‑weekly online auctions from December 2026: SEO 17/100
+- Mexico launches ElectroPyME programme to fund 300 electric freight vehicles: SEO 67/100
+**press.autos India**: 12 pending engine drafts
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
+
+Drafts checked this run: 11.
+
+<!-- run -->
 # Assistant 2026-11-29 07:59 UTC
 
 **press.autos**: 12 pending engine drafts
@@ -375,13 +394,4 @@ Drafts checked this run: 1.
 **press.autos India**: 1 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-11-27 21:40 UTC
-
-**press.autos**: 4 pending engine drafts
-**press.autos India**: 1 pending engine drafts
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 1.
 
