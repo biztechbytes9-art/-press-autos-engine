@@ -1,4 +1,25 @@
 <!-- run -->
+# Assistant 2026-11-29 03:42 UTC
+
+**press.autos**: 9 pending engine drafts
+- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
+- Williams cost cap breach of £627,000 confirmed: SEO 58/100
+- Bajaj Pulsar leads 150‑200 cc segment with 65,292 units in Oct 2026: SEO 17/100
+- Hankook eyes F1 tyre supply contract as Pirelli’s reign continues: SEO 25/100
+- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
+- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
+**press.autos India**: 9 pending engine drafts
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
+
+Drafts checked this run: 13.
+
+<!-- run -->
 # Assistant 2026-11-29 01:58 UTC
 
 **press.autos**: 8 pending engine drafts
@@ -346,17 +367,4 @@ Drafts checked this run: 4.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100; did: 3 'Also read' links
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-11-27 17:02 UTC
-
-**press.autos**: 4 pending engine drafts
-- Marc Marquez retirement announced ahead of Valencia Grand Prix: SEO 58/100; did: generated card removed
-- Proton S70 RS launch set for 1 December 2026 at Sepang (Malaysia): SEO 58/100; did: generated card removed
-- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100; did: generated card removed, 2 Wikimedia Commons photo(s) added with credits
-- Volkswagen ID. Cross R-Line adds GTI‑matching 223 hp power: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
-**press.autos India**: 1 pending engine drafts
-- Mini Cooper SE price launches at Rs 53.90 lakh in India: SEO 58/100; did: generated card removed, 2 Wikimedia Commons photo(s) added with credits
-
-Drafts checked this run: 5.
 
