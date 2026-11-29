@@ -1,4 +1,16 @@
 <!-- run -->
+# Assistant 2026-11-29 21:32 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 11 pending engine drafts
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+
+Drafts checked this run: 4.
+
+<!-- run -->
 # Assistant 2026-11-29 20:34 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -408,16 +420,4 @@ Drafts checked this run: 8.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
 
 Drafts checked this run: 5.
-
-<!-- run -->
-# Assistant 2026-11-28 10:38 UTC
-
-**press.autos**: 10 pending engine drafts
-- Bajaj Pulsar leads 150‑200 cc segment with 65,292 units in Oct 2026: SEO 17/100
-- Hankook eyes F1 tyre supply contract as Pirelli’s reign continues: SEO 25/100
-**press.autos India**: 6 pending engine drafts
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-
-Drafts checked this run: 4.
 
