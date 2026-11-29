@@ -1,4 +1,15 @@
 <!-- run -->
+# Assistant 2026-11-29 04:49 UTC
+
+**press.autos**: 9 pending engine drafts
+- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
+**press.autos India**: 9 pending engine drafts
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+
+Drafts checked this run: 3.
+
+<!-- run -->
 # Assistant 2026-11-29 03:42 UTC
 
 **press.autos**: 9 pending engine drafts
@@ -353,18 +364,6 @@ Drafts checked this run: 0.
 - Marc Marquez retirement announced ahead of Valencia Grand Prix: SEO 58/100
 **press.autos India**: 1 pending engine drafts
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-11-27 18:37 UTC
-
-**press.autos**: 4 pending engine drafts
-- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
-- Proton S70 RS launch set for 1 December 2026 at Sepang (Malaysia): SEO 58/100
-- Marc Marquez retirement announced ahead of Valencia Grand Prix: SEO 58/100
-**press.autos India**: 1 pending engine drafts
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100; did: 3 'Also read' links
 
 Drafts checked this run: 4.
 
