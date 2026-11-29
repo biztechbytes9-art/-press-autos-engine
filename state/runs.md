@@ -1,4 +1,36 @@
 <!-- run -->
+# Run 2026-11-29 13:13 UTC
+
+Discovered 125 recent items, 9 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 3, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.69 | ev | global | press.autos (main) | BYD Whale MPV debuts in Guangzhou – EV with 900 km CLTC range or PHEV, Flash Charging; Q1 2027 |
+| 0.59 | ev | IN | press.autos India | iPhone Assembler To Making Cars – Foxconn Electric SUV Patented In India |
+| 0.61 | ev | CA | press.autos (main) | Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota |
+| 0.61 | motorsport | global | press.autos (main) | Gonzalez beats Guevara to 2026 Moto2 title in tense Valencia finale |
+| 0.58 | commercial | CN | press.autos (main) | Nissan NV200 finally facelifted in China – PHEV with 100 km EV range, AWD version with ladder |
+| 0.56 | motorsport | global | press.autos (main) | Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull |
+| 0.55 | motorsport | global | press.autos (main) | McLaren asks for "clear guidance" as Pirelli maintains Qatar GP stint limit |
+
+By site: press.autos (main) 6, press.autos India 1
+By category: ev 3, motorsport 3, commercial 1
+- drafted for **press.autos**: BYD Whale MPV unveiled with over 900 km electric range (WordPress ID 4205, 4 review notes)
+- drafted for **press.autos India**: Foxconn registers Model A+ electric SUV design in India (WordPress ID 1319, 3 review notes)
+- skipped (no readable source): Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota
+- drafted for **press.autos**: Manuel Gonzalez clinches 2026 Moto2 championship by 2.5 points (WordPress ID 4207, 2 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-29 11:01 UTC
 
 Discovered 107 recent items, 5 candidate stories above score 0.45.
@@ -843,34 +875,4 @@ By category: suvs 3, ev 1, motorcycles 1, reviews 1
 - drafted for **press.autos**: Nissan Terrano dimensions and powertrain details confirmed (WordPress ID 3918, 3 review notes)
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-27 03:11 UTC
-
-Discovered 160 recent items, 6 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 3 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Sources not working: RushLane (failed (415)).
-Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.69 | ev | global | press.autos (main) | Xpeng to launch 5 models in 2027: L05 in ASEAN Dec 2026, 1 MW X-Energy DCFC to rival BYD Flash Charging |
-| 0.68 | ev | IN | press.autos India | New Hyundai Compact EV Launch Nears – Range, Features & Expected Price |
-| 0.64 | motorcycles | global | press.autos (main) | Triumph Street Triple 798 Moto2 Edition revealed – limited to 1,000 units worldwide, priced from RM88,500 |
-| 0.62 | reviews | MY | press.autos (main) | Proton S70 RS launch, price reveal on Dec 1 at Sepang |
-| 0.56 | ev | CN | press.autos (main) | The Hyundai Mercury Is The Brand's Next China-Only EV |
-
-By site: press.autos (main) 4, press.autos India 1
-By category: ev 3, motorcycles 1, reviews 1
-- drafted for **press.autos**: Xpeng to launch five new EV models and 1 MW charging network in 2027 (WordPress ID 3912, 2 review notes)
-- drafted for **press.autos India**: Hyundai to launch compact electric SUV in India at Rs 10 lakh (India) (WordPress ID 1203, 3 review notes)
-- drafted for **press.autos**: Hyundai Mercury Concept unveiled in China, Ioniq M slated for 2025 (WordPress ID 3914, 3 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
