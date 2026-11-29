@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-11-29 00:26 UTC
+
+**press.autos**: 8 pending engine drafts
+**press.autos India**: 7 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-11-28 23:26 UTC
 
 **press.autos**: 8 pending engine drafts
