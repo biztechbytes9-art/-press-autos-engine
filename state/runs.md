@@ -1,4 +1,43 @@
 <!-- run -->
+# Run 2026-11-30 13:39 UTC
+
+Discovered 146 recent items, 20 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 2, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.71 | motorsport | global | press.autos (main) | The seismic repercussions of Marc Marquez’s MotoGP retirement |
+| 0.57 | motorcycles | IN | press.autos India | TVS Jupiter 125 ABS Variant Spotted Ahead of Launch |
+| 0.66 | ev | MY | press.autos (main) | 2027 Zeekr 009 launched in Malaysia – swivel seats, 800V system, 924 PS, 540 km WLTP, LiDAR; from RM360k |
+| 0.56 | trends | IN | press.autos India | Ola’s downward spiral continues in November while e2W market zooms 77% |
+| 0.63 | ev | CN | press.autos (main) | Yangwang Altior in Guangzhou – BYD’s RM1.29mil Rolls-Royce rival with suicide doors, 1,000 km CLTC range |
+| 0.50 | ev | IN | press.autos India | Production-Spec Honda Alpha Electric SUV Teased Again – New Details |
+| 0.61 | commercial | global | press.autos (main) | 802 kWh battery, 447 mile range, and 20 more on order – Scania R45 rolls on |
+| 0.60 | suvs | global | press.autos (main) | BMW X5M EV Could Have 900 HP, But The V8 Version Lives On |
+| 0.60 | tech | US | press.autos (main) | Genesis Recalls 188 GV80 SUVs Over A Serious Suspension Risk |
+| 0.58 | ev | BR | press.autos (main) | Nissan Confirms Primera EV And Arizon SUV For Latin America In 2027 |
+| 0.54 | tech | global | press.autos (main) | This Motorcycle Patent Will Let You Change The Frame's Stiffness |
+| 0.53 | motorcycles | MY | press.autos (main) | Vespa Sprint 180 and GTS 300 80th Anniversary Editions launched in Malaysia, from RM24,000 |
+
+By site: press.autos (main) 9, press.autos India 3
+By category: ev 4, motorcycles 2, tech 2, motorsport 1, trends 1, commercial 1, suvs 1
+- skipped (same model as a story in the last 48 hours): The seismic repercussions of Marc Marquez’s MotoGP retirement
+- drafted for **press.autos India**: TVS Jupiter 125 ABS variant spotted ahead of launch (WordPress ID 1348, 3 review notes)
+- drafted for **press.autos**: Zeekr 009 price and specs revealed for Malaysia launch (WordPress ID 4351, 4 review notes)
+- model page update queued for **Honda Alpha** (press.autos) (new page created, pending): Production-Spec Honda Alpha Electric SUV Teased Again – New Details
+- model page update queued for **Scania R45** (press.autos) (new page created, pending): 802 kWh battery, 447 mile range, and 20 more on order – Scania R45 rolls on
+- drafted for **press.autos**: BMW X5M may get 888 hp electric version while V8 stays (WordPress ID 4355, 5 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-30 11:28 UTC
 
 Discovered 132 recent items, 12 candidate stories above score 0.45.
@@ -637,32 +676,6 @@ By category: ev 2, reviews 1, compare 1, suvs 1
 - model page update queued for **Toyota Innova Hycross** (press.autos India) (new page created, pending): New Toyota Innova Hycross vs Old: What’s Changed In The 2026 Facelift?
 
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-28 03:05 UTC
-
-Discovered 169 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.63 | suvs | IN | press.autos India | New Gen Toyota Fortuner To Arrive Next Week – Top 5 Highlights |
-| 0.60 | ev | IN | press.autos India | Suzuki Revives Ignis Nameplate With New Electric Hatchback – Will It Come to India? |
-| 0.45 | commercial | IN | press.autos India | Festive 2026: Tractor Sales Cross 1 Lakh Units As Mahindra Dominates |
-
-By site: press.autos India 3
-By category: suvs 1, ev 1, commercial 1
-- drafted for **press.autos India**: Toyota may unveil new Fortuner in India on 1 December 2026 (WordPress ID 1290, 6 review notes)
-- drafted for **press.autos**: Suzuki Ignis EV confirmed for Europe from summer 2027 (WordPress ID 4118, 5 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
