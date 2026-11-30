@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-11-30 22:53 UTC
+
+**press.autos**: 10 pending engine drafts
+- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
+- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
+- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
+- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
+**press.autos India**: 17 pending engine drafts
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-11-30 21:40 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -442,19 +465,4 @@ Drafts checked this run: 11.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-11-29 06:39 UTC
-
-**press.autos**: 10 pending engine drafts
-- Mexico launches ElectroPyME programme to fund 300 electric freight vehicles: SEO 67/100
-- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
-- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
-**press.autos India**: 10 pending engine drafts
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 7.
 
