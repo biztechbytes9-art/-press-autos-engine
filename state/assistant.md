@@ -1,4 +1,18 @@
 <!-- run -->
+# Assistant 2026-11-30 15:47 UTC
+
+**press.autos**: 10 pending engine drafts
+- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
+- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
+- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
+**press.autos India**: 17 pending engine drafts
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+
+Drafts checked this run: 6.
+
+<!-- run -->
 # Assistant 2026-11-30 14:13 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -433,14 +447,6 @@ Drafts checked this run: 6.
 
 <!-- run -->
 # Assistant 2026-11-29 00:26 UTC
-
-**press.autos**: 8 pending engine drafts
-**press.autos India**: 7 pending engine drafts
-
-Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-11-28 23:26 UTC
 
 **press.autos**: 8 pending engine drafts
 **press.autos India**: 7 pending engine drafts
