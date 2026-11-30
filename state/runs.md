@@ -1,4 +1,32 @@
 <!-- run -->
+# Run 2026-11-30 05:29 UTC
+
+Discovered 121 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 9, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.59 | ev | IN | press.autos India | Hyundai Mercury To Be A New Entry Level Ioniq SUV Coming Next Year |
+| 0.55 | suvs | MY | press.autos (main) | 2027 Honda Avancier in Guangzhou – 6-seat D-segment SUV to be built in Thailand, in Malaysia next year? |
+| 0.53 | trends | IN | press.autos India | EV growth driven almost totally by SUVs |
+| 0.51 | ev | MY | press.autos (main) | Proton launches five new eMas dealerships located in USJ, Petaling Jaya, Kwasa Damansara, Kluang, Bangsar |
+
+By site: press.autos India 2, press.autos (main) 2
+By category: ev 2, suvs 1, trends 1
+- drafted for **press.autos**: Hyundai Ioniq M electric SUV to launch in the first half of 2027 (WordPress ID 4330, 4 review notes)
+- drafted for **press.autos**: 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand (WordPress ID 4331, 3 review notes)
+- skipped (no readable source): EV growth driven almost totally by SUVs
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-30 03:17 UTC
 
 Discovered 119 recent items, 3 candidate stories above score 0.45.
@@ -595,239 +623,4 @@ GDELT: 0 items (1 searches ok, 4 failed, 2 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-27 18:02 UTC
-
-#
-#
- 
-p
-r
-e
-s
-s
-.
-a
-u
-t
-o
-s
- 
-g
-u
-i
-d
-e
-s
-
-
-
-
--
- 
-p
-r
-e
-s
-s
-.
-a
-u
-t
-o
-s
-:
- 
-n
-o
- 
-u
-n
-u
-s
-e
-d
- 
-g
-u
-i
-d
-e
- 
-t
-o
-p
-i
-c
-s
- 
-l
-e
-f
-t
-;
- 
-a
-d
-d
- 
-m
-o
-r
-e
- 
-u
-n
-d
-e
-r
- 
-`
-g
-u
-i
-d
-e
-s
-:
-`
- 
-i
-n
- 
-c
-o
-n
-f
-i
-g
-.
-y
-a
-m
-l
-.
-
-
--
- 
-d
-r
-a
-f
-t
-e
-d
- 
-g
-u
-i
-d
-e
- 
-f
-o
-r
- 
-*
-*
-p
-r
-e
-s
-s
-.
-a
-u
-t
-o
-s
- 
-I
-n
-d
-i
-a
-*
-*
-:
- 
-F
-A
-S
-T
-a
-g
- 
-A
-n
-n
-u
-a
-l
- 
-P
-a
-s
-s
-:
- 
-e
-l
-i
-g
-i
-b
-i
-l
-i
-t
-y
-,
- 
-c
-o
-s
-t
- 
-a
-n
-d
- 
-h
-o
-w
- 
-t
-o
- 
-a
-c
-t
-i
-v
-a
-t
-e
- 
-(
-W
-o
-r
-d
-P
-r
-e
-s
-s
- 
-I
-D
- 
-1
-2
-8
-1
-)
 
