@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-11-30 03:17 UTC
+
+Discovered 119 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.68 | ev | IN | press.autos India | Electric Car Sales Surge 72.91% During Festive 2026, Tata On Top |
+| 0.61 | motorcycles | MY | press.autos (main) | 2027 Benda Chinchilla 250 CVT cruiser priced at RM18,888 in Malaysia, with CVT auto transmission |
+
+By site: press.autos India 1, press.autos (main) 1
+By category: ev 1, motorcycles 1
+- drafted for **press.autos India**: Electric car sales surge 72.91% in India festive season 2026 (WordPress ID 1333, 5 review notes)
+- drafted for **press.autos**: Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia (WordPress ID 4327, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-30 01:30 UTC
 
 Discovered 131 recent items, 1 candidate stories above score 0.45.
@@ -805,14 +830,4 @@ D
 8
 1
 )
-
-<!-- run -->
-# Run 2026-11-27 17:19 UTC
-
-Discovered 182 recent items, 13 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
