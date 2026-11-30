@@ -1,4 +1,21 @@
 <!-- run -->
+# Assistant 2026-11-30 11:44 UTC
+
+**press.autos**: 8 pending engine drafts
+- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
+- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
+- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
+- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
+- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
+**press.autos India**: 16 pending engine drafts
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+
+Drafts checked this run: 9.
+
+<!-- run -->
 # Assistant 2026-11-30 10:00 UTC
 
 **press.autos**: 5 pending engine drafts
@@ -412,15 +429,4 @@ Drafts checked this run: 10.
 **press.autos India**: 7 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-11-28 20:32 UTC
-
-**press.autos**: 8 pending engine drafts
-- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
-**press.autos India**: 7 pending engine drafts
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 3.
 
