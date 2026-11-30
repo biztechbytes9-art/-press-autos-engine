@@ -1,4 +1,11 @@
 <!-- run -->
+# Run 2026-11-30 05:52 UTC
+
+## press.autos guides
+
+- skipped 'BH series registration: eligibility, road tax and how to apply': official sources could not be read (morth.gov.in, pib.gov.in). Check the URLs in config.yaml.
+
+<!-- run -->
 # Run 2026-11-30 05:29 UTC
 
 Discovered 121 recent items, 5 candidate stories above score 0.45.
@@ -610,16 +617,6 @@ Daily limits reached; nothing to do.
 Discovered 194 recent items, 17 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
 GDELT: 1 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-27 19:09 UTC
-
-Discovered 191 recent items, 20 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (1 searches ok, 4 failed, 2 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
