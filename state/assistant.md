@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-11-30 21:40 UTC
+
+**press.autos**: 10 pending engine drafts
+**press.autos India**: 17 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-11-30 19:52 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -449,15 +457,4 @@ Drafts checked this run: 15.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
 
 Drafts checked this run: 7.
-
-<!-- run -->
-# Assistant 2026-11-29 04:49 UTC
-
-**press.autos**: 9 pending engine drafts
-- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
-**press.autos India**: 9 pending engine drafts
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-
-Drafts checked this run: 3.
 
