@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-11-30 16:46 UTC
+
+**press.autos**: 10 pending engine drafts
+**press.autos India**: 17 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-11-30 15:47 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -444,12 +452,4 @@ Drafts checked this run: 13.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
 
 Drafts checked this run: 6.
-
-<!-- run -->
-# Assistant 2026-11-29 00:26 UTC
-
-**press.autos**: 8 pending engine drafts
-**press.autos India**: 7 pending engine drafts
-
-Drafts checked this run: 0.
 
