@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-11-30 01:30 UTC
+
+Discovered 131 recent items, 1 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 8 items (1 searches ok, 4 failed, 2 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.53 | motorsport | global | press.autos (main) | Lewis Hamilton reveals "crazy" steering wheel issue that cost him up to eight seconds in Qatar GP |
+
+By site: press.autos (main) 1
+By category: motorsport 1
+- model page update queued for **Mercedes‑AMG F1 W14** (press.autos) (new page created, pending): Lewis Hamilton reveals "crazy" steering wheel issue that cost him up to eight seconds in Qatar GP
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-29 22:58 UTC
 
 Discovered 141 recent items, 4 candidate stories above score 0.45.
@@ -789,17 +812,6 @@ D
 Discovered 182 recent items, 13 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
 GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-27 15:07 UTC
-
-Discovered 160 recent items, 14 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 3 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Sources not working: RushLane (failed (415)), GaadiWaadi (failed (415)).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
