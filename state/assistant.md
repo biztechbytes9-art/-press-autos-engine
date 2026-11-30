@@ -1,4 +1,17 @@
 <!-- run -->
+# Assistant 2026-11-30 03:48 UTC
+
+**press.autos**: 1 pending engine drafts
+- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
+**press.autos India**: 12 pending engine drafts
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+
+Drafts checked this run: 5.
+
+<!-- run -->
 # Assistant 2026-11-30 02:08 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -389,18 +402,4 @@ Drafts checked this run: 6.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-11-28 16:30 UTC
-
-**press.autos**: 14 pending engine drafts
-- FIA studies DRS return with push‑to‑pass for new 2.1‑L V8 power units: SEO 25/100
-- Marco Bezzecchi takes pole at Valencia MotoGP, beats Marc Marquez by 0.5s: SEO 25/100
-- Volvo EX60 electric SUV unveiled on 50th anniversary of Elbil: SEO 67/100
-- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
-**press.autos India**: 7 pending engine drafts
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 6.
 
