@@ -1,4 +1,19 @@
 <!-- run -->
+# Assistant 2026-11-30 05:55 UTC
+
+**press.autos**: 3 pending engine drafts
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
+**press.autos India**: 12 pending engine drafts
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+
+Drafts checked this run: 7.
+
+<!-- run -->
 # Assistant 2026-11-30 03:48 UTC
 
 **press.autos**: 1 pending engine drafts
@@ -390,16 +405,4 @@ Drafts checked this run: 2.
 - Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
 
 Drafts checked this run: 6.
-
-<!-- run -->
-# Assistant 2026-11-28 17:30 UTC
-
-**press.autos**: 8 pending engine drafts
-- Bajaj Pulsar leads 150‑200 cc segment with 65,292 units in Oct 2026: SEO 17/100
-- Hankook eyes F1 tyre supply contract as Pirelli’s reign continues: SEO 25/100
-**press.autos India**: 7 pending engine drafts
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-
-Drafts checked this run: 4.
 
