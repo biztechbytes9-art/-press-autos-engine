@@ -1,4 +1,24 @@
 <!-- run -->
+# Assistant 2026-11-30 14:13 UTC
+
+**press.autos**: 10 pending engine drafts
+- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
+- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
+- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
+- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
+- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
+- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+**press.autos India**: 17 pending engine drafts
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100; did: 1 Wikimedia Commons photo(s) added with credits
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+
+Drafts checked this run: 12.
+
+<!-- run -->
 # Assistant 2026-11-30 12:47 UTC
 
 **press.autos**: 8 pending engine drafts
@@ -426,22 +446,4 @@ Drafts checked this run: 0.
 **press.autos India**: 7 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-11-28 22:27 UTC
-
-**press.autos**: 8 pending engine drafts
-- Williams cost cap breach of £627,000 confirmed: SEO 58/100
-- Bajaj Pulsar leads 150‑200 cc segment with 65,292 units in Oct 2026: SEO 17/100
-- Hankook eyes F1 tyre supply contract as Pirelli’s reign continues: SEO 25/100
-- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
-- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
-**press.autos India**: 7 pending engine drafts
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
-- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
-
-Drafts checked this run: 10.
 
