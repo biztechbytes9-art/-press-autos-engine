@@ -1,4 +1,40 @@
 <!-- run -->
+# Run 2026-11-30 07:55 UTC
+
+Discovered 125 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 7, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.67 | ev | global | press.autos (main) | Toyota Highlander 9X Is Coming In 2027 As The Brand’s First Range-Extended EV |
+| 0.64 | ev | IN | press.autos India | Production-Spec Honda Alpha Electric SUV Teased Again – New Details |
+| 0.63 | trends | DE | press.autos (main) | EU Freezes Tougher Plug-In Hybrid Emissions Rules Until 2030 |
+| 0.59 | suvs | IN | press.autos India | Hyundai Developing New Premium MPV To Rival Toyota Innova Hycross, Could Get Diesel Engine |
+| 0.55 | reviews | global | press.autos (main) | Volkswagen Golf GTI Brings Back Manual Gearbox For Its 50th Anniversary |
+| 0.55 | trends | IN | press.autos India | Honda 2W Sales Breakup Oct 2026 – Activa, Shine, Unicorn, Dio, Hornet, CB350, SP160 |
+| 0.53 | ev | MY | press.autos (main) | Proton launches five new eMas dealerships located in USJ, Petaling Jaya, Kwasa Damansara, Kluang, Bangsar |
+| 0.52 | suvs | IN | press.autos India | Nissan Terrano To Come Back But This Time As Fortuner Rival |
+
+By site: press.autos (main) 4, press.autos India 4
+By category: ev 3, trends 2, suvs 2, reviews 1
+- skipped (no readable source): Toyota Highlander 9X Is Coming In 2027 As The Brand’s First Range-Extended EV
+- model page update queued for **Honda Alpha** (press.autos India): Production-Spec Honda Alpha Electric SUV Teased Again – New Details
+- skipped (no readable source): EU Freezes Tougher Plug-In Hybrid Emissions Rules Until 2030
+- drafted for **press.autos India**: Hyundai Ki1i MPV development confirmed for India (WordPress ID 1337, 9 review notes)
+- model page update queued for **Volkswagen Golf GTI** (press.autos): Volkswagen Golf GTI Brings Back Manual Gearbox For Its 50th Anniversary
+- drafted for **press.autos India**: Honda Activa sales jump 18% in October 2026 (WordPress ID 1338, 6 review notes)
+- drafted for **press.autos**: Proton eMas dealership network expands to 64 outlets in Malaysia (WordPress ID 4337, 3 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x2).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-30 05:52 UTC
 
 ## press.autos guides
@@ -607,16 +643,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 Discovered 186 recent items, 14 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
 GDELT: 2 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-27 21:07 UTC
-
-Discovered 194 recent items, 17 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 1 items (1 searches ok, 3 failed, 3 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
