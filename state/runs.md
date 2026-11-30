@@ -1,4 +1,37 @@
 <!-- run -->
+# Run 2026-11-30 11:28 UTC
+
+Discovered 132 recent items, 12 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 5 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 5, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | ev | DE | press.autos (main) | Europe’s New Emissions Rule Has Something To Say About EV Batteries |
+| 0.53 | suvs | IN | press.autos India | Nissan Terrano To Come Back But This Time As Fortuner Rival |
+| 0.64 | ev | CN | press.autos (main) | Dongfeng EP7 debuts – EV sedan with Huawei ADS, CATL battery swap; 1,010 km version planned |
+| 0.63 | suvs | global | press.autos (main) | Toyota Teases Range-Extender Highlander Packed With Chinese Tech |
+| 0.62 | suvs | global | press.autos (main) | Genesis Recalls 188 GV80 SUVs Over A Serious Suspension Risk |
+| 0.56 | motorsport | global | press.autos (main) | Lance Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar |
+| 0.55 | motorcycles | MY | press.autos (main) | Vespa Sprint 180 and GTS 300 80th Anniversary Editions launched in Malaysia, from RM24,000 |
+| 0.53 | motorsport | global | press.autos (main) | Fabio Quartararo’s first Honda for Valencia MotoGP test will be black |
+
+By site: press.autos (main) 7, press.autos India 1
+By category: suvs 3, ev 2, motorsport 2, motorcycles 1
+- skipped (no readable source): Europe’s New Emissions Rule Has Something To Say About EV Batteries
+- drafted for **press.autos**: Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global) (WordPress ID 4342, 8 review notes)
+- drafted for **press.autos**: Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap (WordPress ID 4344, 14 review notes)
+- drafted for **press.autos**: Toyota Highlander 9X range‑extender SUV production slated for April 2027 in China (WordPress ID 4346, 6 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-30 09:45 UTC
 
 Discovered 115 recent items, 7 candidate stories above score 0.45.
@@ -632,39 +665,4 @@ By category: suvs 1, ev 1, commercial 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-28 01:34 UTC
-
-Discovered 173 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 1 items (1 searches ok, 4 failed, 2 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | motorcycles | IN | press.autos India | Royal Enfield Himalayan 750 India Launch Price Rs 4.89 Lakh – Bookings Open Dec 1 |
-| 0.64 | ev | global | press.autos (main) | Hyundai’s new Mercury EV Concept will launch as the IONIQ M in 2027 [Images] |
-| 0.62 | ev | IN | press.autos India | MINI Cooper Electric Launched In India At Rs. 53.9 Lakhs |
-| 0.58 | motorsport | global | press.autos (main) | F1 Qatar GP practice analysis: Kimi Antonelli nearly a second clear of Max Verstappen on long runs |
-| 0.50 | suvs | IN | press.autos India | New Nissan Terrano Leaked: Design, Engines & India Launch Details |
-| 0.58 | commercial | global | press.autos (main) | Prevost unveils Electric coach bus: 600 hp, 540 kWh, 250-mile range |
-| 0.46 | trends | IN | press.autos India | Festive 2026: Tractor Sales Cross 1 Lakh Units As Mahindra Dominates |
-| 0.45 | trends | IN | press.autos India | 350cc To 500cc Motorcycle Sales Oct 2026 – RE, Honda, Triumph, KTM, Bajaj, Aprilia, Hero, Kawasaki |
-
-By site: press.autos India 5, press.autos (main) 3
-By category: ev 2, trends 2, motorcycles 1, motorsport 1, suvs 1, commercial 1
-- drafted for **press.autos India**: Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh (WordPress ID 1283, 6 review notes)
-- model page update queued for **Hyundai IONIQ M** (press.autos) (new page created, pending): Hyundai’s new Mercury EV Concept will launch as the IONIQ M in 2027 [Images]
-- model page update queued for **MINI Cooper SE** (press.autos India) (new page created, pending): MINI Cooper Electric Launched In India At Rs. 53.9 Lakhs
-- drafted for **press.autos**: Kimi Antonelli tops Qatar GP practice, 0.83s ahead of Verstappen (WordPress ID 4111, 4 review notes)
-- model page update queued for **Nissan Terrano** (press.autos India) (new page created, pending): New Nissan Terrano Leaked: Design, Engines & India Launch Details
-- drafted for **press.autos**: Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range (WordPress ID 4112, 4 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
