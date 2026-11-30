@@ -1,4 +1,23 @@
 <!-- run -->
+# Assistant 2026-11-30 10:00 UTC
+
+**press.autos**: 5 pending engine drafts
+- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
+- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
+- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+**press.autos India**: 16 pending engine drafts
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+
+Drafts checked this run: 11.
+
+<!-- run -->
 # Assistant 2026-11-30 08:25 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -404,14 +423,4 @@ Drafts checked this run: 0.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
 
 Drafts checked this run: 3.
-
-<!-- run -->
-# Assistant 2026-11-28 19:38 UTC
-
-**press.autos**: 8 pending engine drafts
-- Volkswagen Golf GTI 1976 limited edition unveiled with 325 hp: SEO 75/100
-- Volkswagen ID. Cross R-Line adds GTI‑matching 223 hp power: SEO 42/100
-**press.autos India**: 7 pending engine drafts
-
-Drafts checked this run: 2.
 
