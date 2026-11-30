@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-11-30 08:25 UTC
+
+**press.autos**: 4 pending engine drafts
+- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
+- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
+**press.autos India**: 14 pending engine drafts
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-11-30 05:55 UTC
 
 **press.autos**: 3 pending engine drafts
@@ -391,18 +414,4 @@ Drafts checked this run: 3.
 **press.autos India**: 7 pending engine drafts
 
 Drafts checked this run: 2.
-
-<!-- run -->
-# Assistant 2026-11-28 18:27 UTC
-
-**press.autos**: 8 pending engine drafts
-- Williams cost cap breach of £627,000 confirmed: SEO 58/100
-- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
-- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
-**press.autos India**: 7 pending engine drafts
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
-- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
-
-Drafts checked this run: 6.
 
