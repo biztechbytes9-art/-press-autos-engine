@@ -1,4 +1,17 @@
 <!-- run -->
+# Assistant 2026-11-30 02:08 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 11 pending engine drafts
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+
+Drafts checked this run: 5.
+
+<!-- run -->
 # Assistant 2026-11-30 00:32 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -390,15 +403,4 @@ Drafts checked this run: 4.
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
 
 Drafts checked this run: 6.
-
-<!-- run -->
-# Assistant 2026-11-28 15:30 UTC
-
-**press.autos**: 14 pending engine drafts
-- FIA studies DRS return with push‑to‑pass for new 2.1‑L V8 power units: SEO 25/100
-- Marco Bezzecchi takes pole at Valencia MotoGP, beats Marc Marquez by 0.5s: SEO 25/100
-- Volvo EX60 electric SUV unveiled on 50th anniversary of Elbil: SEO 67/100
-**press.autos India**: 7 pending engine drafts
-
-Drafts checked this run: 3.
 
