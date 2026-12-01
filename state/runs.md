@@ -1,4 +1,44 @@
 <!-- run -->
+# Run 2026-12-01 10:52 UTC
+
+Discovered 158 recent items, 21 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 3 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 5, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.68 | suvs | IN | press.autos India | 2027 Toyota Innova Zenix facelift launched in India – new face, bigger screens, hybrid now flex fuel compatible |
+| 0.61 | suvs | TH | press.autos (main) | 2027 Honda Avancier in Thailand – 6-seat hybrid SUV priced at RM230k, RM27k more than CR-V e:HEV RS |
+| 0.65 | ev | IN | press.autos India | Motovolt URBN X Launch Price At Rs 58k – 100+ Km Range, Removable Battery |
+| 0.61 | motorsport | global | press.autos (main) | Hyundai reveals updated Rally2 car for WRC customers |
+| 0.59 | suvs | IN | press.autos India | New Honda Avancier 6-Seater Hybrid SUV Debuts With 212 PS & 21.7 Kmpl Mileage |
+| 0.60 | tech | global | press.autos (main) | GM Wants Brake Heat To Warm EV Cabins |
+| 0.54 | trends | IN | press.autos India | Tata Motors PV domestic sales up 5% to 57,436 units in November |
+| 0.60 | motorsport | global | press.autos (main) | MotoGP’s new 850cc era begins with highly-anticipated Valencia test |
+| 0.54 | trends | IN | press.autos India | Honda 2W Sales Nov 2026 – 5.94 Lakh Units, Exports Up 11.47% |
+| 0.59 | ev | global | press.autos (main) | Alpine's Electric A110 Sets Its Sights On Ferrari 488 Pista |
+| 0.54 | trends | IN | press.autos India | Mahindra domestic SUV sales flat at 56,424 units in November |
+| 0.53 | ev | global | press.autos (main) | This Chinese Sports Car Has A Race-Inspired Chassis Built In Italy |
+| 0.54 | trends | IN | press.autos India | Tata Car Sales Nov 2026 Crosses 60k – EVs Near 16k |
+| 0.48 | motorsport | global | press.autos (main) | Liam Lawson apologises for "rude" clash with Arvid Lindblad in Qatar GP |
+| 0.53 | trends | IN | press.autos India | Kia Posts Record November Sales Of 27,000+ Units In 2026, Up 7.5% |
+
+By site: press.autos India 8, press.autos (main) 7
+By category: trends 5, suvs 3, ev 3, motorsport 3, tech 1
+- drafted for **press.autos India**: 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel hybrid (WordPress ID 1366, 4 review notes)
+- model page update queued for **Honda Avancier** (press.autos): 2027 Honda Avancier in Thailand – 6-seat hybrid SUV priced at RM230k, RM27k more than CR-V e:HEV RS
+- drafted for **press.autos India**: Motovolt URBN X price and specs launch in India at Rs 57,999 (WordPress ID 1367, 3 review notes)
+- drafted for **press.autos**: Hyundai Motorsport launches updated i20 N Evo Rally2 for customers (WordPress ID 4375, 4 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), hyundai.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-01 06:38 UTC
 
 Discovered 149 recent items, 14 candidate stories above score 0.45.
@@ -631,17 +671,6 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 Discovered 172 recent items, 6 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
 GDELT: 30 items (1 searches ok, 4 failed, 2 skipped: time limit).
-Sources not working: RushLane (failed (415)).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-28 20:57 UTC
-
-Discovered 155 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
 Sources not working: RushLane (failed (415)).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
