@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-01 03:42 UTC
+
+**press.autos**: 12 pending engine drafts
+- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
+- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
+- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
+- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
+- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
+- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
+**press.autos India**: 18 pending engine drafts
+- Next‑generation Toyota Fortuner may debut as early as 1 December 2026: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-01 00:49 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -441,25 +464,6 @@ Drafts checked this run: 1.
 - Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
 - Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
 - FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 11.
-
-<!-- run -->
-# Assistant 2026-11-29 09:40 UTC
-
-**press.autos**: 14 pending engine drafts
-- Broc Feeney clinches 2026 Supercars championship in Adelaide finale: SEO 25/100
-- Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China: SEO 75/100
-- Schwinn Hurricane e-bike launched with 500 W motor and 40‑mile range: SEO 50/100
-- Carro Auction to run twice‑weekly online auctions from December 2026: SEO 17/100
-- Mexico launches ElectroPyME programme to fund 300 electric freight vehicles: SEO 67/100
-**press.autos India**: 12 pending engine drafts
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
-- Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
 
 Drafts checked this run: 11.
 
