@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-01 23:55 UTC
+
+Discovered 200 recent items, 16 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 3 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-01 22:05 UTC
 
 Discovered 206 recent items, 17 candidate stories above score 0.45.
@@ -661,36 +671,6 @@ By category: motorsport 4, ev 2, motorcycles 1
 - drafted for **press.autos India**: Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price (WordPress ID 1316, 4 review notes)
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-29 07:28 UTC
-
-Discovered 114 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 4 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | ev | IN | press.autos India | 3 New Electric SUVs To Be Launched In Next Two Months |
-| 0.54 | ev | global | press.autos (main) | Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank |
-| 0.56 | motorcycles | IN | press.autos India | Royal Enfield Himalayan 750 All Three Variants Explained |
-| 0.53 | used-cars | MY | press.autos (main) | Carro Auction goes twice a week from December – CIMB cars on Tuesdays, other banks on Thursdays |
-| 0.51 | suvs | global | press.autos (main) | Defender Journeys to return in March 2027 with 8 itineraries |
-
-By site: press.autos (main) 3, press.autos India 2
-By category: ev 2, motorcycles 1, used-cars 1, suvs 1
-- drafted for **press.autos India**: Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India launches (WordPress ID 1314, 4 review notes)
-- drafted for **press.autos**: Schwinn Hurricane e-bike launched with 500 W motor and 40‑mile range (WordPress ID 4192, 4 review notes)
-- model page update queued for **Royal Enfield Himalayan 750** (press.autos India): Royal Enfield Himalayan 750 All Three Variants Explained
-- drafted for **press.autos**: Carro Auction to run twice‑weekly online auctions from December 2026 (WordPress ID 4194, 2 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
