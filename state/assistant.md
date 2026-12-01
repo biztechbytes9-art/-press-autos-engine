@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-01 19:35 UTC
+
+- press.autos: skipped (https://press.autos is not set up yet (HTTP 307).)
+- press.autos India: skipped (https://india.press.autos is not set up yet (HTTP 307).)
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-01 17:35 UTC
 
 **press.autos**: 20 pending engine drafts
@@ -482,16 +490,4 @@ Drafts checked this run: 3.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 7.
-
-<!-- run -->
-# Assistant 2026-11-29 16:29 UTC
-
-**press.autos**: 18 pending engine drafts
-- MotoGP Valencia Grand Prix 2026: Raul Fernandez wins, Marc Marquez retires: SEO 58/100
-- BYD Whale MPV unveiled with over 900 km electric range: SEO 67/100
-- Manuel Gonzalez clinches 2026 Moto2 championship by 2.5 points: SEO 58/100
-**press.autos India**: 13 pending engine drafts
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-
-Drafts checked this run: 4.
 
