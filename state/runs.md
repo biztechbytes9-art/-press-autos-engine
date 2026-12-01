@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-01 20:12 UTC
+
+Discovered 205 recent items, 19 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-01 16:21 UTC
 
 Discovered 194 recent items, 18 candidate stories above score 0.45.
@@ -696,32 +706,6 @@ By category: commercial 1, suvs 1
 - drafted for **press.autos India**: Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag (WordPress ID 1311, 5 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-29 03:03 UTC
-
-Discovered 131 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 10 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Sources not working: RushLane (failed (415)).
-Room left today: press.autos 10, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.58 | suvs | IN | press.autos India | Kia To Launch Three New SUV/MPV Models In 2027 |
-| 0.48 | motorsport | global | press.autos (main) | “A bit of a message” – McLaren’s theory on Mercedes’ frightening pace in Qatar |
-
-By site: press.autos India 1, press.autos (main) 1
-By category: suvs 1, motorsport 1
-- drafted for **press.autos India**: Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June (WordPress ID 1309, 7 review notes)
-- drafted for **press.autos**: Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost half a second (WordPress ID 4188, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
