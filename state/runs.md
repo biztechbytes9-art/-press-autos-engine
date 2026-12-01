@@ -1,4 +1,42 @@
 <!-- run -->
+# Run 2026-12-01 16:21 UTC
+
+Discovered 194 recent items, 18 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 7 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 1, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.70 | ev | DE | press.autos (main) | Ford scraps the Explorer EV as it ends nearly 100 years of car production in Germany |
+| 0.61 | ev | IN | press.autos India | New Honda Alpha EV Global Debut Tomorrow: Here Is What to Expect |
+| 0.62 | reviews | MY | press.autos (main) | 2027 Proton S70 RS launched – facelift, new dash for 1.5L turbo model; Premium and Sportline; from RM76k |
+| 0.58 | trends | IN | press.autos India | Tata Motors EV Sales Surge 101% In November 2026, Overall Sales Up 5% |
+| 0.60 | ev | US | press.autos (main) | 2027 Toyota Mirai: Hydrogen Innovation Meets Refined Performance |
+| 0.57 | motorcycles | IN | press.autos India | New TVS Jupiter 125 ABS SXC Launched at Rs 96,900 in India |
+| 0.59 | motorsport | global | press.autos (main) | Circuit de Barcelona-Catalunya opens ticket sales for 2027 IndyCar debut |
+| 0.54 | trends | IN | press.autos India | Kia Sales Nov 2026 Crosses 27k – Premium Service Launched For Sorento Owners |
+| 0.58 | reviews | global | press.autos (main) | Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan |
+| 0.53 | ev | IN | press.autos India | India must own critical EV technologies to become global manufacturing hub, say industry leaders at ETAuto EV Conclave |
+| 0.54 | motorsport | global | press.autos (main) | F1 Abu Dhabi GP 2026: start time, schedule and how to watch |
+| 0.53 | trends | IN | press.autos India | Hero MotoCorp Sales Nov 2026 – 5.29 Lakh Domestic, VIDA Retail Up 106% |
+| 0.54 | motorcycles | global | press.autos (main) | This Chinese Four-Cylinder Sportbike Could Make Motorcycle Racing More Accessible |
+| 0.48 | trends | IN | press.autos India | TVS Motor November 2026 Sales Up, MoM Down |
+| 0.53 | motorsport | global | press.autos (main) | The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP |
+
+By site: press.autos (main) 8, press.autos India 7
+By category: ev 4, trends 4, motorsport 3, reviews 2, motorcycles 2
+- drafted for **press.autos**: Ford to close Cologne plant in June 2028, ending Explorer EV production (WordPress ID 4389, 3 review notes)
+- model page update queued for **TVS Jupiter 125** (press.autos India): New TVS Jupiter 125 ABS SXC Launched at Rs 96,900 in India
+
+Source pages that couldn't be read: media.ford.com (HTTP 503 x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-01 14:22 UTC
 
 Discovered 178 recent items, 20 candidate stories above score 0.45.
@@ -686,26 +724,4 @@ By category: suvs 1, motorsport 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-29 01:24 UTC
-
-Discovered 129 recent items, 1 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Sources not working: RushLane (failed (415)).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.50 | ev | IN | press.autos India | Royal Enfield to Invest Rs 1,000 Crore in Tamil Nadu for EV Expansion |
-
-By site: press.autos India 1
-By category: ev 1
-- drafted for **press.autos India**: Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu (WordPress ID 1307, 3 review notes)
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
