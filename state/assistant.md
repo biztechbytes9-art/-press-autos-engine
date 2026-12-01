@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-01 09:18 UTC
+
+**press.autos**: 15 pending engine drafts
+- Geely Galaxy M8 debut with 870 PS and 800‑V fast charging: SEO 58/100
+- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
+- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
+- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
+- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
+- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
+- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
+- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
+- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
+**press.autos India**: 21 pending engine drafts
+- Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
+- Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
+- Royal Enfield plans 250cc bike at around Rs 1.2 lakh: SEO 33/100
+- Next‑generation Toyota Fortuner may debut as early as 1 December 2026: SEO 17/100
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-01 05:56 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -461,13 +484,4 @@ Drafts checked this run: 9.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-11-29 11:38 UTC
-
-**press.autos**: 15 pending engine drafts
-- Leapmotor DX SUV filed in China with up to 734 PS power: SEO 58/100
-**press.autos India**: 12 pending engine drafts
-
-Drafts checked this run: 1.
 
