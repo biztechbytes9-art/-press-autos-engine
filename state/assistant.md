@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-01 05:56 UTC
+
+**press.autos**: 14 pending engine drafts
+- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
+- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100; did: 2 Wikimedia Commons photo(s) added with credits
+- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
+- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
+- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
+- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
+- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
+- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
+- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+**press.autos India**: 19 pending engine drafts
+- Royal Enfield plans 250cc bike at around Rs 1.2 lakh: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Next‑generation Toyota Fortuner may debut as early as 1 December 2026: SEO 17/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-01 03:42 UTC
 
 **press.autos**: 12 pending engine drafts
@@ -447,23 +470,4 @@ Drafts checked this run: 12.
 **press.autos India**: 12 pending engine drafts
 
 Drafts checked this run: 1.
-
-<!-- run -->
-# Assistant 2026-11-29 10:41 UTC
-
-**press.autos**: 14 pending engine drafts
-- Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China: SEO 75/100
-- Broc Feeney clinches 2026 Supercars championship in Adelaide finale: SEO 25/100
-- Schwinn Hurricane e-bike launched with 500 W motor and 40‑mile range: SEO 50/100
-- Carro Auction to run twice‑weekly online auctions from December 2026: SEO 17/100
-- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
-- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
-**press.autos India**: 12 pending engine drafts
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 11.
 
