@@ -1,4 +1,39 @@
 <!-- run -->
+# Run 2026-12-01 06:38 UTC
+
+Discovered 149 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 6, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.67 | ev | IN | press.autos India | Honda Alpha Electric SUV Arriving Tomorrow – All Key Highlights So Far |
+| 0.66 | suvs | global | press.autos (main) | Geely Xingyue L Plus, Galaxy M8 – 5-seat hybrid, PHEV SUVs; M8 gets 800V charging, 870 PS, 251 km WLTP EV |
+| 0.63 | trends | IN | press.autos India | Mahindra Garners Over 1.05 Lakh Unit Sales In November 2026 In India |
+| 0.59 | tech | global | press.autos (main) | Forget Tesla’s Megacharger. This Mining Company Is Using 6-MW Chargers |
+| 0.60 | suvs | IN | press.autos India | JSW Motors’ First SUV Receives 1,693 Price Offers, 16 Quote Rs. 2 Crore Each |
+| 0.58 | trends | IN | press.autos India | Two-Wheeler Festive Sales Surge To 43.13 Lakh Units In 2026 |
+| 0.58 | motorcycles | IN | press.autos India | Kawasaki KLE500 India Launch Soon – To Take On Himalayan 750 |
+| 0.55 | trends | IN | press.autos India | Hyundai Sales Nov 2026 – Domestic Up 3%, Exports Up 13.33% |
+| 0.53 | motorcycles | IN | press.autos India | RE Himalayan 750 ADV First Owner Takes Delivery |
+
+By site: press.autos India 7, press.autos (main) 2
+By category: trends 3, suvs 2, motorcycles 2, ev 1, tech 1
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Arriving Tomorrow – All Key Highlights So Far
+- drafted for **press.autos**: Geely Galaxy M8 debut with 870 PS and 800‑V fast charging (WordPress ID 4372, 4 review notes)
+- drafted for **press.autos India**: Mahindra November 2026 sales rise 14% to 105,624 units (WordPress ID 1361, 3 review notes)
+- skipped (no readable source): Forget Tesla’s Megacharger. This Mining Company Is Using 6-MW Chargers
+- drafted for **press.autos India**: Kawasaki KLE500 to launch in India by fiscal year‑end (WordPress ID 1362, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), insideevs.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-01 04:19 UTC
 
 Discovered 162 recent items, 8 candidate stories above score 0.45.
@@ -605,17 +640,6 @@ Daily limits reached; nothing to do.
 # Run 2026-11-28 20:57 UTC
 
 Discovered 155 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Sources not working: RushLane (failed (415)).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-28 19:01 UTC
-
-Discovered 153 recent items, 9 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
 GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
 Sources not working: RushLane (failed (415)).
