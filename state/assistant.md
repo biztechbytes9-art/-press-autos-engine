@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-01 17:35 UTC
+
+**press.autos**: 20 pending engine drafts
+- Ford to close Cologne plant in June 2028, ending Explorer EV production: SEO 50/100; did: 2 Wikimedia Commons photo(s) added with credits
+- KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct: SEO 58/100
+- 2028 BMW M3 Touring electric wagon spotted with 838 hp: SEO 58/100
+- West Surrey Racing to run up to four cars in 2027 BTCC season: SEO 42/100
+- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100
+- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
+- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
+- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
+- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
+- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
+- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
+- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+**press.autos India**: 23 pending engine drafts
+- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
+- Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-01 14:54 UTC
 
 **press.autos**: 19 pending engine drafts
@@ -471,26 +494,4 @@ Drafts checked this run: 7.
 - Foxconn registers Model A+ electric SUV design in India: SEO 33/100
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-11-29 15:28 UTC
-
-**press.autos**: 18 pending engine drafts
-- MotoGP Valencia Grand Prix 2026: Raul Fernandez wins, Marc Marquez retires: SEO 58/100
-- BYD Whale MPV unveiled with over 900 km electric range: SEO 67/100
-- Manuel Gonzalez clinches 2026 Moto2 championship by 2.5 points: SEO 58/100
-- Schwinn Hurricane e-bike launched with 500 W motor and 40‑mile range: SEO 50/100
-- Carro Auction to run twice‑weekly online auctions from December 2026: SEO 17/100
-- Mercedes posts frightening pace at Qatar Grand Prix, edging McLaren by almost ha: SEO 17/100
-- Volkswagen Golf GTI 1976 limited edition unveiled with 325 hp: SEO 75/100
-- Suzuki Ignis EV confirmed for Europe from summer 2027: SEO 67/100
-- Volkswagen ID. Cross R-Line adds GTI‑matching 223 hp power: SEO 42/100
-**press.autos India**: 13 pending engine drafts
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-- FASTag Annual Pass: eligibility, cost and how to activate: SEO 67/100
-
-Drafts checked this run: 14.
 
