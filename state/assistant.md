@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-01 21:43 UTC
+
+**press.autos**: 20 pending engine drafts
+- KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct: SEO 58/100
+- 2028 BMW M3 Touring electric wagon spotted with 838 hp: SEO 58/100
+- West Surrey Racing to run up to four cars in 2027 BTCC season: SEO 42/100
+- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100
+- Geely Galaxy M8 debut with 870 PS and 800‑V fast charging: SEO 58/100
+- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
+- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
+- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
+- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
+- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
+- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
+- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
+- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
+- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
+- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
+**press.autos India**: 23 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-01 19:35 UTC
 
 - press.autos: skipped (https://press.autos is not set up yet (HTTP 307).)
@@ -475,19 +498,4 @@ Drafts checked this run: 3.
 - Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
 
 Drafts checked this run: 3.
-
-<!-- run -->
-# Assistant 2026-11-29 17:29 UTC
-
-**press.autos**: 9 pending engine drafts
-- MotoGP Valencia Grand Prix 2026: Raul Fernandez wins, Marc Marquez retires: SEO 58/100
-- Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China: SEO 75/100
-- Broc Feeney clinches 2026 Supercars championship in Adelaide finale: SEO 25/100
-**press.autos India**: 13 pending engine drafts
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-
-Drafts checked this run: 7.
 
