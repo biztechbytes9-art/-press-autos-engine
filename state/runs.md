@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-01 02:02 UTC
+
+Discovered 169 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 1 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.62 | ev | global | press.autos (main) | Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It |
+| 0.55 | trends | IN | press.autos India | 5+ New Car Launches Happening In December 2026 – Toyota To VW |
+| 0.54 | compare | US | press.autos (main) | The Kia EV3 or Chevy Equinox EV — which offers more range for less? |
+| 0.49 | motorcycles | IN | press.autos India | 200cc To 350cc Motorcycle Sales Oct 2026 – Ronin, Pulsar, KTM, Avenger, V Strom, Apache RTX, Xtreme |
+| 0.45 | reviews | IN | press.autos India | VinFast VF5 First Drive Review: Can This Vietnamese EV Take on the Tata? |
+
+By site: press.autos India 3, press.autos (main) 2
+By category: ev 1, trends 1, compare 1, motorcycles 1, reviews 1
+- skipped (no readable source): Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It
+- drafted for **press.autos India**: Next‑generation Toyota Fortuner may debut as early as 1 December 2026 (WordPress ID 1352, 11 review notes)
+- drafted for **press.autos**: 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV (WordPress ID 4359, 5 review notes)
+- drafted for **press.autos**: TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026 (WordPress ID 4361, 6 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-11-30 23:23 UTC
 
 Discovered 178 recent items, 9 candidate stories above score 0.45.
@@ -568,16 +598,6 @@ Daily limits reached; nothing to do.
 Discovered 163 recent items, 11 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
 GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-28 14:59 UTC
-
-Discovered 191 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 34 items (1 searches ok, 3 failed, 3 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
