@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-01 22:05 UTC
+
+Discovered 206 recent items, 17 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 5 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-01 20:12 UTC
 
 Discovered 205 recent items, 19 candidate stories above score 0.45.
@@ -683,29 +693,4 @@ By category: ev 2, motorcycles 1, used-cars 1, suvs 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-29 05:21 UTC
-
-Discovered 122 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 4 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.58 | commercial | MX | press.autos (main) | Mexico creates Latin America first national financing programme to help small businesses switch to electric freight vehicles |
-| 0.52 | suvs | IN | press.autos India | Hyundai Starts Developing A Toyota Innova Rival For India |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: commercial 1, suvs 1
-- drafted for **press.autos**: Mexico launches ElectroPyME programme to fund 300 electric freight vehicles (WordPress ID 4190, 3 review notes)
-- drafted for **press.autos India**: Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag (WordPress ID 1311, 5 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
