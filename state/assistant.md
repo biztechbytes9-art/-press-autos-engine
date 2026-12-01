@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-01 11:56 UTC
+
+**press.autos**: 16 pending engine drafts
+- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Geely Galaxy M8 debut with 870 PS and 800‑V fast charging: SEO 58/100
+- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
+- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
+- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
+- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
+- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
+- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
+- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+**press.autos India**: 23 pending engine drafts
+- Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
+- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
+- Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
+- Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
+- Royal Enfield plans 250cc bike at around Rs 1.2 lakh: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-01 09:18 UTC
 
 **press.autos**: 15 pending engine drafts
@@ -464,24 +487,4 @@ Drafts checked this run: 14.
 - Royal Enfield Himalayan 750 launches in India at Rs 4.89 lakh: SEO 42/100
 
 Drafts checked this run: 9.
-
-<!-- run -->
-# Assistant 2026-11-29 12:41 UTC
-
-**press.autos**: 15 pending engine drafts
-- Leapmotor DX SUV filed in China with up to 734 PS power: SEO 58/100
-- Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China: SEO 75/100
-- Broc Feeney clinches 2026 Supercars championship in Adelaide finale: SEO 25/100
-- Williams cost cap breach of £627,000 confirmed: SEO 58/100
-- Bajaj Pulsar leads 150‑200 cc segment with 65,292 units in Oct 2026: SEO 17/100
-- Hankook eyes F1 tyre supply contract as Pirelli’s reign continues: SEO 25/100
-- Prevost H3-45 Electric coach unveiled with 600 hp and 250‑mile range: SEO 67/100
-- Brodie Kostecki wins inaugural Friday race at Adelaide 500: SEO 33/100
-**press.autos India**: 12 pending engine drafts
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-
-Drafts checked this run: 12.
 
