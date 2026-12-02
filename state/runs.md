@@ -1,4 +1,40 @@
 <!-- run -->
+# Run 2026-12-02 06:24 UTC
+
+Discovered 166 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.72 | ev | DE | press.autos (main) | Ford To End Car Production In Germany After Over 100 Years |
+| 0.65 | trends | IN | press.autos India | Tata Crosses 4 Lakh EV Sales, Delivers 25,000+ Cars During Diwali |
+| 0.68 | motorsport | global | press.autos (main) | MotoGP’s 850 cc era begins at Valencia, Quartararo fastest on Honda |
+| 0.59 | trends | IN | press.autos India | Electric car sales take the fast lane in Nov, Tata Motors retains lead |
+| 0.61 | suvs | TH | press.autos (main) | New Honda Avancier Hybrid SUV Thailand Launch Price 1.88m Baht (Rs 51.5 L) – Fortuner Rival |
+| 0.54 | motorcycles | IN | press.autos India | Royal Enfield Reports 1.10 Lakh+ Bike Sales In Nov 2026, Up 10% |
+| 0.59 | ev | TH | press.autos (main) | Xpeng L05 launched in Thailand – sole Long Range Plus; 500 km WLTP, 249 PS RWD, larger than L03; RM146k |
+| 0.54 | trends | IN | press.autos India | India&#039;s PV dispatches rise in November; Maruti, Tata, Hyundai post growth, MG leads at 51% |
+| 0.57 | suvs | TH | press.autos (main) | Honda ZR-V Price Hiked By Rs 2 Lakh – First Two Batches Sold Out |
+| 0.48 | trends | IN | press.autos India | Toyota Sells Nearly 27,000 Cars In November 2026 In India |
+| 0.56 | commercial | MY | press.autos (main) | TQ Wuling Porta EV rolls off the line at Tan Chong’s Segambut plant – electric van is the 2nd CKD Wuling |
+
+By site: press.autos (main) 6, press.autos India 5
+By category: trends 4, ev 2, suvs 2, motorsport 1, motorcycles 1, commercial 1
+- drafted for **press.autos**: Ford to cease production at Cologne Niehl plant in June 2028 (WordPress ID 4401, 4 review notes)
+- drafted for **press.autos**: First 2027 MotoGP pre‑season test: Quartararo fastest on Honda at Valencia (global) (WordPress ID 4402, 5 review notes)
+- skipped (no readable source): Electric car sales take the fast lane in Nov, Tata Motors retains lead
+- drafted for **press.autos**: Honda Avancier Hybrid SUV launched in Thailand at 1.889 million Baht (WordPress ID 4403, 9 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), media.ford.com (HTTP 503 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-02 02:25 UTC
 
 Discovered 184 recent items, 13 candidate stories above score 0.45.
@@ -654,29 +690,4 @@ By category: ev 3, motorsport 3, commercial 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-29 11:01 UTC
-
-Discovered 107 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Sources not working: RushLane (failed (415)).
-Room left today: press.autos 4, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.61 | ev | CN | press.autos (main) | Leapmotor DX filed in China – five-seat SUV on D19 wheelbase, EREV or EV, up to 734 PS |
-| 0.59 | suvs | CN | press.autos (main) | Jetour R700 debuts in Guangzhou – boxy luxury SUV, softer G700 sibling; Chris Bangle consulted |
-| 0.56 | commercial | CN | press.autos (main) | Nissan NV200 finally facelifted in China – PHEV with 100 km EV range, AWD version with ladder |
-| 0.55 | suvs | CN | press.autos (main) | All-new Chery Tiggo 8 Plus revealed – longer wheelbase than Tiggo 9, 5.1 kWh non-plug-in hybrid |
-
-By site: press.autos (main) 4
-By category: suvs 2, ev 1, commercial 1
-- drafted for **press.autos**: Leapmotor DX SUV filed in China with up to 734 PS power (WordPress ID 4202, 3 review notes)
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
