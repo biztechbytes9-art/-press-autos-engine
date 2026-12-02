@@ -1,4 +1,45 @@
 <!-- run -->
+# Run 2026-12-02 08:48 UTC
+
+Discovered 169 recent items, 19 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 4 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 6, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.79 | ev | IN | press.autos India | Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs |
+| 0.69 | trends | DE | press.autos (main) | Fully electric cars just outsold gas cars over a year in an EU first |
+| 0.72 | ev | IN | press.autos India | Honda Alpha Electric SUV Launch Price Rs 18.99 L, Baas Rs 10.89 L – 51.3 kWh, 502 km Range |
+| 0.68 | ev | global | press.autos (main) | The Lucid Gravity Just Set A New EV Range Record |
+| 0.62 | trends | IN | press.autos India | Tata Crosses 4 Lakh EV Sales, Delivers 25,000+ Cars During Diwali |
+| 0.66 | reviews | global | press.autos (main) | Volkswagen Golf GTI 1976 revealed for nameplate’s 50th anniversary – 325 PS, six-speed manual only, 1,976 units |
+| 0.56 | ev | IN | press.autos India | MG M9 Gets Past 3,000 Unit Sales, Becomes India’s Best-Selling Luxury EV |
+| 0.66 | ev | US | press.autos (main) | Audi Just Scrapped Its Cheapest EV In America |
+| 0.56 | motorcycles | IN | press.autos India | Updated Bajaj Dominar 400 Gets 5-Inch TFT, Launched At Rs. 2.14 Lakh |
+| 0.58 | tech | global | press.autos (main) | Mercedes-Benz Is Bringing Meta's AI Glasses Into Its Cars |
+| 0.50 | reviews | IN | press.autos India | Honda ZR-V Price Increased by Rs 2 Lakh, Now Costs Rs 50 Lakh |
+| 0.55 | reviews | global | press.autos (main) | Mazda Bumps 2027 MX-5 Miata Prices And Adds Zinc Green Metallic |
+| 0.49 | reviews | IN | press.autos India | Honda ZR-V Price Hiked By Rs 2 Lakh – First Two Batches Sold Out |
+| 0.53 | commercial | MY | press.autos (main) | TQ Wuling Porta EV rolls off the line at Tan Chong’s Segambut plant – electric van is the 2nd CKD Wuling |
+
+By site: press.autos India 7, press.autos (main) 7
+By category: ev 5, reviews 4, trends 2, motorcycles 1, tech 1, commercial 1
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs
+- drafted for **press.autos**: Electric cars outsold gasoline in EU for first full year (WordPress ID 4407, 2 review notes)
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Launch Price Rs 18.99 L, Baas Rs 10.89 L – 51.3 kWh, 502 km Range
+- skipped (no readable source): The Lucid Gravity Just Set A New EV Range Record
+- drafted for **press.autos India**: Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali (WordPress ID 1377, 3 review notes)
+- drafted for **press.autos**: Volkswagen Golf GTI 1976 special edition unveiled with 325 PS and manual gearbox (WordPress ID 4409, 3 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), insideevs.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-02 06:24 UTC
 
 Discovered 166 recent items, 11 candidate stories above score 0.45.
@@ -658,36 +699,4 @@ By category: motorsport 3, ev 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x2), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-29 13:13 UTC
-
-Discovered 125 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 3, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.69 | ev | global | press.autos (main) | BYD Whale MPV debuts in Guangzhou – EV with 900 km CLTC range or PHEV, Flash Charging; Q1 2027 |
-| 0.59 | ev | IN | press.autos India | iPhone Assembler To Making Cars – Foxconn Electric SUV Patented In India |
-| 0.61 | ev | CA | press.autos (main) | Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota |
-| 0.61 | motorsport | global | press.autos (main) | Gonzalez beats Guevara to 2026 Moto2 title in tense Valencia finale |
-| 0.58 | commercial | CN | press.autos (main) | Nissan NV200 finally facelifted in China – PHEV with 100 km EV range, AWD version with ladder |
-| 0.56 | motorsport | global | press.autos (main) | Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull |
-| 0.55 | motorsport | global | press.autos (main) | McLaren asks for "clear guidance" as Pirelli maintains Qatar GP stint limit |
-
-By site: press.autos (main) 6, press.autos India 1
-By category: ev 3, motorsport 3, commercial 1
-- drafted for **press.autos**: BYD Whale MPV unveiled with over 900 km electric range (WordPress ID 4205, 4 review notes)
-- drafted for **press.autos India**: Foxconn registers Model A+ electric SUV design in India (WordPress ID 1319, 3 review notes)
-- skipped (no readable source): Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota
-- drafted for **press.autos**: Manuel Gonzalez clinches 2026 Moto2 championship by 2.5 points (WordPress ID 4207, 2 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
