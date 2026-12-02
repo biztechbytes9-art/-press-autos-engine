@@ -1,4 +1,42 @@
 <!-- run -->
+# Run 2026-12-02 02:25 UTC
+
+Discovered 184 recent items, 13 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.71 | ev | CN | press.autos (main) | Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price |
+| 0.56 | suvs | IN | press.autos India | Renault Duster 1.3L MPFI Turbo 140 PS Confirmed In Owner’s Manual – Launch Soon? |
+| 0.62 | tech | global | press.autos (main) | EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News |
+| 0.52 | ev | IN | press.autos India | New Honda Alpha EV Global Debut Tomorrow: Here Is What to Expect |
+| 0.61 | ev | global | press.autos (main) | 623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record |
+| 0.49 | ev | IN | press.autos India | EV charging expansion must prioritise demand, reliability and interoperability, say industry leaders |
+| 0.59 | ev | US | press.autos (main) | Audi Has Scrapped Its Cheapest EV In The U.S. |
+| 0.48 | trends | IN | press.autos India | Kia Sales Nov 2026 Crosses 27k – Premium Service Launched For Sorento Owners |
+| 0.56 | commercial | US | press.autos (main) | Coming to America: Janus battery-swap electric semi gets to work in the US |
+| 0.47 | trends | IN | press.autos India | Tata Motors EV Sales Surge 101% In November 2026, Overall Sales Up 5% |
+| 0.47 | ev | IN | press.autos India | Luxury EV buyers no longer need convincing as demand shifts to model choices, says Santosh Iyer |
+| 0.46 | trends | IN | press.autos India | Hero MotoCorp Sales Nov 2026 – 5.29 Lakh Domestic, VIDA Retail Up 106% |
+| 0.45 | tech | IN | press.autos India | India must own critical EV technologies to become global manufacturing hub, say industry leaders at ETAuto EV Conclave |
+
+By site: press.autos India 8, press.autos (main) 5
+By category: ev 6, trends 3, tech 2, suvs 1, commercial 1
+- drafted for **press.autos**: Mercedes-Benz C-Class EV launches in China with 68 kWh battery (WordPress ID 4396, 5 review notes)
+- drafted for **press.autos India**: Renault Duster to get 140 PS 1.3 L MPFI Turbo engine (WordPress ID 1371, 3 review notes)
+- skipped (no readable source): EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News
+- drafted for **press.autos India**: Honda Alpha EV to debut in India on 2 December 2026 (WordPress ID 1373, 4 review notes)
+
+Source pages that couldn't be read: insideevs.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-01 23:55 UTC
 
 Discovered 200 recent items, 16 candidate stories above score 0.45.
@@ -641,36 +679,4 @@ By category: suvs 2, ev 1, commercial 1
 - drafted for **press.autos**: Leapmotor DX SUV filed in China with up to 734 PS power (WordPress ID 4202, 3 review notes)
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-29 09:05 UTC
-
-Discovered 113 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 2 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | ev | CN | press.autos (main) | Zeekr 8X EV filed in China – pure electric version of PHEV SUV gets 925 PS, 260 km/h top speed |
-| 0.62 | ev | IN | press.autos India | Honda Alpha Electric SUV Teased Again – Illuminated H Logo, LED Light, Big Touchscreen |
-| 0.60 | motorsport | global | press.autos (main) | Supercars Adelaide: Feeney seals title with victory in finale |
-| 0.55 | motorcycles | IN | press.autos India | Bajaj’s Upcoming Adventure And Electric Motorcycles |
-| 0.58 | motorsport | global | press.autos (main) | 2026 F1 Qatar Grand Prix starting grid |
-| 0.53 | motorsport | global | press.autos (main) | Marc Marquez ahead of MotoGP farewell: ‘Emotions making it difficult to perform’ |
-| 0.53 | motorsport | global | press.autos (main) | Alex Marquez to miss Valencia GP due to severe bronchospasm |
-
-By site: press.autos (main) 5, press.autos India 2
-By category: motorsport 4, ev 2, motorcycles 1
-- drafted for **press.autos**: Zeekr 8X EV filing shows 925 PS and 260 km/h top speed in China (WordPress ID 4197, 4 review notes)
-- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Teased Again – Illuminated H Logo, LED Light, Big Touchscreen
-- drafted for **press.autos**: Broc Feeney clinches 2026 Supercars championship in Adelaide finale (WordPress ID 4199, 2 review notes)
-- drafted for **press.autos India**: Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price (WordPress ID 1316, 4 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
