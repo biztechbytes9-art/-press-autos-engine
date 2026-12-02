@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-02 18:40 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 24 pending engine drafts
+- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100; did: 2 Wikimedia Commons photo(s) added with credits
+- TVS iQube ST price and specs announced with Android Auto: SEO 58/100
+- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
+- Renault Duster to get 140 PS 1.3 L MPFI Turbo engine: SEO 25/100
+- Honda Alpha EV to debut in India on 2 December 2026: SEO 67/100
+- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
+- Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
+- Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
+- Royal Enfield plans 250cc bike at around Rs 1.2 lakh: SEO 33/100
+- Next‑generation Toyota Fortuner may debut as early as 1 December 2026: SEO 17/100
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-02 15:59 UTC
 
 **press.autos**: 28 pending engine drafts
@@ -569,19 +592,6 @@ Drafts checked this run: 7.
 - Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 - Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
-
-Drafts checked this run: 5.
-
-<!-- run -->
-# Assistant 2026-11-30 02:08 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 11 pending engine drafts
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 5.
 
