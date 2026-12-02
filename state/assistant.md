@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-02 04:00 UTC
+
+**press.autos**: 21 pending engine drafts
+- Mercedes-Benz C-Class EV launches in China with 68 kWh battery: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
+- KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct: SEO 58/100
+- 2028 BMW M3 Touring electric wagon spotted with 838 hp: SEO 58/100
+- West Surrey Racing to run up to four cars in 2027 BTCC season: SEO 42/100
+- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100
+- Geely Galaxy M8 debut with 870 PS and 800‑V fast charging: SEO 58/100
+- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
+- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
+- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
+- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
+- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
+- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
+- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
+- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
+- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
+**press.autos India**: 25 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-02 01:21 UTC
 
 **press.autos**: 20 pending engine drafts
@@ -511,13 +534,4 @@ Drafts checked this run: 3.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-11-29 20:34 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 11 pending engine drafts
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-
-Drafts checked this run: 1.
 
