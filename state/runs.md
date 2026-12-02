@@ -1,4 +1,43 @@
 <!-- run -->
+# Run 2026-12-02 16:34 UTC
+
+Discovered 197 recent items, 21 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 2, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | motorsport | global | press.autos (main) | Verstappen to contest 2027 Daytona 24 Hours with Mercedes |
+| 0.64 | motorcycles | IN | press.autos India | Bajaj Dominar 400 Updated With 5-Inch TFT Display, Priced At Rs. 2.14 Lakh |
+| 0.64 | ev | US | press.autos (main) | Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US |
+| 0.57 | suvs | IN | press.autos India | Volkswagen Taigun Crosses 1 Lakh Sales in India After 5 Years |
+| 0.61 | suvs | US | press.autos (main) | Another Acura SUV Bites The Dust |
+| 0.56 | suvs | IN | press.autos India | Honda ZR-V Price Increased To Rs. 50 Lakh After Introductory Offer Ends |
+| 0.61 | suvs | global | press.autos (main) | BMW Is Going Maybach Hunting With Alpina B7 And XB7 In 2027 |
+| 0.56 | ev | IN | press.autos India | This Indian Electric Motorcycle Startup Is Doing What So Many Others Couldn't |
+| 0.54 | motorsport | global | press.autos (main) | Five things to look out for at F1's Abu Dhabi GP |
+| 0.56 | suvs | IN | press.autos India | Volkswagen Taigun Sales Cross 1 Lakh, 2027 Compact SUV Next |
+| 0.53 | ev | CN | press.autos (main) | BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get |
+| 0.51 | ev | IN | press.autos India | BMW India eyes over 30% EV penetration in 2027, calls for review of Delhi’s ₹30 lakh EV tax threshold |
+| 0.53 | reviews | global | press.autos (main) | Subaru BRZ ZC15 Price Revealed, But Only 300 Are Being Made |
+| 0.49 | trends | IN | press.autos India | November 2026 Sets Wholesale Sales and Production Records for MG |
+| 0.53 | used-cars | global | press.autos (main) | Steve McQueen's Porsche 917K Is Going To Auction For The Second Time In Two Years |
+
+By site: press.autos (main) 8, press.autos India 7
+By category: suvs 5, ev 4, motorsport 2, motorcycles 1, reviews 1, trends 1, used-cars 1
+- drafted for **press.autos**: Max Verstappen to race in 2027 Daytona 24 Hours with Mercedes (WordPress ID 4426, 4 review notes)
+- drafted for **press.autos India**: Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display (WordPress ID 1381, 10 review notes)
+- drafted for **press.autos**: Toyota Highlander EV announced with 315‑mile range and US‑made batteries (WordPress ID 4427, 4 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1), pressroom.toyota.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-02 12:29 UTC
 
 Discovered 166 recent items, 16 candidate stories above score 0.45.
@@ -699,16 +738,6 @@ Daily limits reached; nothing to do.
 Discovered 133 recent items, 9 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
 GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-29 16:59 UTC
-
-Discovered 137 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 7 items (1 searches ok, 3 failed, 3 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
