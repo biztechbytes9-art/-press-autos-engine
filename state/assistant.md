@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-02 06:55 UTC
+
+**press.autos**: 24 pending engine drafts
+- Honda Avancier Hybrid SUV launched in Thailand at 1.889 million Baht: SEO 25/100
+- First 2027 MotoGP pre‑season test: Quartararo fastest on Honda at Valencia (glob: SEO 42/100
+- Ford to cease production at Cologne Niehl plant in June 2028: SEO 50/100
+- Mercedes-Benz C-Class EV launches in China with 68 kWh battery: SEO 33/100
+- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
+- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
+- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
+**press.autos India**: 25 pending engine drafts
+- Honda Alpha EV to debut in India on 2 December 2026: SEO 67/100
+- Renault Duster to get 140 PS 1.3 L MPFI Turbo engine: SEO 25/100
+- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
+- Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
+- Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
+- Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-02 04:00 UTC
 
 **press.autos**: 21 pending engine drafts
@@ -522,16 +545,4 @@ Drafts checked this run: 0.
 - Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
 
 Drafts checked this run: 3.
-
-<!-- run -->
-# Assistant 2026-11-29 21:32 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 11 pending engine drafts
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-
-Drafts checked this run: 4.
 
