@@ -1,4 +1,20 @@
 <!-- run -->
+# Assistant 2026-12-02 23:39 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 15 pending engine drafts
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
+- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+
+Drafts checked this run: 8.
+
+<!-- run -->
 # Assistant 2026-12-02 20:50 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -584,19 +600,4 @@ Drafts checked this run: 11.
 - Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-11-30 05:55 UTC
-
-**press.autos**: 3 pending engine drafts
-- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
-- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
-**press.autos India**: 12 pending engine drafts
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-
-Drafts checked this run: 7.
 
