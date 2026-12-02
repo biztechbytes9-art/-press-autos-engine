@@ -1,4 +1,25 @@
 <!-- run -->
+# Assistant 2026-12-02 01:21 UTC
+
+**press.autos**: 20 pending engine drafts
+- Ford to close Cologne plant in June 2028, ending Explorer EV production: SEO 50/100
+**press.autos India**: 23 pending engine drafts
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
+- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
+- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
+- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
+- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
+
+Drafts checked this run: 13.
+
+<!-- run -->
 # Assistant 2026-12-01 23:28 UTC
 
 **press.autos**: 20 pending engine drafts
@@ -499,15 +520,4 @@ Drafts checked this run: 4.
 - Foxconn registers Model A+ electric SUV design in India: SEO 33/100
 
 Drafts checked this run: 1.
-
-<!-- run -->
-# Assistant 2026-11-29 19:39 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 11 pending engine drafts
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-
-Drafts checked this run: 3.
 
