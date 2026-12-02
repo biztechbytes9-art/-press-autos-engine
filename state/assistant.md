@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-02 15:59 UTC
+
+**press.autos**: 28 pending engine drafts
+- Porsche 718 Boxster EV design sketch revealed, launch set for Q1 2027: SEO 58/100
+- Mercedes-Benz S-Class facelift launched in Malaysia with prices from RM949,888: SEO 42/100
+- Electric cars outsold gasoline in EU for first full year: SEO 50/100
+- Mercedes-Benz C-Class EV launches in China with 68 kWh battery: SEO 33/100
+- KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct: SEO 58/100
+- 2028 BMW M3 Touring electric wagon spotted with 838 hp: SEO 58/100
+- West Surrey Racing to run up to four cars in 2027 BTCC season: SEO 42/100
+- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100
+- Geely Galaxy M8 debut with 870 PS and 800‑V fast charging: SEO 58/100
+- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
+- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
+- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
+- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
+- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
+**press.autos India**: 27 pending engine drafts
+- TVS iQube ST price and specs announced with Android Auto: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-02 12:50 UTC
 
 **press.autos**: 28 pending engine drafts
@@ -561,15 +584,4 @@ Drafts checked this run: 5.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 5.
-
-<!-- run -->
-# Assistant 2026-11-30 00:32 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 11 pending engine drafts
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-
-Drafts checked this run: 3.
 
