@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-03 20:51 UTC
+
+**press.autos**: 4 pending engine drafts
+- Ford Fathom EV pickup priced at $28,350 launches in 2027: SEO 50/100
+- Project Rally One confident of Monte Carlo WRC debut: SEO 50/100
+- Stellantis recalls 15 2026 Dodge Durango SUVs in US over powertrain error: SEO 33/100
+- Baltimore Gas and Electric offers GM EV drivers up to $120 annual credit for sch: SEO 42/100
+**press.autos India**: 21 pending engine drafts
+- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
+- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
+- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
+- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-03 18:42 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -607,27 +630,4 @@ Drafts checked this run: 0.
 - Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-11-30 17:51 UTC
-
-**press.autos**: 10 pending engine drafts
-- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
-- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
-- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
-- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
-**press.autos India**: 17 pending engine drafts
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-
-Drafts checked this run: 15.
 
