@@ -1,4 +1,23 @@
 <!-- run -->
+# Assistant 2026-12-03 23:29 UTC
+
+**press.autos**: 4 pending engine drafts
+- Ford Fathom EV pickup priced at $28,350 launches in 2027: SEO 50/100
+**press.autos India**: 21 pending engine drafts
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+
+Drafts checked this run: 11.
+
+<!-- run -->
 # Assistant 2026-12-03 20:51 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -610,24 +629,4 @@ Drafts checked this run: 15.
 **press.autos India**: 17 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-11-30 19:52 UTC
-
-**press.autos**: 10 pending engine drafts
-- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
-- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
-- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
-- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
-- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
-- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
-**press.autos India**: 17 pending engine drafts
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-
-Drafts checked this run: 12.
 
