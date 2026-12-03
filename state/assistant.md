@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-03 07:10 UTC
+
+**press.autos**: 4 pending engine drafts
+- Proton sales top 200,000 units in 2026, up 41% year‑to‑date: SEO 33/100
+- Mercedes-Benz to offer Meta AI glasses for US drivers in 2027: SEO 25/100
+- Hyundai Santa Fe EREV promises 600‑mile range from 2027 (global): SEO 67/100
+- McLaren MCL 820 hybrid sports car confirmed for 2027 launch: SEO 58/100
+**press.autos India**: 20 pending engine drafts
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100; did: 1 Wikimedia Commons photo(s) added with credits, official video embedded (Mahindra Electric Origin SUVs)
+- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
+- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-03 04:21 UTC
 
 **press.autos**: 3 pending engine drafts
@@ -581,21 +604,4 @@ Drafts checked this run: 12.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-11-30 11:44 UTC
-
-**press.autos**: 8 pending engine drafts
-- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
-- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
-- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
-- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
-- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
-**press.autos India**: 16 pending engine drafts
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-
-Drafts checked this run: 9.
 
