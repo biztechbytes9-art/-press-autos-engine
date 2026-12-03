@@ -1,4 +1,26 @@
 <!-- run -->
+# Assistant 2026-12-03 18:42 UTC
+
+**press.autos**: 4 pending engine drafts
+- Ford Fathom EV pickup priced at $28,350 launches in 2027: SEO 50/100
+- Project Rally One confident of Monte Carlo WRC debut: SEO 50/100
+- Stellantis recalls 15 2026 Dodge Durango SUVs in US over powertrain error: SEO 33/100
+- Baltimore Gas and Electric offers GM EV drivers up to $120 annual credit for sch: SEO 42/100
+**press.autos India**: 21 pending engine drafts
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+
+Drafts checked this run: 14.
+
+<!-- run -->
 # Assistant 2026-12-03 16:12 UTC
 
 **press.autos**: 3 pending engine drafts
@@ -608,12 +630,4 @@ Drafts checked this run: 12.
 - Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-11-30 16:46 UTC
-
-**press.autos**: 10 pending engine drafts
-**press.autos India**: 17 pending engine drafts
-
-Drafts checked this run: 0.
 
