@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-03 02:39 UTC
+
+Discovered 178 recent items, 8 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.58 | tech | global | press.autos (main) | Mercedes And Meta Want To Make Smart Glasses Work With Your Car |
+| 0.55 | trends | IN | press.autos India | Nissan Sales More Than Double In FY27, November Volumes Surge By 43% |
+| 0.49 | suvs | IN | press.autos India | Honda ZR-V Price Increased To Rs. 50 Lakh After Introductory Offer Ends |
+| 0.49 | suvs | IN | press.autos India | Volkswagen Taigun Sales Cross 1 Lakh, 2027 Compact SUV Next |
+| 0.45 | trends | IN | press.autos India | November 2026 Sets Wholesale Sales and Production Records for MG |
+| 0.45 | trends | IN | press.autos India | Renault India November 2026 Sales Up 11.2 percent |
+
+By site: press.autos India 5, press.autos (main) 1
+By category: trends 3, suvs 2, tech 1
+- drafted for **press.autos**: Mercedes-Benz to offer Meta AI glasses for US drivers in 2027 (WordPress ID 4645, 4 review notes)
+- drafted for **press.autos India**: Nissan India sales surge 43% in November, FY27 volumes double (WordPress ID 1494, 3 review notes)
+- drafted for **press.autos India**: Honda ZR-V price rises to Rs 50 lakh after introductory offer ends (WordPress ID 1495, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-03 00:10 UTC
 
 Discovered 190 recent items, 14 candidate stories above score 0.45.
@@ -772,27 +802,4 @@ By category: ev 1, motorcycles 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-30 01:30 UTC
-
-Discovered 131 recent items, 1 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 8 items (1 searches ok, 4 failed, 2 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.53 | motorsport | global | press.autos (main) | Lewis Hamilton reveals "crazy" steering wheel issue that cost him up to eight seconds in Qatar GP |
-
-By site: press.autos (main) 1
-By category: motorsport 1
-- model page update queued for **Mercedes‑AMG F1 W14** (press.autos) (new page created, pending): Lewis Hamilton reveals "crazy" steering wheel issue that cost him up to eight seconds in Qatar GP
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
