@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-03 20:07 UTC
+
+Discovered 223 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-03 18:11 UTC
 
 Discovered 223 recent items, 18 candidate stories above score 0.45.
@@ -827,37 +837,6 @@ By category: suvs 3, ev 2, motorsport 2, motorcycles 1
 - drafted for **press.autos**: Toyota Highlander 9X range‑extender SUV production slated for April 2027 in China (WordPress ID 4346, 6 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-30 09:45 UTC
-
-Discovered 115 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | evs | CN | press.autos (main) | Second-gen GWM Wey Lanshan launched in China – boxy 693 PS PHEV SUV, 350 km EV range; fr RM166k |
-| 0.60 | commercial | IN | press.autos India | Olectra to launch six indigenous e-trucks, working on made-in-India bus platform: MD Mahesh Babu |
-| 0.61 | evs | CN | press.autos (main) | Dongfeng EP7 debuts – EV sedan with Huawei ADS, CATL battery swap; 1,010 km version planned |
-| 0.57 | ev | IN | press.autos India | New Electric Scooter Patented In India – Next From Keeway? |
-| 0.54 | suvs | IN | press.autos India | JSW Motors Jaecoo J5-Based SUV Spied Undisguised in India |
-| 0.50 | suvs | IN | press.autos India | Nissan Terrano To Come Back But This Time As Fortuner Rival |
-
-By site: press.autos India 4, press.autos (main) 2
-By category: evs 2, suvs 2, commercial 1, ev 1
-- drafted for **press.autos**: Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China (WordPress ID 4339, 3 review notes)
-- skipped (no readable source): Olectra to launch six indigenous e-trucks, working on made-in-India bus platform: MD Mahesh Babu
-- drafted for **press.autos India**: Keeway TecoJet electric scooter patented in India, launch speculated (WordPress ID 1342, 6 review notes)
-- drafted for **press.autos India**: JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads (WordPress ID 1344, 5 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
