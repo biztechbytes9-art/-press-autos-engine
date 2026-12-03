@@ -1,4 +1,43 @@
 <!-- run -->
+# Run 2026-12-03 00:10 UTC
+
+Discovered 190 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | ev | global | press.autos (main) | Honda Alpha Debuts As Brand's First Made In India Electric Car And Will Be Sold In Europe |
+| 0.51 | ev | IN | press.autos India | BMW India eyes over 30% EV penetration in 2027, calls for review of Delhi’s ₹30 lakh EV tax threshold |
+| 0.64 | ev | global | press.autos (main) | Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV |
+| 0.50 | motorcycles | IN | press.autos India | Royal Enfield Plans New 250cc Bikes, Launch Expected Next Fiscal |
+| 0.58 | reviews | global | press.autos (main) | McLaren McL 820 Arrives In 2027 With Two Variants And Twin-Turbo V6 Hybrid Power |
+| 0.50 | suvs | IN | press.autos India | Honda ZR-V Price Increased To Rs. 50 Lakh After Introductory Offer Ends |
+| 0.56 | tech | global | press.autos (main) | Mercedes And Meta Want To Make Smart Glasses Work With Your Car |
+| 0.50 | suvs | IN | press.autos India | Volkswagen Taigun Sales Cross 1 Lakh, 2027 Compact SUV Next |
+| 0.53 | ev | US | press.autos (main) | Another Volkswagen Group EV is on its way out in the US |
+| 0.47 | trends | IN | press.autos India | November 2026 Sets Wholesale Sales and Production Records for MG |
+| 0.50 | tech | global | press.autos (main) | Just 3 BMW M Competition Cars Recalled Over Fire Risk |
+| 0.46 | trends | IN | press.autos India | Renault India November 2026 Sales Up 11.2 percent |
+| 0.46 | ev | IN | press.autos India | MG M9 Gets Past 3,000 Unit Sales, Becomes India’s Best-Selling Luxury EV |
+
+By site: press.autos India 7, press.autos (main) 6
+By category: ev 5, suvs 2, tech 2, trends 2, motorcycles 1, reviews 1
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Debuts As Brand's First Made In India Electric Car And Will Be Sold In Europe
+- skipped (no readable source): BMW India eyes over 30% EV penetration in 2027, calls for review of Delhi’s ₹30 lakh EV tax threshold
+- drafted for **press.autos**: Hyundai Santa Fe EREV promises 600‑mile range from 2027 (global) (WordPress ID 4637, 3 review notes)
+- drafted for **press.autos India**: Royal Enfield to launch new 250cc motorcycles next fiscal year (WordPress ID 1490, 4 review notes)
+- drafted for **press.autos**: McLaren MCL 820 hybrid sports car confirmed for 2027 launch (WordPress ID 4639, 6 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-02 22:07 UTC
 
 Discovered 201 recent items, 14 candidate stories above score 0.45.
@@ -756,14 +795,4 @@ By category: motorsport 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-29 22:58 UTC
-
-Discovered 141 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 10 items (1 searches ok, 4 failed, 2 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
