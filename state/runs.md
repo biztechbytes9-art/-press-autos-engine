@@ -1,4 +1,48 @@
 <!-- run -->
+# Run 2026-12-03 14:33 UTC
+
+Discovered 202 recent items, 26 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 1 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 4, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.71 | suvs | IN | press.autos India | Toyota Legender Limited Edition Launched at Rs 43.35 Lakh |
+| 0.63 | motorsport | global | press.autos (main) | Project Rally One will be “ready” for Monte Carlo WRC debut |
+| 0.62 | motorcycles | IN | press.autos India | Kawasaki KLE500 S Launch Price Rs 6.70 Lakh – 52 PS, LCD Display |
+| 0.59 | tech | global | press.autos (main) | Ford's Next-Generation Hands-Free System Aims To Take On Tesla FSD. It Starts With The Fathom |
+| 0.55 | ev | IN | press.autos India | Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs |
+| 0.56 | suvs | US | press.autos (main) | Dodge Recalls 15 Durangos For 'Incorrect Powertrain' |
+| 0.55 | ev | IN | press.autos India | Govt wants to pull the plug on incentives for EVs, industry says not yet |
+| 0.56 | motorcycles | global | press.autos (main) | Honda's Smallest Adventure Scooter Might Just Be Europe's Coolest First Motorcycle |
+| 0.44 | ev | IN | press.autos India | Honda Alpha Production Starts – Arrives In Dealer Showroom By Mid Dec |
+| 0.56 | ev | global | press.autos (main) | The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’ |
+| 0.42 | ev | IN | press.autos India | Hyundai Ioniq P New Details Leak Ahead Of India Launch |
+| 0.56 | ev | US | press.autos (main) | This utility will pay GM EV drivers to let it schedule their charging |
+| 0.42 | motorcycles | IN | press.autos India | TVS Jupiter 125 ABS SXC Introduced With New Features – All Key Details |
+| 0.55 | motorsport | global | press.autos (main) | Herta will not be Cadillac reserve driver in F1 2027 |
+| 0.54 | ev | MY | press.autos (main) | Wuling Darion EV seen in Malaysia – 7-seat MPV, sliding doors, captain seats, up to 540 km CLTC, launch soon? |
+
+By site: press.autos (main) 8, press.autos India 7
+By category: ev 7, motorcycles 3, suvs 2, motorsport 2, tech 1
+- drafted for **press.autos**: Project Rally One confident of Monte Carlo WRC debut (WordPress ID 4706, 3 review notes)
+- skipped (no readable source): Ford's Next-Generation Hands-Free System Aims To Take On Tesla FSD. It Starts With The Fathom
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs
+- drafted for **press.autos**: Stellantis recalls 15 2026 Dodge Durango SUVs in US over powertrain error (WordPress ID 4707, 5 review notes)
+- skipped (no readable source): Honda's Smallest Adventure Scooter Might Just Be Europe's Coolest First Motorcycle
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Production Starts – Arrives In Dealer Showroom By Mid Dec
+- skipped (no readable source): The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’
+- drafted for **press.autos**: Baltimore Gas and Electric offers GM EV drivers up to $120 annual credit for scheduled charging (WordPress ID 4709, 6 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x2), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-03 10:57 UTC
 
 Discovered 170 recent items, 25 candidate stories above score 0.45.
@@ -819,11 +863,4 @@ By category: ev 3, trends 2, suvs 2, reviews 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-30 05:52 UTC
-
-## press.autos guides
-
-- skipped 'BH series registration: eligibility, road tax and how to apply': official sources could not be read (morth.gov.in, pib.gov.in). Check the URLs in config.yaml.
 
