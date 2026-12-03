@@ -1,4 +1,42 @@
 <!-- run -->
+# Run 2026-12-03 06:42 UTC
+
+Discovered 155 recent items, 12 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 2 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 7, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | trends | MY | press.autos (main) | Proton exceeds 200k sales for first time since 2002 – up 41% vs YTD 2025, 29% market share in Nov, 27% YTD |
+| 0.65 | ev | IN | press.autos India | Honda Alpha Electric SUV Variant Wise Features, Colours, Specs – Best Variant? |
+| 0.62 | ev | MY | press.autos (main) | Zeekr 007 GT sighted on-road in Malaysia – 646 PS dual-motor battery-electric shooting brake to launch soon? |
+| 0.64 | ev | IN | press.autos India | Honda Alpha debuts in India – HR-V-sized EV; 502 km range, 165 PS; from RM85k, up to 43% less with BaaS |
+| 0.59 | motorcycles | global | press.autos (main) | 2027 Indian Motorcycle PowerPlus lineup gets more power, new 12.3-inch touchscreen |
+| 0.64 | ev | IN | press.autos India | Mahindra XEV 9e Stiluxe Teased Before December 8th Launch |
+| 0.57 | ev | IN | press.autos India | Honda to begin Alpha EV exports to Japan, Europe and Asia by March 2027 |
+| 0.56 | reviews | IN | press.autos India | New Volkswagen Virtus Production Begins In India Ahead Of Launch |
+| 0.55 | trends | IN | press.autos India | India ranks third globally in EV IPOs with 12 listings, trails only US, China |
+| 0.55 | ev | IN | press.autos India | Hyundai Ioniq P New Details Leak Ahead Of India Launch |
+| 0.53 | reviews | IN | press.autos India | New Volkswagen Virtus E25 Ready Production Starts – 1st Car Rolls Out, Up To 95% Localisation |
+
+By site: press.autos India 8, press.autos (main) 3
+By category: ev 6, trends 2, reviews 2, motorcycles 1
+- drafted for **press.autos**: Proton sales top 200,000 units in 2026, up 41% year‑to‑date (WordPress ID 4647, 6 review notes)
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Variant Wise Features, Colours, Specs – Best Variant?
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha debuts in India – HR-V-sized EV; 502 km range, 165 PS; from RM85k, up to 43% less with BaaS
+- drafted for **press.autos India**: Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch (WordPress ID 1501, 6 review notes)
+- skipped (no readable source): Honda to begin Alpha EV exports to Japan, Europe and Asia by March 2027
+- drafted for **press.autos India**: Volkswagen Virtus production begins ahead of December launch (WordPress ID 1503, 5 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x3).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-03 02:39 UTC
 
 Discovered 178 recent items, 8 candidate stories above score 0.45.
@@ -775,31 +813,6 @@ By category: ev 2, suvs 1, trends 1
 - skipped (no readable source): EV growth driven almost totally by SUVs
 
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-30 03:17 UTC
-
-Discovered 119 recent items, 3 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.68 | ev | IN | press.autos India | Electric Car Sales Surge 72.91% During Festive 2026, Tata On Top |
-| 0.61 | motorcycles | MY | press.autos (main) | 2027 Benda Chinchilla 250 CVT cruiser priced at RM18,888 in Malaysia, with CVT auto transmission |
-
-By site: press.autos India 1, press.autos (main) 1
-By category: ev 1, motorcycles 1
-- drafted for **press.autos India**: Electric car sales surge 72.91% in India festive season 2026 (WordPress ID 1333, 5 review notes)
-- drafted for **press.autos**: Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia (WordPress ID 4327, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
