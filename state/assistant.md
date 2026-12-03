@@ -1,4 +1,23 @@
 <!-- run -->
+# Assistant 2026-12-03 01:42 UTC
+
+**press.autos**: 2 pending engine drafts
+- McLaren MCL 820 hybrid sports car confirmed for 2027 launch: SEO 58/100
+- Hyundai Santa Fe EREV promises 600‑mile range from 2027 (global): SEO 67/100; did: 2 Wikimedia Commons photo(s) added with credits
+**press.autos India**: 16 pending engine drafts
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+
+Drafts checked this run: 11.
+
+<!-- run -->
 # Assistant 2026-12-02 23:39 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -577,27 +596,4 @@ Drafts checked this run: 9.
 - Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
 
 Drafts checked this run: 11.
-
-<!-- run -->
-# Assistant 2026-11-30 08:25 UTC
-
-**press.autos**: 4 pending engine drafts
-- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
-- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
-- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
-- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
-**press.autos India**: 14 pending engine drafts
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
-
-Drafts checked this run: 15.
 
