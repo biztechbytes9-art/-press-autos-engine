@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-03 22:02 UTC
+
+Discovered 221 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 2 failed, 5 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-03 20:07 UTC
 
 Discovered 223 recent items, 11 candidate stories above score 0.45.
@@ -804,39 +814,6 @@ By category: ev 4, motorcycles 2, tech 2, motorsport 1, trends 1, commercial 1, 
 - drafted for **press.autos**: BMW X5M may get 888 hp electric version while V8 stays (WordPress ID 4355, 5 review notes)
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-30 11:28 UTC
-
-Discovered 132 recent items, 12 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 5 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 5, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | ev | DE | press.autos (main) | Europe’s New Emissions Rule Has Something To Say About EV Batteries |
-| 0.53 | suvs | IN | press.autos India | Nissan Terrano To Come Back But This Time As Fortuner Rival |
-| 0.64 | ev | CN | press.autos (main) | Dongfeng EP7 debuts – EV sedan with Huawei ADS, CATL battery swap; 1,010 km version planned |
-| 0.63 | suvs | global | press.autos (main) | Toyota Teases Range-Extender Highlander Packed With Chinese Tech |
-| 0.62 | suvs | global | press.autos (main) | Genesis Recalls 188 GV80 SUVs Over A Serious Suspension Risk |
-| 0.56 | motorsport | global | press.autos (main) | Lance Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar |
-| 0.55 | motorcycles | MY | press.autos (main) | Vespa Sprint 180 and GTS 300 80th Anniversary Editions launched in Malaysia, from RM24,000 |
-| 0.53 | motorsport | global | press.autos (main) | Fabio Quartararo’s first Honda for Valencia MotoGP test will be black |
-
-By site: press.autos (main) 7, press.autos India 1
-By category: suvs 3, ev 2, motorsport 2, motorcycles 1
-- skipped (no readable source): Europe’s New Emissions Rule Has Something To Say About EV Batteries
-- drafted for **press.autos**: Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global) (WordPress ID 4342, 8 review notes)
-- drafted for **press.autos**: Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap (WordPress ID 4344, 14 review notes)
-- drafted for **press.autos**: Toyota Highlander 9X range‑extender SUV production slated for April 2027 in China (WordPress ID 4346, 6 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
