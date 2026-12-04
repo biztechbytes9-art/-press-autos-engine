@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-04 18:45 UTC
+
+**press.autos**: 10 pending engine drafts
+**press.autos India**: 27 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-04 17:44 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -614,27 +622,4 @@ Drafts checked this run: 15.
 - Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
 
 Drafts checked this run: 13.
-
-<!-- run -->
-# Assistant 2026-12-01 23:28 UTC
-
-**press.autos**: 20 pending engine drafts
-- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
-- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
-- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
-- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
-**press.autos India**: 23 pending engine drafts
-- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
-- Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
-- Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
-- Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
-- Royal Enfield plans 250cc bike at around Rs 1.2 lakh: SEO 33/100
-- Next‑generation Toyota Fortuner may debut as early as 1 December 2026: SEO 17/100
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-
-Drafts checked this run: 15.
 
