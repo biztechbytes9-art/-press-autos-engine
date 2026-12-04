@@ -69,6 +69,64 @@ def model_bigrams(title: str) -> set[tuple[str, str]]:
     return out
 
 
+# Single words that start a make's name; the next distinctive word after one is usually the model.
+BRAND_WORDS = set("""audi bmw byd chevrolet citroen ford honda hyundai jeep kia rover lexus mahindra suzuki maruti mercedes
+mercedes-benz mg mini nissan porsche renault skoda tata tesla toyota volkswagen vw volvo rivian lucid polestar xiaomi zeekr
+geely nio xpeng ather bajaj ducati harley-davidson hero kawasaki ktm ola enfield triumph tvs yamaha proton perodua leapmotor
+dongfeng chery haval gwm jaguar cupra seat peugeot fiat alfa maserati ferrari lamborghini bentley mclaren subaru mazda
+mitsubishi isuzu gac saic wuling jetour omoda jaecoo lotus genesis cadillac gmc ram dodge chrysler buick lincoln acura
+infiniti smart vinfast aprilia benelli cfmoto husqvarna jawa yezdi ultraviolette motovolt simple revolt okaya citroën
+ineos lynk denza avatr aito deepal changan baic hongqi""".split())
+# Words that sit between a make and its model in headlines ("Toyota may unveil new Fortuner").
+FILLER = set("""may could might upcoming next-generation next-gen all-new facelift facelifted refreshed updated
+2025 2026 2027 2028 to be""".split())
+
+
+# A make followed by one of these is company news ("Ford to close Cologne plant"), not a model story.
+CORPORATE = set("""close closes closing shut shuts invest invests investment partner partners partnership sign signs ceo
+chief boss profit profits revenue earnings quarterly q1 q2 q3 q4 plant plants factory factories shares stock workers jobs
+staff exit exits quits sell sells selling buy buys acquire acquires acquisition talks deal deals merger hikes slashes cuts
+offers offer discount discounts warranty dealer dealers dealership network group motor motors india cars""".split())
+
+
+def model_keys(title: str) -> set[tuple[str, str]]:
+    """(make, model) pairs: the first distinctive word within five words after a make,
+    e.g. "Toyota may unveil new Fortuner" -> ("toyota", "fortuner")."""
+    words = re.findall(r"[a-z0-9]+(?:[.-][a-z0-9]+)*", title.lower())
+    out = set()
+    for i, w in enumerate(words):
+        if w not in BRAND_WORDS:
+            continue
+        for nxt in words[i + 1:i + 6]:
+            if nxt in BRAND_WORDS:
+                continue  # "Maruti Suzuki Ignis": keep looking past the second make word
+            if nxt in CORPORATE:
+                break
+            if nxt in STOP or nxt in GENERIC or nxt in FILLER or nxt.isdigit():
+                continue
+            out.add((w if w != "maruti" else "suzuki", nxt))
+            break
+    return out
+
+
+def same_model(a: str, b: str) -> bool:
+    """True when two headlines name the same make and model."""
+    if model_keys(a) & model_keys(b):
+        return True
+    # Fallback for models written without a make ("Innova Hycross"): shared word pairs that include a model-like word.
+    shared = {(x, y) for x, y in model_bigrams(a) & model_bigrams(b) if x not in CORPORATE and y not in CORPORATE}
+    return any(x in BRAND_WORDS or y in BRAND_WORDS or re.search(r"\d", x + y) or (x, y) in _known_pairs(a, b)
+               for x, y in shared)
+
+
+def _known_pairs(a: str, b: str) -> set[tuple[str, str]]:
+    # Two adjacent capitalised words in both original headlines (e.g. "Innova Hycross") count as a model name.
+    def caps(t: str) -> set[tuple[str, str]]:
+        w = re.findall(r"[A-Za-z0-9][\w.-]*", t)
+        return {(x.lower(), y.lower()) for x, y in zip(w, w[1:]) if x[:1].isupper() and y[:1].isupper()}
+    return caps(a) & caps(b)
+
+
 def is_repeat(cluster: dict, recent_titles: list[str], threshold: float = 0.6,
               same_model_titles: list[str] | None = None) -> bool:
     for t in recent_titles:
@@ -77,11 +135,9 @@ def is_repeat(cluster: dict, recent_titles: list[str], threshold: float = 0.6,
             return True
     # Within the last 48 hours, a second story naming the same model is a repeat
     # (e.g. three "Toyota Innova Hycross" drafts on one day with different angles and prices).
-    mine = model_bigrams(cluster["title"])
-    if mine:
-        for t in same_model_titles or []:
-            if mine & model_bigrams(t):
-                return True
+    for t in same_model_titles or []:
+        if same_model(cluster["title"], t):
+            return True
     return False
 
 
