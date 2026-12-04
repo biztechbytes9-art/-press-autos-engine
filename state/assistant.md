@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-04 23:41 UTC
+
+**press.autos**: 10 pending engine drafts
+**press.autos India**: 27 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-04 22:41 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -591,29 +599,6 @@ Drafts checked this run: 15.
 - Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
 - Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
 **press.autos India**: 27 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-02 10:13 UTC
-
-**press.autos**: 26 pending engine drafts
-- Volkswagen Golf GTI 1976 special edition unveiled with 325 PS and manual gearbox: SEO 67/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Electric cars outsold gasoline in EU for first full year: SEO 50/100
-- Ford to cease production at Cologne Niehl plant in June 2028: SEO 50/100
-- First 2027 MotoGP pre‑season test: Quartararo fastest on Honda at Valencia (glob: SEO 42/100
-- Honda Avancier Hybrid SUV launched in Thailand at 1.889 million Baht: SEO 25/100
-- Mercedes-Benz C-Class EV launches in China with 68 kWh battery: SEO 33/100
-- Ford to close Cologne plant in June 2028, ending Explorer EV production: SEO 50/100
-- KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct: SEO 58/100
-- 2028 BMW M3 Touring electric wagon spotted with 838 hp: SEO 58/100
-- West Surrey Racing to run up to four cars in 2027 BTCC season: SEO 42/100
-- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100
-- Geely Galaxy M8 debut with 870 PS and 800‑V fast charging: SEO 58/100
-- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
-- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
-- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
-**press.autos India**: 26 pending engine drafts
 
 Drafts checked this run: 15.
 
