@@ -1,4 +1,40 @@
 <!-- run -->
+# Run 2026-12-04 13:36 UTC
+
+Discovered 212 recent items, 20 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 5 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 2, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | tech | global | press.autos (main) | Porsche Recalls 14,345 Panameras And 911s After Airbags May Deploy Unexpectedly |
+| 0.61 | ev | IN | press.autos India | Suzuki e-Access Gets Rs 13,290 Price Cut, Now Costs Rs 1.75 Lakh |
+| 0.65 | suvs | MY | press.autos (main) | 2027 Omoda C7 launched in Malaysia – 1.6T FWD petrol only, 186 PS, 275 Nm, PHEV later, priced at RM129,000 |
+| 0.57 | suvs | IN | press.autos India | Mahindra XUV 7XO Crosses 1 Lakh Sales in Less Than a Year |
+| 0.64 | suvs | US | press.autos (main) | 2027 Kia Seltos Hybrid Starts Under $30,000, Rated At 43 MPG |
+| 0.53 | ev | IN | press.autos India | Tata & Mahindra Dominate Electric Car Sales – Here’s Why |
+| 0.63 | tech | global | press.autos (main) | The Heated Seat Belt Is Here: ZF Begins Series Production |
+| 0.52 | trends | IN | press.autos India | Kia Cars To Get Costlier By Up To 2% From January 2027 |
+| 0.58 | ev | global | press.autos (main) | Zero Is Recalling Thousands of Dirt Bikes Over a Crash Hazard |
+| 0.51 | motorcycles | IN | press.autos India | Yamaha FZ-S V4 Family Discontinued – FZ-S, Rave, FZ-X, FZ V3 Still On Sale |
+| 0.54 | trends | global | press.autos (main) | Lamborghini's Record-Breaking 5-Year Sales Streak Is Under Threat |
+| 0.48 | motorsport | global | press.autos (main) | Ferrari reveals name for 2027 WEC Hypercar challenger |
+
+By site: press.autos (main) 7, press.autos India 5
+By category: ev 3, suvs 3, tech 2, trends 2, motorcycles 1, motorsport 1
+- skipped (no readable source): Porsche Recalls 14,345 Panameras And 911s After Airbags May Deploy Unexpectedly
+- drafted for **press.autos**: Chery Omoda C7 price and specs revealed for Malaysia launch (WordPress ID 4812, 6 review notes)
+- drafted for **press.autos**: 2027 Kia Seltos Hybrid starts under $30,000 in the US (WordPress ID 4814, 6 review notes)
+
+Source pages that couldn't be read: motor1.com (HTTP 403 x2).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-04 11:15 UTC
 
 Discovered 200 recent items, 21 candidate stories above score 0.45.
@@ -881,36 +917,6 @@ By category: motorcycles 2, suvs 2, motorsport 1, trends 1, ev 1
 - drafted for **press.autos**: NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US) (WordPress ID 4367, 3 review notes)
 
 Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-01 02:02 UTC
-
-Discovered 169 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 1 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.62 | ev | global | press.autos (main) | Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It |
-| 0.55 | trends | IN | press.autos India | 5+ New Car Launches Happening In December 2026 – Toyota To VW |
-| 0.54 | compare | US | press.autos (main) | The Kia EV3 or Chevy Equinox EV — which offers more range for less? |
-| 0.49 | motorcycles | IN | press.autos India | 200cc To 350cc Motorcycle Sales Oct 2026 – Ronin, Pulsar, KTM, Avenger, V Strom, Apache RTX, Xtreme |
-| 0.45 | reviews | IN | press.autos India | VinFast VF5 First Drive Review: Can This Vietnamese EV Take on the Tata? |
-
-By site: press.autos India 3, press.autos (main) 2
-By category: ev 1, trends 1, compare 1, motorcycles 1, reviews 1
-- skipped (no readable source): Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It
-- drafted for **press.autos India**: Next‑generation Toyota Fortuner may debut as early as 1 December 2026 (WordPress ID 1352, 11 review notes)
-- drafted for **press.autos**: 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV (WordPress ID 4359, 5 review notes)
-- drafted for **press.autos**: TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026 (WordPress ID 4361, 6 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
