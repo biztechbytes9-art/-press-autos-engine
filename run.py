@@ -7,6 +7,7 @@ Usage:
 import argparse
 import logging
 import os
+from datetime import datetime, timezone
 import re
 from collections import Counter
 
@@ -96,11 +97,15 @@ def choose(cfg: dict, store: Store, items: list[dict]) -> list[dict]:
     clusters = cluster.cluster_items(items)
     done = store.drafted_keys()
     recent_titles = store.recent_draft_titles()
+    same_model = store.recent_draft_titles(days=5)
     eds = enabled_editions(cfg)
     fresh, local = [], {}
     for c in clusters:
         if c["key"] in done or cluster.is_repeat(c, recent_titles):
             continue
+        # A new story about a model we covered in the last 48 hours updates that model's page instead of
+        # becoming a second article.
+        c["hub_only"] = cluster.is_repeat(c, [], same_model_titles=same_model)
         c["score"] = cluster.score_cluster(c, cfg)
         ed = next((it.get("edition") for it in c["items"] if it.get("edition") in eds), None)
         c["edition_hint"] = ed
@@ -118,6 +123,13 @@ def choose(cfg: dict, store: Store, items: list[dict]) -> list[dict]:
         want = int(eds[ed].get("candidate_slots", 8))
         fresh += extra[:max(0, want - have)]
     fresh.sort(key=lambda c: c["score"] + (0.15 if c.get("edition_hint") else 0), reverse=True)
+    # Within this run too: only the strongest story about a model becomes an article; the rest update its model page.
+    taken: list[str] = []
+    for c in fresh:
+        if not c.get("hub_only") and any(cluster.same_model(c["title"], t) for t in taken):
+            c["hub_only"] = True
+        if not c.get("hub_only"):
+            taken.append(c["title"])
     # One busy site must not fill the queue: keep at most N candidates led by the same website.
     cap = int(cfg["limits"].get("max_candidates_per_source", 4))
     per, out = Counter(), []
@@ -141,6 +153,44 @@ def interleave_editions(cfg: dict, picked: list[dict]) -> list[dict]:
             if groups[k]:
                 out.append(groups[k].pop(0))
     return out
+
+
+def model_key(model: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", model.lower()).strip("-")
+
+
+def hub_payload(c: dict, facts: dict, srcs: list[dict], article: str = "") -> dict:
+    return {"model": facts.get("model", ""), "headline": facts.get("headline_fact") or c["title"],
+            "facts": [f for f in (facts.get("facts") or []) if isinstance(f, dict)][:20],
+            "source": facts.get("primary_source") or (srcs[0]["url"] if srcs else ""), "article": article,
+            "brands": facts.get("brands") or [], "cluster_key": c["key"], "confirmed": bool(facts.get("is_confirmed")),
+            "date": datetime.now(timezone.utc).strftime("%Y-%m-%d")}
+
+
+def queue_hub_update(cfg: dict, ai, store: Store, c: dict, wp_for, eds: dict, not_ready: set) -> str:
+    """Send a same-model story to its model page as a proposed update (no new article)."""
+    srcs = gather_sources(cfg, c)
+    if not srcs:
+        store.reject(c["key"], "no readable source")
+        return ""
+    facts = build_facts(ai, cfg, c, srcs)
+    if not facts or not (facts.get("model") or "").strip():
+        store.reject(c["key"], "same model as a recent story")
+        return f"- skipped (same model as a story in the last 48 hours): {c['title']}"
+    ed_key = route(cfg, facts.get("country"))
+    if ed_key is None or ed_key in not_ready:
+        return ""
+    try:
+        wp = wp_for(ed_key)
+        if not wp.has_hubs():
+            store.reject(c["key"], "same model as a recent story")
+            return f"- skipped (same model as a story in the last 48 hours; model pages need Core 0.6): {c['title']}"
+        res = wp.hub_update(hub_payload(c, facts, srcs))
+    except Exception as exc:  # noqa: BLE001
+        return f"- model page update failed for {facts.get('model')}: {str(exc)[:150]}"
+    store.reject(c["key"], "model page update")
+    return (f"- model page update queued for **{facts['model']}** ({eds[ed_key].get('name', ed_key)})"
+            + (" (new page created, pending)" if res.get("created") else "") + f": {c['title']}")
 
 
 def lead_domain(c: dict) -> str:
@@ -235,6 +285,8 @@ def write_story(ai: Router, cfg: dict, facts: dict, srcs: list[dict], edition: d
     ver = ai.ask_json("verify", s, u, max_tokens=1500)
     issues = list(ver.get("issues") or [])
     issues += checks.headline_mismatch(draft.get("title", ""), draft.get("excerpt", ""), draft["body_markdown"])
+    issues += [i.replace("The title", "The social headline") for i in
+               checks.headline_mismatch(draft.get("social_title", ""), "", draft["body_markdown"])]
     if overlap > 0.06:
         issues.append(f"About {overlap:.0%} of the wording matches a source; rewrite those passages in fresh words.")
     if issues:
@@ -248,6 +300,8 @@ def write_story(ai: Router, cfg: dict, facts: dict, srcs: list[dict], edition: d
             notes.append(f"Wording overlap with a source is {overlap:.0%}; rephrase before publishing.")
     notes += ["Headline: " + p for p in checks.headline_mismatch(draft.get("title", ""), draft.get("excerpt", ""),
                                                                    draft["body_markdown"])]
+    notes += ["Social headline: " + p.replace("The title", "It") for p in
+              checks.headline_mismatch(draft.get("social_title", ""), "", draft["body_markdown"])]
     odd = checks.unsupported_numbers(draft["body_markdown"], src_text + "\n" + str(facts))
     if odd:
         notes.append("Numbers not found in sources (may be calculations): " + ", ".join(odd[:10]))
@@ -266,7 +320,13 @@ def attach_images(cfg: dict, wp: WordPress, srcs: list[dict], facts: dict, draft
         pick = images.choose_images(cfg, srcs, facts, draft, edition, ed_key, notes)
         feat = pick.get("featured")
         if not feat:
-            return html, None, notes + ["Add a featured image: the maker's official press/media site or your own photo."]
+            notes.append("No featured image yet: the assistant keeps looking for an official press photo every hour. "
+                         "Or add one yourself from the maker's press/media page (caption it \"Image: <maker>\").")
+            if (cfg.get("images") or {}).get("infographic_brief", True):
+                brief = images.infographic_brief(draft, facts, edition, ed_key)
+                if brief:
+                    notes.append(brief)
+            return html, None, notes
         data, mime, name, alt, caption, kind = feat
         media = upload_media(wp, data, mime, name, alt, caption)
         if kind == "official":
@@ -369,6 +429,7 @@ def main() -> None:
 
         cat_count = {k: Counter(r["category"] for r in store.drafts_today(k)) for k in eds}
         made = 0
+        hub_done = 0
         not_ready: set[str] = set()
         used_sources: set[str] = set()
         for c in picked:
@@ -377,6 +438,13 @@ def main() -> None:
             guess = route(cfg, c["triage"].get("audience"))
             if guess is None:
                 store.reject(c["key"], "local story without an edition")
+                continue
+            if c.get("hub_only"):
+                if hub_done < int(lim.get("per_run_max_hub_updates", 4)) and guess not in not_ready:
+                    line = queue_hub_update(cfg, ai, store, c, wp_for, eds, not_ready)
+                    if line:
+                        report.append(line)
+                        hub_done += 1
                 continue
             if room.get(guess, 0) <= 0 or guess in not_ready:
                 continue  # that edition is full today (or not set up); the story may be picked up later if fresh
@@ -419,9 +487,9 @@ def main() -> None:
                                   "Stories for it are kept and retried next run.")
                     continue
                 draft, notes = write_story(ai, cfg, facts, srcs, eds[ed_key])
-                if ed_key != "global":
-                    # Country editions never carry the country in brackets ("... (India)"): the model sometimes adds it anyway.
-                    draft["title"] = re.sub(r"\s*\((?:[A-Z]{2}|[A-Z][a-z]+(?: [A-Z][a-z]+)?)\)\s*$", "", draft["title"]).strip()
+                # No market tag in brackets at the end of headlines ("... (India)", "... (MY)"): it reads as clutter
+                # in search results and social posts. The market belongs in the sentence ("launched in Malaysia").
+                draft["title"] = re.sub(r"\s*\((?:[A-Z]{2}|[A-Z][a-z]+(?: [A-Z][a-z]+)?)\)\s*$", "", draft["title"]).strip()
                 html = blocks.key_facts(draft.get("key_facts") or []) + blocks.to_blocks(draft["body_markdown"])
                 html, media_id, img_notes = attach_images(cfg, wp, srcs, facts, draft, eds[ed_key], ed_key, html)
                 notes += img_notes
@@ -432,7 +500,17 @@ def main() -> None:
                 if media_id:
                     payload["featured_media"] = media_id
                 payload["meta"]["pa_edition"] = "global" if ed_key == "global" else ed_key
+                model = (facts.get("model") or "").strip()
+                if model and wp.has_hubs():
+                    payload["meta"]["pa_model_key"] = model_key(model)
                 post = wp.create_post(payload)
+                if model and wp.has_hubs():
+                    try:
+                        res = wp.hub_update(hub_payload(c, facts, srcs, post.get("link", "")))
+                        notes.append(f"Model page: this story was also queued as an update for the {model} page "
+                                     + ("(new page created, pending)." if res.get("created") else "."))
+                    except Exception as exc:  # noqa: BLE001
+                        log.warning("model page update failed: %s", exc)
             except (BudgetExceeded, NoModelAvailable):
                 raise
             except Exception as exc:
