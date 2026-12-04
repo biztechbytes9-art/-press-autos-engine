@@ -1,4 +1,26 @@
 <!-- run -->
+# Assistant 2026-12-04 14:51 UTC
+
+**press.autos**: 10 pending engine drafts
+- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 42/100
+- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 75/100
+- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
+- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
+- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
+- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
+**press.autos India**: 27 pending engine drafts
+- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
+- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+
+Drafts checked this run: 14.
+
+<!-- run -->
 # Assistant 2026-12-04 12:55 UTC
 
 **press.autos**: 8 pending engine drafts
@@ -603,27 +625,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (https://india.press.autos is not set up yet (HTTP 307).)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-01 17:35 UTC
-
-**press.autos**: 20 pending engine drafts
-- Ford to close Cologne plant in June 2028, ending Explorer EV production: SEO 50/100; did: 2 Wikimedia Commons photo(s) added with credits
-- KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct: SEO 58/100
-- 2028 BMW M3 Touring electric wagon spotted with 838 hp: SEO 58/100
-- West Surrey Racing to run up to four cars in 2027 BTCC season: SEO 42/100
-- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100
-- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
-- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
-- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
-- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
-- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
-- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
-- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
-- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
-**press.autos India**: 23 pending engine drafts
-- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
-- Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
-
-Drafts checked this run: 15.
 
