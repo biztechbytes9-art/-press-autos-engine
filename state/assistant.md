@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-04 08:18 UTC
+
+**press.autos**: 3 pending engine drafts
+- Royal Alloy Electra 400EV electric scooters launch in the UK with up to 220 km r: SEO 58/100
+- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
+**press.autos India**: 27 pending engine drafts
+- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
+- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
+- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-04 06:46 UTC
 
 **press.autos**: 2 pending engine drafts
@@ -604,29 +627,6 @@ Drafts checked this run: 15.
 - Next‑generation Toyota Fortuner may debut as early as 1 December 2026: SEO 17/100
 - TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
 - Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-01 05:56 UTC
-
-**press.autos**: 14 pending engine drafts
-- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
-- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100; did: 2 Wikimedia Commons photo(s) added with credits
-- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
-- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
-- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
-- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
-- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
-- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
-- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
-- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
-**press.autos India**: 19 pending engine drafts
-- Royal Enfield plans 250cc bike at around Rs 1.2 lakh: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Next‑generation Toyota Fortuner may debut as early as 1 December 2026: SEO 17/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
 
 Drafts checked this run: 15.
 
