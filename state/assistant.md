@@ -1,4 +1,24 @@
 <!-- run -->
+# Assistant 2026-12-04 19:55 UTC
+
+**press.autos**: 10 pending engine drafts
+- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
+- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
+- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
+- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
+**press.autos India**: 27 pending engine drafts
+- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
+- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+
+Drafts checked this run: 12.
+
+<!-- run -->
 # Assistant 2026-12-04 18:45 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -601,25 +621,4 @@ Drafts checked this run: 15.
 **press.autos India**: 25 pending engine drafts
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-02 01:21 UTC
-
-**press.autos**: 20 pending engine drafts
-- Ford to close Cologne plant in June 2028, ending Explorer EV production: SEO 50/100
-**press.autos India**: 23 pending engine drafts
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-- Honda Alpha EV launch set for 2 December 2026 with four charging partners: SEO 42/100
-- Mahindra Vision S SUV set for June 2027 launch on NU_IQ platform: SEO 58/100
-- Festive 2026 EV registrations cross 5.09 lakh in India: SEO 58/100
-- Hyundai Ioniq P electric SUV to debut in India on 16 January 2027: SEO 25/100
-- Toyota may unveil new Fortuner in India on 1 December 2026: SEO 17/100
-
-Drafts checked this run: 13.
 
