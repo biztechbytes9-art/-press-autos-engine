@@ -480,9 +480,9 @@ def main() -> None:
                                   "Stories for it are kept and retried next run.")
                     continue
                 draft, notes = write_story(ai, cfg, facts, srcs, eds[ed_key])
-                if ed_key != "global":
-                    # Country editions never carry the country in brackets ("... (India)"): the model sometimes adds it anyway.
-                    draft["title"] = re.sub(r"\s*\((?:[A-Z]{2}|[A-Z][a-z]+(?: [A-Z][a-z]+)?)\)\s*$", "", draft["title"]).strip()
+                # No market tag in brackets at the end of headlines ("... (India)", "... (MY)"): it reads as clutter
+                # in search results and social posts. The market belongs in the sentence ("launched in Malaysia").
+                draft["title"] = re.sub(r"\s*\((?:[A-Z]{2}|[A-Z][a-z]+(?: [A-Z][a-z]+)?)\)\s*$", "", draft["title"]).strip()
                 html = blocks.key_facts(draft.get("key_facts") or []) + blocks.to_blocks(draft["body_markdown"])
                 html, media_id, img_notes = attach_images(cfg, wp, srcs, facts, draft, eds[ed_key], ed_key, html)
                 notes += img_notes

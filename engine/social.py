@@ -414,7 +414,11 @@ def main() -> None:
                     row = store.db.execute("SELECT * FROM social WHERE site=? AND story_id=?", key).fetchone()
                 if (row["tries"] or 0) >= 3:
                     continue
+                if (st.get("category") or "").lower() == "uncategorized":
+                    st["category"] = "News"
                 pages = with_photos(st)
+                if pages and (pages[0].get("kicker") or "").lower() == "uncategorized":
+                    pages[0]["kicker"] = "News"
                 st["pages"] = pages
                 if not pages:
                     continue
@@ -472,7 +476,7 @@ def main() -> None:
                 for i, pg in enumerate(pages[:10]):
                     foot = f"Full story: link in bio · {host}" if pg.get("type") == "end" else ""
                     if pg.get("type") == "end":
-                        pg = {**pg, "text": "Specs, sources and what it means for buyers."}
+                        pg = {**pg, "text": "Full details, photos and sources on our website."}
                     jpg = render_page(pg, (1080, 1350), brand, ua, footer=foot)
                     if args.dry_run:
                         (preview / f"{ed_key}-{slug}-feed-{i + 1}.jpg").write_bytes(jpg)

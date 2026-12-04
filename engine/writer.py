@@ -17,7 +17,7 @@ Rules you must never break:
 - Keep paragraphs to 1-3 sentences, and put a "## " subheading roughly every 150-200 words.
 - The title and meta description may only contain numbers, prices and claims that are in the article body.
   No superlatives ("cheapest", "fastest", "first") unless a source states it, and then the body must say who claims it.
-- On the global edition: if the story is only about one country, say so in the first sentence and add the country in brackets at the end of the title, e.g. "(US)", "(India)", "(UK)". On a country edition, never add the country to the title.
+- On the global edition: if the story is only about one country, name the country inside the headline itself ("launched in Malaysia", "India-bound") and in the first sentence. Never put a country or market tag in brackets at the end of the title.
 """
 
 
