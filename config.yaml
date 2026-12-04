@@ -60,6 +60,11 @@ guides:
       wikipedia: ["Vehicle registration plates of India"]
 
 # Official launch videos (needs the free YOUTUBE_API_KEY secret; skipped without it)
+social:                        # Instagram + Pinterest sharing of the daily Web Stories (engine/social.py)
+  instagram: true              # posts only once the IG_USER_ID / IG_ACCESS_TOKEN secrets exist
+  pinterest: true              # posts only once the PINTEREST_* secrets exist
+  ig_feed_per_day: 3           # strongest stories of the day also go to the Instagram feed, one per evening run
+
 youtube:
   enabled: true
   max_age_days: 60
