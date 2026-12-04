@@ -1,0 +1,24 @@
+name: press.autos web stories wake-up
+
+# WordPress runs its scheduled jobs only when someone visits the site.
+# This wakes both sites just after 7:00 PM India time so the daily Web Stories job runs on time.
+on:
+  schedule:
+    - cron: "31 13 * * *"   # 13:31 UTC = 7:01 PM IST
+    - cron: "52 13 * * *"   # 13:52 UTC = 7:22 PM IST (backup, in case GitHub starts the first one late)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Wake press.autos and india.press.autos
+        run: |
+          for site in https://press.autos https://india.press.autos; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" -A "press.autos-cron/1.0" --max-time 60 "$site/wp-cron.php?doing_wp_cron=$(date +%s)")
+            echo "$site -> HTTP $code"
+          done

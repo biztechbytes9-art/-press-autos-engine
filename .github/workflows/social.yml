@@ -1,0 +1,70 @@
+name: press.autos social sharing
+
+# After the 7 PM Web Stories: every new story -> Instagram Story + Pinterest Pin,
+# and up to 3 a day go to the Instagram feed as carousels, one per run.
+on:
+  schedule:
+    - cron: "50 13 * * *"   # 7:20 PM IST
+    - cron: "50 14 * * *"   # 8:20 PM IST
+    - cron: "50 15 * * *"   # 9:20 PM IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview only: make the images, post nothing (download them from the run page)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: engine
+  cancel-in-progress: false
+
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Share stories
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python -m engine.social --dry-run --hours 72
+          else
+            python -m engine.social
+          fi
+
+      - name: Upload preview images
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-preview
+          path: social-preview/
+          if-no-files-found: ignore
+
+      - name: Save memory
+        if: always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
+        run: |
+          git config user.name "press-autos-engine"
+          git config user.email "engine@users.noreply.github.com"
+          git add state/engine.db state/runs.md 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "social state $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || (git pull --rebase && git push)
