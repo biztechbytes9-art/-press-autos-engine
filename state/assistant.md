@@ -1,4 +1,26 @@
 <!-- run -->
+# Assistant 2026-12-04 22:41 UTC
+
+**press.autos**: 10 pending engine drafts
+- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 67/100
+- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 33/100
+- Marc Marquez announces MotoGP retirement before Valencia practice: SEO 33/100
+- Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht: SEO 42/100
+**press.autos India**: 27 pending engine drafts
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+
+Drafts checked this run: 14.
+
+<!-- run -->
 # Assistant 2026-12-04 21:37 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -592,29 +614,6 @@ Drafts checked this run: 15.
 - NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
 - 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
 **press.autos India**: 26 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-02 06:55 UTC
-
-**press.autos**: 24 pending engine drafts
-- Honda Avancier Hybrid SUV launched in Thailand at 1.889 million Baht: SEO 25/100
-- First 2027 MotoGP pre‑season test: Quartararo fastest on Honda at Valencia (glob: SEO 42/100
-- Ford to cease production at Cologne Niehl plant in June 2028: SEO 50/100
-- Mercedes-Benz C-Class EV launches in China with 68 kWh battery: SEO 33/100
-- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
-- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
-- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
-- 2027 Honda Avancier unveiled: six‑seat D‑segment SUV built in Thailand: SEO 17/100
-- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
-**press.autos India**: 25 pending engine drafts
-- Honda Alpha EV to debut in India on 2 December 2026: SEO 67/100
-- Renault Duster to get 140 PS 1.3 L MPFI Turbo engine: SEO 25/100
-- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
-- Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
-- Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
-- Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
 
 Drafts checked this run: 15.
 
