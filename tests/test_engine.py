@@ -955,3 +955,15 @@ def test_guides_flow(monkeypatch, tmp_path):
     assert posted and "india.press.autos" in posted[0][0] and posted[0][1]["meta"]["pa_edition"] == "IN"
     assert "EVERGREEN GUIDE" in seen["style"] and "drafted guide" in seen["report"]
     assert g.next_topic(st, "IN", topics)["topic"].startswith("PM E-DRIVE")
+
+
+def test_same_model_across_headline_styles():
+    from engine import cluster as c
+    assert c.same_model("Toyota may unveil new Fortuner in India on 1 December 2026",
+                        "Next-generation Toyota Fortuner may debut as early as 1 December 2026")
+    assert c.same_model("Suzuki Ignis EV confirmed for Europe from summer 2027",
+                        "Maruti Suzuki Ignis EV unveiled with 310 km range")
+    assert c.same_model("2027 Honda Avancier unveiled: six-seat SUV", "Honda Avancier SUV enters series production in Thailand")
+    assert not c.same_model("Ford to close Cologne plant in June 2028", "Ford GT41 Hypercar unveiled")
+    assert not c.same_model("Ford to close Cologne plant", "Ford to close plant in Spain")
+    assert not c.same_model("Honda Avancier SUV enters series production in Thailand", "Toyota Hilux production starts in Thailand")
