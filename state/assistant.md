@@ -1,4 +1,25 @@
 <!-- run -->
+# Assistant 2026-12-04 16:42 UTC
+
+**press.autos**: 10 pending engine drafts
+- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 33/100
+- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 67/100
+- Royal Alloy Electra 400EV electric scooters launch in the UK with up to 220 km r: SEO 58/100
+- Chevrolet Joy EV unveiled for Brazil with 2027 launch: SEO 67/100
+**press.autos India**: 27 pending engine drafts
+- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
+- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
+- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
+- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
+- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
+- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
+- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
+- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+
+Drafts checked this run: 13.
+
+<!-- run -->
 # Assistant 2026-12-04 14:51 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -617,12 +638,4 @@ Drafts checked this run: 15.
 **press.autos India**: 23 pending engine drafts
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-01 19:35 UTC
-
-- press.autos: skipped (https://press.autos is not set up yet (HTTP 307).)
-- press.autos India: skipped (https://india.press.autos is not set up yet (HTTP 307).)
-
-Drafts checked this run: 0.
 
