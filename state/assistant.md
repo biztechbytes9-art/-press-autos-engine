@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-04 12:55 UTC
+
+**press.autos**: 8 pending engine drafts
+- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
+- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
+- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
+- Marc Marquez announces MotoGP retirement before Valencia practice: SEO 33/100
+- Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht: SEO 42/100
+**press.autos India**: 27 pending engine drafts
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-04 11:45 UTC
 
 **press.autos**: 8 pending engine drafts
@@ -601,29 +624,6 @@ Drafts checked this run: 0.
 **press.autos India**: 23 pending engine drafts
 - 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
 - Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-01 14:54 UTC
-
-**press.autos**: 19 pending engine drafts
-- West Surrey Racing to run up to four cars in 2027 BTCC season: SEO 42/100
-- 2028 BMW M3 Touring electric wagon spotted with 838 hp: SEO 58/100
-- KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct: SEO 58/100
-- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100
-- Geely Galaxy M8 debut with 870 PS and 800‑V fast charging: SEO 58/100
-- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
-- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
-- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
-- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
-- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
-- Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
-**press.autos India**: 23 pending engine drafts
-- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
-- Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
-- Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
-- Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
 
 Drafts checked this run: 15.
 
