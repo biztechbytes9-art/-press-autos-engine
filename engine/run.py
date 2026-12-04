@@ -97,7 +97,7 @@ def choose(cfg: dict, store: Store, items: list[dict]) -> list[dict]:
     clusters = cluster.cluster_items(items)
     done = store.drafted_keys()
     recent_titles = store.recent_draft_titles()
-    same_model = store.recent_draft_titles(days=2)
+    same_model = store.recent_draft_titles(days=5)
     eds = enabled_editions(cfg)
     fresh, local = [], {}
     for c in clusters:
@@ -123,6 +123,13 @@ def choose(cfg: dict, store: Store, items: list[dict]) -> list[dict]:
         want = int(eds[ed].get("candidate_slots", 8))
         fresh += extra[:max(0, want - have)]
     fresh.sort(key=lambda c: c["score"] + (0.15 if c.get("edition_hint") else 0), reverse=True)
+    # Within this run too: only the strongest story about a model becomes an article; the rest update its model page.
+    taken: list[str] = []
+    for c in fresh:
+        if not c.get("hub_only") and any(cluster.same_model(c["title"], t) for t in taken):
+            c["hub_only"] = True
+        if not c.get("hub_only"):
+            taken.append(c["title"])
     # One busy site must not fill the queue: keep at most N candidates led by the same website.
     cap = int(cfg["limits"].get("max_candidates_per_source", 4))
     per, out = Counter(), []
