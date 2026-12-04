@@ -21,8 +21,9 @@ from . import blocks, extract, images, video
 from .config import ROOT, load_config, load_secrets
 from .llm import NoModelAvailable, Router
 from .run import edition_url, enabled_editions
+
 from .store import Store
-from .wordpress import WordPress, upload_media
+from .wordpress import WordPress, trim_words, upload_media
 
 log = logging.getLogger("engine.assistant")
 NOTE_MARK = "SEO check (assistant):"
@@ -177,7 +178,7 @@ def assist(cfg: dict, wp: WordPress, ai: Router | None, p: dict, site_host: str,
         except (NoModelAvailable, ValueError, json.JSONDecodeError) as exc:
             log.info("keyword suggestion skipped: %s", exc)
     if not desc and excerpt:
-        desc = plain(excerpt)[:160]
+        desc = trim_words(plain(excerpt), 158)
         new_meta["rank_math_description"] = desc
         did.append("meta description (from excerpt)")
     main_kw = kw.split(",")[0].strip()
