@@ -1,4 +1,23 @@
 <!-- run -->
+# Assistant 2026-12-04 21:37 UTC
+
+**press.autos**: 10 pending engine drafts
+- Royal Alloy Electra 400EV electric scooters launch in the UK with up to 220 km r: SEO 58/100
+- Chevrolet Joy EV unveiled for Brazil with 2027 launch: SEO 67/100
+**press.autos India**: 27 pending engine drafts
+- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
+- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
+- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
+- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
+- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
+- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
+- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
+- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+
+Drafts checked this run: 11.
+
+<!-- run -->
 # Assistant 2026-12-04 19:55 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -596,29 +615,6 @@ Drafts checked this run: 15.
 - Motovolt URBN X price and specs launch in India at Rs 57,999: SEO 17/100
 - Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
 - Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-02 04:00 UTC
-
-**press.autos**: 21 pending engine drafts
-- Mercedes-Benz C-Class EV launches in China with 68 kWh battery: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
-- KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct: SEO 58/100
-- 2028 BMW M3 Touring electric wagon spotted with 838 hp: SEO 58/100
-- West Surrey Racing to run up to four cars in 2027 BTCC season: SEO 42/100
-- Hyundai Motorsport launches updated i20 N Evo Rally2 for customers: SEO 42/100
-- Geely Galaxy M8 debut with 870 PS and 800‑V fast charging: SEO 58/100
-- Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch: SEO 50/100
-- NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US): SEO 25/100
-- 2027 Kia EV3 Wind price undercuts Chevrolet Equinox EV: SEO 42/100
-- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
-- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
-- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
-- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
-- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
-- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
-**press.autos India**: 25 pending engine drafts
 
 Drafts checked this run: 15.
 
