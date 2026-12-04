@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-04 16:43 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 37 stories in the last 30 h
+### press.autos India: 15 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-04 15:44 UTC
 
 ## press.autos social sharing
@@ -799,48 +809,4 @@ By category: ev 4, trends 4, motorsport 3, reviews 2, motorcycles 2
 Source pages that couldn't be read: media.ford.com (HTTP 503 x1).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-01 14:22 UTC
-
-Discovered 178 recent items, 20 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 5 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 4, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.67 | motorcycles | IN | press.autos India | New TVS Jupiter 125 ABS SXC Launched at Rs 96,900 in India |
-| 0.63 | ev | global | press.autos (main) | New Honda Alpha EV Global Debut Tomorrow: Here Is What to Expect |
-| 0.60 | trends | IN | press.autos India | Tata Motors EV Sales Surge 101% In November 2026, Overall Sales Up 5% |
-| 0.62 | motorcycles | US | press.autos (main) | Youth ATVs Recalled Again For Risk of Serious Injury or Death. Should These Be Banned? |
-| 0.56 | trends | IN | press.autos India | Kia Sales Nov 2026 Crosses 27k – Premium Service Launched For Sorento Owners |
-| 0.60 | tech | global | press.autos (main) | A Major Automotive Supplier Wants You To Forget About Parking And Charging Your EV |
-| 0.56 | trends | IN | press.autos India | TVS Motor November 2026 Sales Up, MoM Down |
-| 0.57 | ev | global | press.autos (main) | The World's Most Old-School Motorcycle Company Is Making A Huge Bet On Electric Motorcycles |
-| 0.55 | trends | IN | press.autos India | Suzuki Sells 1.16 Lakh Two-Wheelers in November 2026, Exports Lag |
-| 0.54 | motorsport | global | press.autos (main) | KTM adopts McLaren F1-style cooling duct and new aero philosophy on 2027 bike |
-| 0.55 | trends | IN | press.autos India | Hero MotoCorp Sales Nov 2026 – 5.29 Lakh Domestic, VIDA Retail Up 106% |
-| 0.54 | motorsport | global | press.autos (main) | What actually went wrong with Hamilton’s steering wheel in Qatar |
-| 0.53 | suvs | global | press.autos (main) | 2028 BMW M3 Touring Spied For The First Time |
-| 0.49 | motorsport | GB | press.autos (main) | WSR makes expansion for 2027 BTCC season |
-| 0.48 | motorsport | global | press.autos (main) | Oscar Piastri: Power units “aren’t really the cause of my struggles” in 2026 |
-
-By site: press.autos (main) 9, press.autos India 6
-By category: trends 5, motorsport 4, motorcycles 2, ev 2, tech 1, suvs 1
-- model page update queued for **TVS Jupiter 125** (press.autos India): New TVS Jupiter 125 ABS SXC Launched at Rs 96,900 in India
-- skipped (no readable source): Youth ATVs Recalled Again For Risk of Serious Injury or Death. Should These Be Banned?
-- skipped (no readable source): A Major Automotive Supplier Wants You To Forget About Parking And Charging Your EV
-- skipped (no readable source): The World's Most Old-School Motorcycle Company Is Making A Huge Bet On Electric Motorcycles
-- drafted for **press.autos**: KTM RC16 2027 receives camouflage prototype with Aprilia‑style duct (WordPress ID 4380, 3 review notes)
-- skipped (not enough facts): What actually went wrong with Hamilton’s steering wheel in Qatar
-- drafted for **press.autos**: 2028 BMW M3 Touring electric wagon spotted with 838 hp (WordPress ID 4382, 5 review notes)
-- drafted for **press.autos**: West Surrey Racing to run up to four cars in 2027 BTCC season (WordPress ID 4384, 5 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x2), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x2), rideapart.com (HTTP 403 x2).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
