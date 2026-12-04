@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-04 14:50 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 37 stories in the last 30 h
+### press.autos India: 15 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-04 13:36 UTC
 
 Discovered 212 recent items, 20 candidate stories above score 0.45.
@@ -886,37 +896,6 @@ By category: trends 3, suvs 2, motorcycles 2, ev 1, tech 1
 - drafted for **press.autos India**: Kawasaki KLE500 to launch in India by fiscal year‑end (WordPress ID 1362, 4 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), insideevs.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-01 04:19 UTC
-
-Discovered 162 recent items, 8 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.61 | motorcycles | IN | press.autos India | 250cc Royal Enfield Launch Planned – Cheaper Than Hunter |
-| 0.59 | suvs | MY | press.autos (main) | Nissan X-Trail e-Power e-4orce launching in Malaysia soon – facelifted fourth-gen SUV with dual-motor hybrid |
-| 0.61 | motorcycles | IN | press.autos India | Kawasaki KLE500 India Launch Soon – To Take On Himalayan 750 |
-| 0.58 | motorsport | US | press.autos (main) | Steve O'Donnell had one condition to NASCAR drivers for power increase |
-| 0.57 | suvs | IN | press.autos India | JSW Motors’ First SUV Receives 1,693 Price Offers, 16 Quote Rs. 2 Crore Each |
-| 0.56 | trends | IN | press.autos India | Two-Wheeler Festive Sales Surge To 43.13 Lakh Units In 2026 |
-| 0.50 | ev | IN | press.autos India | 11th ETAuto EV Conclave kicks off today to chart India&#039;s electric mobility roadmap |
-
-By site: press.autos India 5, press.autos (main) 2
-By category: motorcycles 2, suvs 2, motorsport 1, trends 1, ev 1
-- drafted for **press.autos India**: Royal Enfield plans 250cc bike at around Rs 1.2 lakh (WordPress ID 1356, 8 review notes)
-- drafted for **press.autos**: Nissan X‑Trail e‑Power e‑4orce set for Malaysia launch (WordPress ID 4365, 7 review notes)
-- drafted for **press.autos**: NASCAR raises intermediate track horsepower to 750 hp for 2027 season (US) (WordPress ID 4367, 3 review notes)
-
-Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
