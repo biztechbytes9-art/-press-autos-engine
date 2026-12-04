@@ -1,4 +1,42 @@
 <!-- run -->
+# Run 2026-12-04 09:26 UTC
+
+Discovered 187 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 7, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | motorsport | global | press.autos (main) | How Marquez shared MotoGP retirement announcement with Ducati |
+| 0.63 | ev | IN | press.autos India | Tata & Mahindra Dominate Electric Car Sales – Here’s Why |
+| 0.63 | suvs | TH | press.autos (main) | Honda CR-V HRC Trailsport AWD launched in Thailand – new variant with rugged look, hybrid only; RM221k |
+| 0.62 | suvs | IN | press.autos India | Mahindra XUV 7XO Crosses 1 Lakh Sales in Less Than a Year |
+| 0.63 | suvs | US | press.autos (main) | 2027 Kia Seltos Costs Less Than $30,000 And Gets 43 MPG |
+| 0.58 | ev | IN | press.autos India | BEVs may account for just 8% of PV sales by FY32 under CAFE 3: ICCT |
+| 0.59 | suvs | TH | press.autos (main) | 2027 Honda HR-V in Thailand – S+ Shift, 10″ screen, 360 cam, BLIS, HRC TrailSport variant, from RM114k |
+| 0.55 | trends | IN | press.autos India | Hyundai Crosses 1 Crore Sales In India In 30 Years |
+| 0.58 | trends | CN | press.autos (main) | Jeep Isn't Giving Up On China, Plans Product Offensive With Locally Made Models |
+| 0.54 | trends | IN | press.autos India | Renault Sales Rise 28.7% In 2026, Duster Hybrid Sold Out For The Year |
+| 0.56 | suvs | MY | press.autos (main) | GWM Wey G9 PHEV – among cheapest luxury MPVs, half the price of Alphard turbo/Vellfire hybrid, but better? |
+| 0.55 | reviews | MY | press.autos (main) | V223 Mercedes-Benz S-Class facelift in Malaysia – S450 4Matic; Premium and AMG Line Plus variants, fr RM950k |
+
+By site: press.autos (main) 7, press.autos India 5
+By category: suvs 5, trends 3, ev 2, motorsport 1, reviews 1
+- drafted for **press.autos**: Marc Marquez announces MotoGP retirement before Valencia practice (WordPress ID 4787, 2 review notes)
+- drafted for **press.autos**: Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht (WordPress ID 4788, 3 review notes)
+- skipped (no readable source): 2027 Kia Seltos Costs Less Than $30,000 And Gets 43 MPG
+- skipped (no readable source): Jeep Isn't Giving Up On China, Plans Product Offensive With Locally Made Models
+- model page update queued for **Mercedes-Benz S-Class** (press.autos): V223 Mercedes-Benz S-Class facelift in Malaysia – S450 4Matic; Premium and AMG Line Plus variants, fr RM950k
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motor1.com (HTTP 403 x2), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-04 07:44 UTC
 
 Discovered 199 recent items, 11 candidate stories above score 0.45.
@@ -842,16 +880,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 Discovered 178 recent items, 9 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
 GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-11-30 20:58 UTC
-
-Discovered 170 recent items, 10 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 4 failed, 2 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
