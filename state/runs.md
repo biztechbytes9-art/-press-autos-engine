@@ -1,4 +1,44 @@
 <!-- run -->
+# Run 2026-12-04 11:15 UTC
+
+Discovered 200 recent items, 21 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 5, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | ev | IN | press.autos India | Hyundai Ioniq P EV New Details Leak Ahead of January 16 Launch |
+| 0.62 | motorsport | global | press.autos (main) | Martin undergoes surgery after 2026 MotoGP season |
+| 0.60 | trends | IN | press.autos India | Tata & Mahindra Dominate Electric Car Sales – Here’s Why |
+| 0.59 | reviews | global | press.autos (main) | GWM Wey G9 PHEV – among cheapest luxury MPVs, half the price of Alphard turbo/Vellfire hybrid, but better? |
+| 0.60 | suvs | IN | press.autos India | Mahindra XUV 7XO Crosses 1 Lakh Sales in Less Than a Year |
+| 0.59 | suvs | global | press.autos (main) | Hyundai's BOF Hiring Spree Reveals New Details Of Upcoming Truck And SUV |
+| 0.59 | ev | IN | press.autos India | JSW Motors eyes ₹12-25 lakh sweet spot to drive NEV ambitions |
+| 0.58 | ev | global | press.autos (main) | 2027 Honda Accord Gets More Affordable With New LX Hybrid Model |
+| 0.55 | reviews | IN | press.autos India | JSW Combat Variant-Wise Features, Specs Explained |
+| 0.55 | motorsport | global | press.autos (main) | School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP |
+| 0.53 | trends | IN | press.autos India | Hyundai Crosses 1 Crore Sales In India In 30 Years |
+| 0.54 | motorsport | global | press.autos (main) | Why Mercedes waited until Abu Dhabi to test prototype Macarena wing |
+| 0.51 | trends | IN | press.autos India | JSW Motors Targets 20% Market Share – Addresses China Dependence |
+| 0.54 | motorsport | global | press.autos (main) | F1 Abu Dhabi GP: Max Verstappen leads Ferrari in FP1 despite harder tyres |
+| 0.50 | compare | IN | press.autos India | Honda Alpha Price Comparison Against Rivals – All Key Rivals |
+
+By site: press.autos India 8, press.autos (main) 7
+By category: motorsport 4, ev 3, trends 3, reviews 2, suvs 2, compare 1
+- model page update queued for **Hyundai Ioniq P** (press.autos India): Hyundai Ioniq P EV New Details Leak Ahead of January 16 Launch
+- drafted for **press.autos**: Jorge Martin undergoes surgery after 2026 MotoGP season (WordPress ID 4794, 2 review notes)
+- drafted for **press.autos**: Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vellfire (WordPress ID 4795, 4 review notes)
+- drafted for **press.autos**: Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV (WordPress ID 4797, 6 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-04 09:26 UTC
 
 Discovered 187 recent items, 14 candidate stories above score 0.45.
@@ -873,14 +913,4 @@ By category: ev 1, trends 1, compare 1, motorcycles 1, reviews 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-11-30 23:23 UTC
-
-Discovered 178 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
