@@ -1,4 +1,18 @@
 <!-- run -->
+# Assistant 2026-12-05 18:30 UTC
+
+**press.autos**: 3 pending engine drafts
+**press.autos India**: 33 pending engine drafts
+- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
+- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+
+Drafts checked this run: 6.
+
+<!-- run -->
 # Assistant 2026-12-05 17:32 UTC
 
 **press.autos**: 3 pending engine drafts
@@ -570,25 +584,4 @@ Drafts checked this run: 15.
 - JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
 
 Drafts checked this run: 3.
-
-<!-- run -->
-# Assistant 2026-12-04 03:30 UTC
-
-**press.autos**: 1 pending engine drafts
-- Chevrolet Joy EV unveiled for Brazil with 2027 launch: SEO 67/100
-**press.autos India**: 23 pending engine drafts
-- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
-- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100; did: 1 Wikimedia Commons photo(s) added with credits
-- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-
-Drafts checked this run: 13.
 
