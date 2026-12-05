@@ -1,4 +1,32 @@
 <!-- run -->
+# Run 2026-12-05 09:08 UTC
+
+Discovered 148 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Sources not working: Motoroids (failed).
+Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.62 | trends | IN | press.autos India | Maruti Suzuki Nears 20 Lakh Sales In FY27 As UV Volumes Surge 36.5% |
+| 0.61 | motorsport | global | press.autos (main) | Pirelli to boost F1 strategy with softest C6 compound for 2027 |
+| 0.52 | ev | IN | press.autos India | Mahindra BE 7 Production Ready Interiors Spied – New Details |
+
+By site: press.autos India 2, press.autos (main) 1
+By category: trends 1, motorsport 1, ev 1
+- drafted for **press.autos India**: Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27 (WordPress ID 1565, 5 review notes)
+- drafted for **press.autos**: Pirelli adds softest C6 tyre compound to 2027 Formula 1 range (WordPress ID 4906, 3 review notes)
+- drafted for **press.autos India**: Mahindra BE 7 interiors spied ahead of 2027 launch (WordPress ID 1566, 6 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-05 07:25 UTC
 
 Discovered 159 recent items, 1 candidate stories above score 0.45.
@@ -690,43 +718,4 @@ By category: ev 6, suvs 3, trends 2, motorsport 2, reviews 1, motorcycles 1
 - drafted for **press.autos India**: Volkswagen Taigun crosses 100,000 sales in India after five years (WordPress ID 1487, 5 review notes)
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-02 16:34 UTC
-
-Discovered 197 recent items, 21 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 2, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.65 | motorsport | global | press.autos (main) | Verstappen to contest 2027 Daytona 24 Hours with Mercedes |
-| 0.64 | motorcycles | IN | press.autos India | Bajaj Dominar 400 Updated With 5-Inch TFT Display, Priced At Rs. 2.14 Lakh |
-| 0.64 | ev | US | press.autos (main) | Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US |
-| 0.57 | suvs | IN | press.autos India | Volkswagen Taigun Crosses 1 Lakh Sales in India After 5 Years |
-| 0.61 | suvs | US | press.autos (main) | Another Acura SUV Bites The Dust |
-| 0.56 | suvs | IN | press.autos India | Honda ZR-V Price Increased To Rs. 50 Lakh After Introductory Offer Ends |
-| 0.61 | suvs | global | press.autos (main) | BMW Is Going Maybach Hunting With Alpina B7 And XB7 In 2027 |
-| 0.56 | ev | IN | press.autos India | This Indian Electric Motorcycle Startup Is Doing What So Many Others Couldn't |
-| 0.54 | motorsport | global | press.autos (main) | Five things to look out for at F1's Abu Dhabi GP |
-| 0.56 | suvs | IN | press.autos India | Volkswagen Taigun Sales Cross 1 Lakh, 2027 Compact SUV Next |
-| 0.53 | ev | CN | press.autos (main) | BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get |
-| 0.51 | ev | IN | press.autos India | BMW India eyes over 30% EV penetration in 2027, calls for review of Delhi’s ₹30 lakh EV tax threshold |
-| 0.53 | reviews | global | press.autos (main) | Subaru BRZ ZC15 Price Revealed, But Only 300 Are Being Made |
-| 0.49 | trends | IN | press.autos India | November 2026 Sets Wholesale Sales and Production Records for MG |
-| 0.53 | used-cars | global | press.autos (main) | Steve McQueen's Porsche 917K Is Going To Auction For The Second Time In Two Years |
-
-By site: press.autos (main) 8, press.autos India 7
-By category: suvs 5, ev 4, motorsport 2, motorcycles 1, reviews 1, trends 1, used-cars 1
-- drafted for **press.autos**: Max Verstappen to race in 2027 Daytona 24 Hours with Mercedes (WordPress ID 4426, 4 review notes)
-- drafted for **press.autos India**: Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display (WordPress ID 1381, 10 review notes)
-- drafted for **press.autos**: Toyota Highlander EV announced with 315‑mile range and US‑made batteries (WordPress ID 4427, 4 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1), pressroom.toyota.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
