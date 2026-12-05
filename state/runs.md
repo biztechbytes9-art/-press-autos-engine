@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-12-05 03:14 UTC
+
+Discovered 177 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (2 searches ok, 1 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | motorsport | US | press.autos (main) | Dodge unveils 2027 NASCAR Cup Charger SRT |
+| 0.63 | ev | IN | press.autos India | JSW Motors Plans 4 New Cars By End-2027, Targets 1 Lakh Annual Sales |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: motorsport 1, ev 1
+- drafted for **press.autos**: 2027 Dodge Charger SRT unveiled for NASCAR Cup Series (WordPress ID 4901, 7 review notes)
+- drafted for **press.autos India**: JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027 (WordPress ID 1557, 6 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-05 01:40 UTC
 
 Discovered 189 recent items, 5 candidate stories above score 0.45.
@@ -733,42 +758,6 @@ By category: ev 5, reviews 4, trends 2, motorcycles 1, tech 1, commercial 1
 - drafted for **press.autos**: Volkswagen Golf GTI 1976 special edition unveiled with 325 PS and manual gearbox (WordPress ID 4409, 3 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), insideevs.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-02 06:24 UTC
-
-Discovered 166 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.72 | ev | DE | press.autos (main) | Ford To End Car Production In Germany After Over 100 Years |
-| 0.65 | trends | IN | press.autos India | Tata Crosses 4 Lakh EV Sales, Delivers 25,000+ Cars During Diwali |
-| 0.68 | motorsport | global | press.autos (main) | MotoGP’s 850 cc era begins at Valencia, Quartararo fastest on Honda |
-| 0.59 | trends | IN | press.autos India | Electric car sales take the fast lane in Nov, Tata Motors retains lead |
-| 0.61 | suvs | TH | press.autos (main) | New Honda Avancier Hybrid SUV Thailand Launch Price 1.88m Baht (Rs 51.5 L) – Fortuner Rival |
-| 0.54 | motorcycles | IN | press.autos India | Royal Enfield Reports 1.10 Lakh+ Bike Sales In Nov 2026, Up 10% |
-| 0.59 | ev | TH | press.autos (main) | Xpeng L05 launched in Thailand – sole Long Range Plus; 500 km WLTP, 249 PS RWD, larger than L03; RM146k |
-| 0.54 | trends | IN | press.autos India | India&#039;s PV dispatches rise in November; Maruti, Tata, Hyundai post growth, MG leads at 51% |
-| 0.57 | suvs | TH | press.autos (main) | Honda ZR-V Price Hiked By Rs 2 Lakh – First Two Batches Sold Out |
-| 0.48 | trends | IN | press.autos India | Toyota Sells Nearly 27,000 Cars In November 2026 In India |
-| 0.56 | commercial | MY | press.autos (main) | TQ Wuling Porta EV rolls off the line at Tan Chong’s Segambut plant – electric van is the 2nd CKD Wuling |
-
-By site: press.autos (main) 6, press.autos India 5
-By category: trends 4, ev 2, suvs 2, motorsport 1, motorcycles 1, commercial 1
-- drafted for **press.autos**: Ford to cease production at Cologne Niehl plant in June 2028 (WordPress ID 4401, 4 review notes)
-- drafted for **press.autos**: First 2027 MotoGP pre‑season test: Quartararo fastest on Honda at Valencia (global) (WordPress ID 4402, 5 review notes)
-- skipped (no readable source): Electric car sales take the fast lane in Nov, Tata Motors retains lead
-- drafted for **press.autos**: Honda Avancier Hybrid SUV launched in Thailand at 1.889 million Baht (WordPress ID 4403, 9 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), media.ford.com (HTTP 503 x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
