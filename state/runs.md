@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-05 07:25 UTC
+
+Discovered 159 recent items, 1 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.53 | motorsport | US | press.autos (main) | Matt Kaulig, Chris Rice silence the skeptic, right now, with Dodge roll out |
+
+By site: press.autos (main) 1
+By category: motorsport 1
+- skipped (not enough facts): Matt Kaulig, Chris Rice silence the skeptic, right now, with Dodge roll out
+
+Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-05 05:18 UTC
 
 Discovered 164 recent items, 4 candidate stories above score 0.45.
@@ -704,46 +727,6 @@ By category: suvs 5, ev 4, motorsport 2, motorcycles 1, reviews 1, trends 1, use
 - drafted for **press.autos**: Toyota Highlander EV announced with 315‑mile range and US‑made batteries (WordPress ID 4427, 4 review notes)
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1), pressroom.toyota.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-02 12:29 UTC
-
-Discovered 166 recent items, 16 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 4, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.75 | ev | IN | press.autos India | Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs |
-| 0.74 | ev | global | press.autos (main) | Porsche Reveals First Official Sketch Of The Electric 718 Boxster |
-| 0.69 | ev | IN | press.autos India | TVS iQube ST With Android Auto Launched At Rs. 1.90 Lakh, Gets 8-Inch TFT |
-| 0.67 | reviews | MY | press.autos (main) | V223 Mercedes-Benz S-Class facelift launched – Malaysia gets two S450 4Matic variants; CBU; priced from RM950k |
-| 0.63 | motorcycles | IN | press.autos India | New Bajaj Dominar 400 Launched At Rs 2.14 Lakh – TFT, Google Maps |
-| 0.61 | motorsport | global | press.autos (main) | Dakar Rally legend Al-Attiyah joins Ford in expanded 2027 line-up |
-| 0.60 | trends | IN | press.autos India | BMW India eyes over 30% EV penetration in 2027, calls for review of Delhi’s ₹30 lakh EV tax threshold |
-| 0.58 | suvs | global | press.autos (main) | BMW Alpina B7 And XB7 Confirmed For 2027 |
-| 0.56 | motorcycles | IN | press.autos India | Royal Enfield Plans New 250cc Bikes, Launch Expected Next Fiscal |
-| 0.58 | reviews | global | press.autos (main) | Subaru BRZ ZC15 Price Revealed, But Only 300 Are Being Made |
-| 0.52 | ev | IN | press.autos India | MG M9 Gets Past 3,000 Unit Sales, Becomes India’s Best-Selling Luxury EV |
-| 0.56 | ev | global | press.autos (main) | Range Rover Puts A Rare Ruby Into A One-Of-One Electric SUV |
-| 0.46 | suvs | IN | press.autos India | Honda ZR-V Price Increased by Rs 2 Lakh, Now Costs Rs 50 Lakh |
-| 0.56 | ev | MY | press.autos (main) | Li Mega MPV right-hand-drive spied again in Malaysia – local launch soon for BEV seven-seater people-mover? |
-| 0.55 | trends | MY | press.autos (main) | Proton achieves 2026 sales target of 200k units with one month to spare – Tg Malim production has grown tenfold |
-
-By site: press.autos (main) 8, press.autos India 7
-By category: ev 6, reviews 2, motorcycles 2, trends 2, suvs 2, motorsport 1
-- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs
-- drafted for **press.autos**: Porsche 718 Boxster EV design sketch revealed, launch set for Q1 2027 (WordPress ID 4416, 3 review notes)
-- drafted for **press.autos India**: TVS iQube ST price and specs announced with Android Auto (WordPress ID 1378, 3 review notes)
-- drafted for **press.autos**: Mercedes-Benz S-Class facelift launched in Malaysia with prices from RM949,888 (WordPress ID 4418, 7 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
