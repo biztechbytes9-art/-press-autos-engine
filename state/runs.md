@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-05 16:33 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 10 stories in the last 30 h
+### press.autos India: 15 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-05 15:28 UTC
 
 ## press.autos social sharing
@@ -624,45 +634,6 @@ By category: ev 7, motorcycles 3, suvs 2, motorsport 2, tech 1
 - drafted for **press.autos**: Baltimore Gas and Electric offers GM EV drivers up to $120 annual credit for scheduled charging (WordPress ID 4709, 6 review notes)
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x2), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-03 10:57 UTC
-
-Discovered 170 recent items, 25 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.67 | trends | IN | press.autos India | Hyundai Crosses 1 Crore Car Sales – Bayon Marks Milestone, i10 Leads With 21.6 Lakh, Creta 15.4 Lakh |
-| 0.66 | tech | US | press.autos (main) | Ford, In Yet Another Recall, Bringing Back 704,000 Vehicles For Carbon Monoxide Risk |
-| 0.60 | suvs | IN | press.autos India | 2026 Toyota Legender Limited Edition Launch Price Rs 43.35 Lakh |
-| 0.63 | ev | global | press.autos (main) | This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package |
-| 0.55 | ev | IN | press.autos India | Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs |
-| 0.60 | ev | US | press.autos (main) | Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year |
-| 0.50 | motorcycles | IN | press.autos India | TVS Jupiter 125 ABS SXC Introduced With New Features – All Key Details |
-| 0.59 | suvs | US | press.autos (main) | 2027 VW Atlas Cross Sport Brings Big Changes And A Bigger Price Tag |
-| 0.50 | ev | IN | press.autos India | India ranks third globally in EV IPOs with 12 listings, trails only US, China |
-| 0.58 | tech | US | press.autos (main) | Ford CEO Shuts Down Hopes Of New Street-Legal Supercar |
-| 0.48 | suvs | IN | press.autos India | New Volkswagen Virtus E25 Ready Production Starts – 1st Car Rolls Out, Up To 95% Localisation |
-| 0.58 | ev | MY | press.autos (main) | Wuling Darion EV seen in Malaysia – 7-seat MPV, sliding doors, captain seats, up to 540 km CLTC, launch soon? |
-| 0.45 | ev | IN | press.autos India | Hyundai Ioniq P New Details Leak Ahead Of India Launch |
-| 0.58 | ev | global | press.autos (main) | Audi Q4 E-Tron Discontinued For 2027: Report |
-| 0.56 | motorsport | global | press.autos (main) | Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade |
-
-By site: press.autos (main) 8, press.autos India 7
-By category: ev 7, suvs 3, tech 2, trends 1, motorcycles 1, motorsport 1
-- drafted for **press.autos India**: Hyundai India hits 10 million sales as Bayon becomes milestone model (WordPress ID 1508, 2 review notes)
-- drafted for **press.autos**: Ford Escape and Bronco Sport Recall: 704,000 SUVs Over Carbon Monoxide Risk (WordPress ID 4649, 4 review notes)
-- drafted for **press.autos**: Lyric Vinyl electric motorcycle launches at $7,599 with 65 mph top speed (WordPress ID 4651, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
