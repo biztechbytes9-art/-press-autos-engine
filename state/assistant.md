@@ -1,4 +1,24 @@
 <!-- run -->
+# Assistant 2026-12-05 00:47 UTC
+
+**press.autos**: 10 pending engine drafts
+- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
+- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
+- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
+- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
+**press.autos India**: 27 pending engine drafts
+- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
+- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
+- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
+
+Drafts checked this run: 12.
+
+<!-- run -->
 # Assistant 2026-12-04 23:41 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -576,29 +596,6 @@ Drafts checked this run: 15.
 - Benda Chinchilla 250 CVT price announced at RM18,888 in Malaysia: SEO 33/100
 **press.autos India**: 27 pending engine drafts
 - TVS iQube ST price and specs announced with Android Auto: SEO 58/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-02 12:50 UTC
-
-**press.autos**: 28 pending engine drafts
-- Mercedes-Benz S-Class facelift launched in Malaysia with prices from RM949,888: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Porsche 718 Boxster EV design sketch revealed, launch set for Q1 2027: SEO 58/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Electric cars outsold gasoline in EU for first full year: SEO 50/100
-- Ford to cease production at Cologne Niehl plant in June 2028: SEO 50/100
-- First 2027 MotoGP pre‑season test: Quartararo fastest on Honda at Valencia (glob: SEO 42/100
-- Honda Avancier Hybrid SUV launched in Thailand at 1.889 million Baht: SEO 25/100
-- TVS Ronin 225 leads 49.33% surge in 205‑340 cc motorcycle sales October 2026: SEO 17/100
-- Zeekr 009 price and specs revealed for Malaysia launch: SEO 75/100
-- BMW X5M may get 888 hp electric version while V8 stays: SEO 25/100
-- Nissan Terrano revived as large plug‑in hybrid SUV to challenge Fortuner (global: SEO 58/100
-- Toyota Highlander 9X range‑extender SUV production slated for April 2027 in Chin: SEO 50/100
-- Dongfeng eπ EP7 unveiled with Huawei ADS and CATL battery‑swap: SEO 58/100
-- Great Wall Motors launches second‑gen Wey Lanshan plug‑in hybrid SUV in China: SEO 25/100
-- Proton eMas dealership network expands to 64 outlets in Malaysia: SEO 42/100
-- Hyundai Ioniq M electric SUV to launch in the first half of 2027: SEO 75/100
-**press.autos India**: 27 pending engine drafts
 
 Drafts checked this run: 15.
 
