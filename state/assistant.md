@@ -1,4 +1,14 @@
 <!-- run -->
+# Assistant 2026-12-05 21:30 UTC
+
+**press.autos**: 4 pending engine drafts
+- NYC Council votes to phase out Class 3 e‑bikes: SEO 25/100
+- Union Pacific adds six FLXdrive hybrid slugs in 2027 after battery‑electric tria: SEO 25/100
+**press.autos India**: 33 pending engine drafts
+
+Drafts checked this run: 2.
+
+<!-- run -->
 # Assistant 2026-12-05 20:35 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -564,27 +574,4 @@ Drafts checked this run: 15.
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 11.
-
-<!-- run -->
-# Assistant 2026-12-04 08:18 UTC
-
-**press.autos**: 3 pending engine drafts
-- Royal Alloy Electra 400EV electric scooters launch in the UK with up to 220 km r: SEO 58/100
-- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
-**press.autos India**: 27 pending engine drafts
-- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
-- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-
-Drafts checked this run: 15.
 
