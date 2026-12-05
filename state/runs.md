@@ -1,4 +1,26 @@
 <!-- run -->
+# Run 2026-12-05 11:05 UTC
+
+Discovered 151 recent items, 4 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 7, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.55 | suvs | IN | press.autos India | New Honda Avancier Hybrid 7 Seater India Launch 2027 – Report |
+| 0.47 | motorcycles | IN | press.autos India | Royal Enfield Hosts Third Edition Of Journeying Across The Himalayas In Delhi |
+
+By site: press.autos India 2
+By category: suvs 1, motorcycles 1
+- model page update queued for **Honda Avancier** (press.autos India) (new page created, pending): New Honda Avancier Hybrid 7 Seater India Launch 2027 – Report
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-05 09:08 UTC
 
 Discovered 148 recent items, 3 candidate stories above score 0.45.
@@ -683,39 +705,4 @@ GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-12-02 20:05 UTC
-
-Discovered 202 recent items, 16 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 0, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.65 | ev | US | press.autos (main) | The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month |
-| 0.53 | suvs | IN | press.autos India | Volkswagen Taigun Crosses 1 Lakh Sales in India After 5 Years |
-| 0.60 | ev | global | press.autos (main) | Europe Just Reached An EV Milestone The U.S. Is Years Away From |
-| 0.53 | ev | IN | press.autos India | BMW India eyes over 30% EV penetration in 2027, calls for review of Delhi’s ₹30 lakh EV tax threshold |
-| 0.55 | ev | global | press.autos (main) | Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have |
-| 0.53 | suvs | IN | press.autos India | Volkswagen Taigun Sales Cross 1 Lakh, 2027 Compact SUV Next |
-| 0.55 | ev | global | press.autos (main) | Hyundai Built A Budget 7-Seater EV That's Smaller Than A Tucson, But You Can't Have It |
-| 0.50 | trends | IN | press.autos India | November 2026 Sets Wholesale Sales and Production Records for MG |
-| 0.54 | reviews | global | press.autos (main) | McLaren's Next Supercar Might Pack 809 HP From A Hybrid V6: Report |
-| 0.48 | suvs | IN | press.autos India | Honda ZR-V Price Increased To Rs. 50 Lakh After Introductory Offer Ends |
-| 0.53 | motorsport | global | press.autos (main) | The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development |
-| 0.48 | motorcycles | IN | press.autos India | Royal Enfield Plans New 250cc Bikes, Launch Expected Next Fiscal |
-| 0.43 | motorsport | US | press.autos (main) | Chase Elliott's updated NAPA paint scheme revealed for 2027 |
-| 0.47 | ev | IN | press.autos India | MG M9 Gets Past 3,000 Unit Sales, Becomes India’s Best-Selling Luxury EV |
-| 0.44 | trends | IN | press.autos India | Renault India November 2026 Sales Up 11.2 percent |
-
-By site: press.autos India 8, press.autos (main) 7
-By category: ev 6, suvs 3, trends 2, motorsport 2, reviews 1, motorcycles 1
-- drafted for **press.autos India**: Volkswagen Taigun crosses 100,000 sales in India after five years (WordPress ID 1487, 5 review notes)
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
