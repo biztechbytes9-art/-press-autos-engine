@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-05 10:41 UTC
+
+**press.autos**: 13 pending engine drafts
+- Pirelli adds softest C6 tyre compound to 2027 Formula 1 range: SEO 25/100
+- 2027 Dodge Charger SRT unveiled for NASCAR Cup Series: SEO 58/100
+- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
+- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
+- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
+- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
+**press.autos India**: 33 pending engine drafts
+- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
+- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
+- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
+- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
+- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-05 09:39 UTC
 
 **press.autos**: 13 pending engine drafts
@@ -571,29 +594,6 @@ Drafts checked this run: 15.
 - Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
 - Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
 - Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-03 10:27 UTC
-
-**press.autos**: 4 pending engine drafts
-- Proton sales top 200,000 units in 2026, up 41% year‑to‑date: SEO 33/100
-- Mercedes-Benz to offer Meta AI glasses for US drivers in 2027: SEO 25/100
-**press.autos India**: 20 pending engine drafts
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 15.
 
