@@ -1,4 +1,31 @@
 <!-- run -->
+# Run 2026-12-05 22:56 UTC
+
+Discovered 147 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 2, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.61 | suvs | global | press.autos (main) | Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range |
+| 0.58 | ev | IN | press.autos India | India-Spec BMW iX3 LWB Revealed, Launch in February 2027 |
+| 0.54 | motorsport | global | press.autos (main) | Porsche Penske Motorsport targets IMSA GTP title return with revised 2027 lineup |
+| 0.47 | trends | IN | press.autos India | JSW Reveals Why It Put New MG Car Launches In India On Hold |
+| 0.47 | motorcycles | IN | press.autos India | Honda ADV160 Arrives At Dealer Showroom – Deliveries To Start Soon |
+
+By site: press.autos India 3, press.autos (main) 2
+By category: suvs 1, ev 1, motorsport 1, trends 1, motorcycles 1
+- drafted for **press.autos**: Buick GL8 ENCASA plug‑in hybrid minivan opens orders in China with 738 hp (WordPress ID 5026, 4 review notes)
+
+Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-05 20:58 UTC
 
 Discovered 156 recent items, 4 candidate stories above score 0.45.
@@ -614,16 +641,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 Discovered 222 recent items, 13 candidate stories above score 0.45.
 Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
 GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-12-03 22:02 UTC
-
-Discovered 221 recent items, 14 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 2 failed, 5 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
