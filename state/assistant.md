@@ -1,4 +1,25 @@
 <!-- run -->
+# Assistant 2026-12-05 08:04 UTC
+
+**press.autos**: 12 pending engine drafts
+- Brian Deegan wins Dodge Sno-Brawl race at Five Flags Speedway: SEO 50/100
+- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 67/100
+- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 33/100
+- Marc Marquez announces MotoGP retirement before Valencia practice: SEO 33/100
+- Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht: SEO 42/100
+**press.autos India**: 31 pending engine drafts
+- Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh: SEO 25/100
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+
+Drafts checked this run: 13.
+
+<!-- run -->
 # Assistant 2026-12-05 06:46 UTC
 
 **press.autos**: 12 pending engine drafts
@@ -582,25 +603,4 @@ Drafts checked this run: 15.
 - Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-03 04:21 UTC
-
-**press.autos**: 3 pending engine drafts
-- Mercedes-Benz to offer Meta AI glasses for US drivers in 2027: SEO 25/100
-- Hyundai Santa Fe EREV promises 600‑mile range from 2027 (global): SEO 67/100
-- McLaren MCL 820 hybrid sports car confirmed for 2027 launch: SEO 58/100
-**press.autos India**: 18 pending engine drafts
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-
-Drafts checked this run: 13.
 
