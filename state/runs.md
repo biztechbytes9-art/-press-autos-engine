@@ -1,4 +1,32 @@
 <!-- run -->
+# Run 2026-12-05 19:05 UTC
+
+Discovered 166 recent items, 7 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 3, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.61 | ev | IN | press.autos India | India-Spec BMW iX3 LWB Revealed, Launch in February 2027 |
+| 0.60 | motorsport | global | press.autos (main) | McLaren explains pace swing after Abu Dhabi GP qualifying deficit |
+| 0.50 | trends | IN | press.autos India | JSW Reveals Why It Put New MG Car Launches In India On Hold |
+| 0.58 | ev | US | press.autos (main) | Why NYC is trying to ban street-legal e-bikes |
+| 0.50 | motorcycles | IN | press.autos India | Honda ADV160 Arrives At Dealer Showroom – Deliveries To Start Soon |
+
+By site: press.autos India 3, press.autos (main) 2
+By category: ev 2, motorsport 1, trends 1, motorcycles 1
+- skipped (same model as a story in the last 48 hours): McLaren explains pace swing after Abu Dhabi GP qualifying deficit
+- drafted for **press.autos**: NYC Council votes to phase out Class 3 e‑bikes (WordPress ID 5022, 4 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-05 17:02 UTC
 
 Discovered 166 recent items, 9 candidate stories above score 0.45.
@@ -587,37 +615,4 @@ GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-12-03 18:11 UTC
-
-Discovered 223 recent items, 18 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 1, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.79 | suvs | IN | press.autos India | JSW Combat Launched In India, Priced From Rs. 40.99 Lakhs |
-| 0.66 | ev | US | press.autos (main) | Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup |
-| 0.72 | suvs | IN | press.autos India | Toyota Legender Limited Edition Launched at Rs 43.35 Lakh |
-| 0.66 | ev | global | press.autos (main) | Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90 |
-| 0.71 | motorcycles | IN | press.autos India | Kawasaki KLE500 S Launched in India at Rs 6.70 Lakh |
-| 0.63 | used-cars | global | press.autos (main) | How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say |
-| 0.66 | suvs | IN | press.autos India | JSW Combat PHEV Launch Price Rs 40.99 L – 359 HP, 89 Km EV Range |
-| 0.58 | motorsport | global | press.autos (main) | Ford GT41 under time pressure: Three years to chase Le Mans glory |
-| 0.56 | ev | IN | press.autos India | Govt wants to pull the plug on incentives for EVs, industry says not yet |
-| 0.53 | ev | global | press.autos (main) | Is Terra’s New Solid State Prime SS Enough To Make Motorcycle Riders Switch to Electric? |
-| 0.53 | trends | IN | press.autos India | Mahindra Cars Price Hike From January 2027: Up To 3.5% |
-| 0.53 | motorsport | global | press.autos (main) | Callum Ilott moves to LMP2 with Bryan Herta Autosport with PR1/Mathiasen for 2027 IMSA season |
-| 0.50 | ev | IN | press.autos India | Hyundai Ioniq P New Details Leak Ahead Of India Launch |
-
-By site: press.autos India 7, press.autos (main) 6
-By category: ev 5, suvs 3, motorsport 2, motorcycles 1, used-cars 1, trends 1
-- drafted for **press.autos**: Ford Fathom EV pickup priced at $28,350 launches in 2027 (WordPress ID 4714, 5 review notes)
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
