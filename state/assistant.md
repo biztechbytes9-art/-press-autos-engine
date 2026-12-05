@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-05 03:45 UTC
+
+**press.autos**: 11 pending engine drafts
+- 2027 Dodge Charger SRT unveiled for NASCAR Cup Series: SEO 58/100
+- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 67/100
+- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 33/100
+- Marc Marquez announces MotoGP retirement before Valencia practice: SEO 33/100
+- Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht: SEO 42/100
+**press.autos India**: 30 pending engine drafts
+- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
+- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
+- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-05 02:20 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -573,27 +596,4 @@ Drafts checked this run: 8.
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 10.
-
-<!-- run -->
-# Assistant 2026-12-02 18:40 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 24 pending engine drafts
-- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100; did: 2 Wikimedia Commons photo(s) added with credits
-- TVS iQube ST price and specs announced with Android Auto: SEO 58/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-- Renault Duster to get 140 PS 1.3 L MPFI Turbo engine: SEO 25/100
-- Honda Alpha EV to debut in India on 2 December 2026: SEO 67/100
-- 2027 Innova Hycross facelift launches in India with larger screens and flex‑fuel: SEO 50/100
-- Mahindra November 2026 sales rise 14% to 105,624 units: SEO 42/100
-- Kawasaki KLE500 to launch in India by fiscal year‑end: SEO 25/100
-- Royal Enfield plans 250cc bike at around Rs 1.2 lakh: SEO 33/100
-- Next‑generation Toyota Fortuner may debut as early as 1 December 2026: SEO 17/100
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-
-Drafts checked this run: 15.
 
