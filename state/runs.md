@@ -1,4 +1,31 @@
 <!-- run -->
+# Run 2026-12-05 05:18 UTC
+
+Discovered 164 recent items, 4 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 9, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | motorcycles | IN | press.autos India | Italjet Scooters India Launch Price Rs 5.99 Lakh Onwards |
+| 0.53 | motorsport | US | press.autos (main) | Brian Deegan wins Dodge Sno-Brawl late model race at Five Flags Speedway |
+| 0.59 | ev | IN | press.autos India | Delhi exempts electric trucks from no-entry restrictions for 10 years |
+
+By site: press.autos India 2, press.autos (main) 1
+By category: motorcycles 1, motorsport 1, ev 1
+- drafted for **press.autos India**: Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh (WordPress ID 1560, 5 review notes)
+- drafted for **press.autos**: Brian Deegan wins Dodge Sno-Brawl race at Five Flags Speedway (WordPress ID 4904, 3 review notes)
+- skipped (no readable source): Delhi exempts electric trucks from no-entry restrictions for 10 years
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-05 03:14 UTC
 
 Discovered 177 recent items, 3 candidate stories above score 0.45.
@@ -717,47 +744,6 @@ By category: ev 6, reviews 2, motorcycles 2, trends 2, suvs 2, motorsport 1
 - drafted for **press.autos**: Mercedes-Benz S-Class facelift launched in Malaysia with prices from RM949,888 (WordPress ID 4418, 7 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-02 08:48 UTC
-
-Discovered 169 recent items, 19 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 4 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.79 | ev | IN | press.autos India | Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs |
-| 0.69 | trends | DE | press.autos (main) | Fully electric cars just outsold gas cars over a year in an EU first |
-| 0.72 | ev | IN | press.autos India | Honda Alpha Electric SUV Launch Price Rs 18.99 L, Baas Rs 10.89 L – 51.3 kWh, 502 km Range |
-| 0.68 | ev | global | press.autos (main) | The Lucid Gravity Just Set A New EV Range Record |
-| 0.62 | trends | IN | press.autos India | Tata Crosses 4 Lakh EV Sales, Delivers 25,000+ Cars During Diwali |
-| 0.66 | reviews | global | press.autos (main) | Volkswagen Golf GTI 1976 revealed for nameplate’s 50th anniversary – 325 PS, six-speed manual only, 1,976 units |
-| 0.56 | ev | IN | press.autos India | MG M9 Gets Past 3,000 Unit Sales, Becomes India’s Best-Selling Luxury EV |
-| 0.66 | ev | US | press.autos (main) | Audi Just Scrapped Its Cheapest EV In America |
-| 0.56 | motorcycles | IN | press.autos India | Updated Bajaj Dominar 400 Gets 5-Inch TFT, Launched At Rs. 2.14 Lakh |
-| 0.58 | tech | global | press.autos (main) | Mercedes-Benz Is Bringing Meta's AI Glasses Into Its Cars |
-| 0.50 | reviews | IN | press.autos India | Honda ZR-V Price Increased by Rs 2 Lakh, Now Costs Rs 50 Lakh |
-| 0.55 | reviews | global | press.autos (main) | Mazda Bumps 2027 MX-5 Miata Prices And Adds Zinc Green Metallic |
-| 0.49 | reviews | IN | press.autos India | Honda ZR-V Price Hiked By Rs 2 Lakh – First Two Batches Sold Out |
-| 0.53 | commercial | MY | press.autos (main) | TQ Wuling Porta EV rolls off the line at Tan Chong’s Segambut plant – electric van is the 2nd CKD Wuling |
-
-By site: press.autos India 7, press.autos (main) 7
-By category: ev 5, reviews 4, trends 2, motorcycles 1, tech 1, commercial 1
-- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs
-- drafted for **press.autos**: Electric cars outsold gasoline in EU for first full year (WordPress ID 4407, 2 review notes)
-- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha Electric SUV Launch Price Rs 18.99 L, Baas Rs 10.89 L – 51.3 kWh, 502 km Range
-- skipped (no readable source): The Lucid Gravity Just Set A New EV Range Record
-- drafted for **press.autos India**: Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali (WordPress ID 1377, 3 review notes)
-- drafted for **press.autos**: Volkswagen Golf GTI 1976 special edition unveiled with 325 PS and manual gearbox (WordPress ID 4409, 3 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), insideevs.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
