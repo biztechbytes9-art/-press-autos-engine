@@ -1,4 +1,19 @@
 <!-- run -->
+# Assistant 2026-12-05 04:45 UTC
+
+**press.autos**: 11 pending engine drafts
+- 2027 Dodge Charger SRT unveiled for NASCAR Cup Series: SEO 58/100
+**press.autos India**: 30 pending engine drafts
+- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
+- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
+- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+
+Drafts checked this run: 7.
+
+<!-- run -->
 # Assistant 2026-12-05 03:45 UTC
 
 **press.autos**: 11 pending engine drafts
@@ -578,22 +593,4 @@ Drafts checked this run: 11.
 - Honda Activa sales jump 18% in October 2026: SEO 42/100
 
 Drafts checked this run: 8.
-
-<!-- run -->
-# Assistant 2026-12-02 20:50 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 15 pending engine drafts
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-
-Drafts checked this run: 10.
 
