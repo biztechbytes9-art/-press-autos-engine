@@ -1,4 +1,32 @@
 <!-- run -->
+# Run 2026-12-05 01:40 UTC
+
+Discovered 189 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (1 searches ok, 4 failed, 2 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.55 | trends | IN | press.autos India | Mahindra XUV 7XO Crosses 1 Lakh Sales in Less Than a Year |
+| 0.55 | ev | IN | press.autos India | Suzuki e-Access Gets Rs 13,290 Price Cut, Now Costs Rs 1.75 Lakh |
+| 0.51 | trends | IN | press.autos India | Tata & Mahindra Dominate Electric Car Sales – Here’s Why |
+| 0.45 | suvs | IN | press.autos India | Hyundai Santa Fe Facelift Teased, Gets New H-Edge LED Lighting |
+
+By site: press.autos India 4
+By category: trends 2, ev 1, suvs 1
+- drafted for **press.autos India**: Mahindra XUV 7XO hits 100,000 sales in under a year (WordPress ID 1552, 4 review notes)
+- drafted for **press.autos India**: India electric car registrations hit 323,121 units Jan‑Nov 2026 (WordPress ID 1554, 6 review notes)
+- model page update queued for **Hyundai Santa Fe** (press.autos): Hyundai Santa Fe Facelift Teased, Gets New H-Edge LED Lighting
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motoroids.com (ReadTimeout x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-04 23:04 UTC
 
 Discovered 210 recent items, 12 candidate stories above score 0.45.
@@ -741,44 +769,6 @@ By category: trends 4, ev 2, suvs 2, motorsport 1, motorcycles 1, commercial 1
 - drafted for **press.autos**: Honda Avancier Hybrid SUV launched in Thailand at 1.889 million Baht (WordPress ID 4403, 9 review notes)
 
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), media.ford.com (HTTP 503 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-02 02:25 UTC
-
-Discovered 184 recent items, 13 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.71 | ev | CN | press.autos (main) | Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price |
-| 0.56 | suvs | IN | press.autos India | Renault Duster 1.3L MPFI Turbo 140 PS Confirmed In Owner’s Manual – Launch Soon? |
-| 0.62 | tech | global | press.autos (main) | EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News |
-| 0.52 | ev | IN | press.autos India | New Honda Alpha EV Global Debut Tomorrow: Here Is What to Expect |
-| 0.61 | ev | global | press.autos (main) | 623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record |
-| 0.49 | ev | IN | press.autos India | EV charging expansion must prioritise demand, reliability and interoperability, say industry leaders |
-| 0.59 | ev | US | press.autos (main) | Audi Has Scrapped Its Cheapest EV In The U.S. |
-| 0.48 | trends | IN | press.autos India | Kia Sales Nov 2026 Crosses 27k – Premium Service Launched For Sorento Owners |
-| 0.56 | commercial | US | press.autos (main) | Coming to America: Janus battery-swap electric semi gets to work in the US |
-| 0.47 | trends | IN | press.autos India | Tata Motors EV Sales Surge 101% In November 2026, Overall Sales Up 5% |
-| 0.47 | ev | IN | press.autos India | Luxury EV buyers no longer need convincing as demand shifts to model choices, says Santosh Iyer |
-| 0.46 | trends | IN | press.autos India | Hero MotoCorp Sales Nov 2026 – 5.29 Lakh Domestic, VIDA Retail Up 106% |
-| 0.45 | tech | IN | press.autos India | India must own critical EV technologies to become global manufacturing hub, say industry leaders at ETAuto EV Conclave |
-
-By site: press.autos India 8, press.autos (main) 5
-By category: ev 6, trends 3, tech 2, suvs 1, commercial 1
-- drafted for **press.autos**: Mercedes-Benz C-Class EV launches in China with 68 kWh battery (WordPress ID 4396, 5 review notes)
-- drafted for **press.autos India**: Renault Duster to get 140 PS 1.3 L MPFI Turbo engine (WordPress ID 1371, 3 review notes)
-- skipped (no readable source): EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News
-- drafted for **press.autos India**: Honda Alpha EV to debut in India on 2 December 2026 (WordPress ID 1373, 4 review notes)
-
-Source pages that couldn't be read: insideevs.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
