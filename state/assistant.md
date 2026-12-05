@@ -1,4 +1,20 @@
 <!-- run -->
+# Assistant 2026-12-05 09:39 UTC
+
+**press.autos**: 13 pending engine drafts
+- Pirelli adds softest C6 tyre compound to 2027 Formula 1 range: SEO 25/100
+**press.autos India**: 33 pending engine drafts
+- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
+- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
+- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
+- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+
+Drafts checked this run: 8.
+
+<!-- run -->
 # Assistant 2026-12-05 08:04 UTC
 
 **press.autos**: 12 pending engine drafts
@@ -578,29 +594,6 @@ Drafts checked this run: 15.
 - Honda Activa sales jump 18% in October 2026: SEO 42/100
 - Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-03 07:10 UTC
-
-**press.autos**: 4 pending engine drafts
-- Proton sales top 200,000 units in 2026, up 41% year‑to‑date: SEO 33/100
-- Mercedes-Benz to offer Meta AI glasses for US drivers in 2027: SEO 25/100
-- Hyundai Santa Fe EREV promises 600‑mile range from 2027 (global): SEO 67/100
-- McLaren MCL 820 hybrid sports car confirmed for 2027 launch: SEO 58/100
-**press.autos India**: 20 pending engine drafts
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100; did: 1 Wikimedia Commons photo(s) added with credits, official video embedded (Mahindra Electric Origin SUVs)
-- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
 
 Drafts checked this run: 15.
 
