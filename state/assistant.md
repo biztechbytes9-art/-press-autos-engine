@@ -1,4 +1,20 @@
 <!-- run -->
+# Assistant 2026-12-06 00:30 UTC
+
+**press.autos**: 5 pending engine drafts
+- Buick GL8 ENCASA plug‑in hybrid minivan opens orders in China with 738 hp: SEO 17/100
+**press.autos India**: 33 pending engine drafts
+- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
+- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
+- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
+
+Drafts checked this run: 8.
+
+<!-- run -->
 # Assistant 2026-12-05 23:27 UTC
 
 **press.autos**: 5 pending engine drafts
@@ -542,27 +558,4 @@ Drafts checked this run: 13.
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 14.
-
-<!-- run -->
-# Assistant 2026-12-04 12:55 UTC
-
-**press.autos**: 8 pending engine drafts
-- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
-- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
-- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
-- Marc Marquez announces MotoGP retirement before Valencia practice: SEO 33/100
-- Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht: SEO 42/100
-**press.autos India**: 27 pending engine drafts
-- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-
-Drafts checked this run: 15.
 
