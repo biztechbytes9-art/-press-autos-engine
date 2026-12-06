@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-06 15:29 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 15 stories in the last 30 h
+### press.autos India: 13 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-06 15:02 UTC
 
 Discovered 99 recent items, 10 candidate stories above score 0.45.
@@ -590,16 +600,6 @@ Daily limits reached; nothing to do.
 
 <!-- run -->
 # Run 2026-12-04 16:43 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 37 stories in the last 30 h
-### press.autos India: 15 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-04 15:44 UTC
 
 ## press.autos social sharing
 
