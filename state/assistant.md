@@ -1,4 +1,14 @@
 <!-- run -->
+# Assistant 2026-12-06 17:30 UTC
+
+**press.autos**: 2 pending engine drafts
+- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+**press.autos India**: 0 pending engine drafts
+
+Drafts checked this run: 2.
+
+<!-- run -->
 # Assistant 2026-12-06 16:29 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -514,27 +524,4 @@ Drafts checked this run: 13.
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 14.
-
-<!-- run -->
-# Assistant 2026-12-05 05:46 UTC
-
-**press.autos**: 12 pending engine drafts
-- Brian Deegan wins Dodge Sno-Brawl race at Five Flags Speedway: SEO 50/100
-- 2027 Dodge Charger SRT unveiled for NASCAR Cup Series: SEO 58/100
-- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
-- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
-- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
-- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
-**press.autos India**: 31 pending engine drafts
-- Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
-- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-
-Drafts checked this run: 15.
 
