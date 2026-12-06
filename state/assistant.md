@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-06 18:28 UTC
+
+**press.autos**: 2 pending engine drafts
+**press.autos India**: 0 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-06 17:30 UTC
 
 **press.autos**: 2 pending engine drafts
@@ -502,26 +510,4 @@ Drafts checked this run: 8.
 - JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
 
 Drafts checked this run: 13.
-
-<!-- run -->
-# Assistant 2026-12-05 06:46 UTC
-
-**press.autos**: 12 pending engine drafts
-- Brian Deegan wins Dodge Sno-Brawl race at Five Flags Speedway: SEO 50/100
-- Royal Alloy Electra 400EV electric scooters launch in the UK with up to 220 km r: SEO 58/100
-- Chevrolet Joy EV unveiled for Brazil with 2027 launch: SEO 67/100
-**press.autos India**: 31 pending engine drafts
-- Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh: SEO 25/100
-- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
-- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
-- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
-- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
-- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-
-Drafts checked this run: 14.
 
