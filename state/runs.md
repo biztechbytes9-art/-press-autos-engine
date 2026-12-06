@@ -1,4 +1,20 @@
 <!-- run -->
+# Run 2026-12-06 03:01 UTC
+
+Discovered 113 recent items, 0 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-06 01:30 UTC
 
 Discovered 127 recent items, 4 candidate stories above score 0.45.
@@ -628,37 +644,6 @@ By category: suvs 6, ev 2, trends 1
 - drafted for **press.autos India**: Mahindra SUV price hike up to 3.5% from Jan 2027 (WordPress ID 1519, 6 review notes)
 
 Source pages that couldn't be read: camdencourier.com.au (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), hardenexpress.com.au (too little text (paywall or bot check?) x1), maitlandmercury.com.au (too little text (paywall or bot check?) x1), redlandcitybulletin.com.au (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-04 02:36 UTC
-
-Discovered 197 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Sources not working: Toyota product news (failed).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.77 | motorcycles | IN | press.autos India | 2027 Kawasaki KLE500 S Launched In India At Rs. 6.70 Lakh |
-| 0.59 | ev | global | press.autos (main) | Chevy’s newest EV is an entry-level electric hatch called Joy [Images] |
-| 0.71 | ev | IN | press.autos India | JSW Combat Launched In India, Priced From Rs. 40.99 Lakhs |
-| 0.58 | commercial | global | press.autos (main) | Nissan Keeps Its 12-Year-Old Global Frontier Alive With A Major Facelift |
-| 0.67 | suvs | IN | press.autos India | Toyota Legender Limited Edition Launched at Rs 43.35 Lakh |
-| 0.46 | trends | IN | press.autos India | Mahindra Cars Price Hike From January 2027: Up To 3.5% |
-
-By site: press.autos India 4, press.autos (main) 2
-By category: ev 2, motorcycles 1, commercial 1, suvs 1, trends 1
-- drafted for **press.autos India**: Kawasaki KLE500 S launched in India at Rs 6.70 lakh (WordPress ID 1510, 7 review notes)
-- drafted for **press.autos**: Chevrolet Joy EV unveiled for Brazil with 2027 launch (WordPress ID 4778, 4 review notes)
-- drafted for **press.autos India**: JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs (WordPress ID 1512, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
