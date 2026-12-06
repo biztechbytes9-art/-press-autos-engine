@@ -1,4 +1,15 @@
 <!-- run -->
+# Assistant 2026-12-06 23:28 UTC
+
+**press.autos**: 5 pending engine drafts
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+**press.autos India**: 0 pending engine drafts
+
+Drafts checked this run: 3.
+
+<!-- run -->
 # Assistant 2026-12-06 22:30 UTC
 
 **press.autos**: 5 pending engine drafts
@@ -447,27 +458,4 @@ Drafts checked this run: 14.
 - Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
 
 Drafts checked this run: 8.
-
-<!-- run -->
-# Assistant 2026-12-05 12:42 UTC
-
-**press.autos**: 13 pending engine drafts
-- Pirelli adds softest C6 tyre compound to 2027 Formula 1 range: SEO 25/100
-- Brian Deegan wins Dodge Sno-Brawl race at Five Flags Speedway: SEO 50/100
-- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 67/100
-- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 33/100
-- Marc Marquez announces MotoGP retirement before Valencia practice: SEO 33/100
-- Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht: SEO 42/100
-**press.autos India**: 33 pending engine drafts
-- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
-- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
-- Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh: SEO 25/100
-- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-
-Drafts checked this run: 15.
 
