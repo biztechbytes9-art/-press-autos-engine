@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-12-06 05:18 UTC
+
+Discovered 96 recent items, 2 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | suvs | IN | press.autos India | New Honda Avancier 7-Seater SUV Set For India Debut In 2027 |
+| 0.57 | ev | IN | press.autos India | Mahindra BE 07 & New Premium Pickup To Go On Sale By April 2027 |
+
+By site: press.autos India 2
+By category: suvs 1, ev 1
+- model page update queued for **Honda Avancier** (press.autos India): New Honda Avancier 7-Seater SUV Set For India Debut In 2027
+- drafted for **press.autos India**: Mahjong BE 07 electric SUV to launch by April 2027 (WordPress ID 1679, 5 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-06 03:01 UTC
 
 Discovered 113 recent items, 0 candidate stories above score 0.45.
@@ -610,40 +635,6 @@ By category: ev 4, trends 2, reviews 1, suvs 1
 - drafted for **press.autos India**: Honda Alpha EV production starts in India, deliveries from Jan 2027 (WordPress ID 1525, 3 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-04 05:33 UTC
-
-Discovered 196 recent items, 10 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 7 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.68 | ev | AU | press.autos (main) | One state hits the brakes on electric vehicle road tax |
-| 0.65 | suvs | IN | press.autos India | Toyota Legender Limited Edition Launched at Rs 43.35 Lakh |
-| 0.58 | suvs | MY | press.autos (main) | Audi RS5 in Malaysia – 639 PS/825 Nm 2.9L turbo V6 PHEV; Sedan from RM1,099,990, Avant from RM1,129,990 |
-| 0.62 | suvs | IN | press.autos India | Mahindra To Hike SUV Prices By Up To 3.5% From January 2027 |
-| 0.57 | suvs | MY | press.autos (main) | Nissan X-Trail e-Power e-4orce now open for booking in Malaysia – T33 FL launch in Q1 2027; CBU, RM185k est |
-| 0.60 | suvs | IN | press.autos India | Mahindra Jan 2027 Price Hike Up To 3.5% – XUV7XO Fastest To Reach 1 Lakh Sales |
-| 0.53 | suvs | MY | press.autos (main) | Chery Tiggo 7 PHEV, Tiggo 8 PHEV, Tiggo 9 and Jaecoo J8 to be evaluated for 3 months as Malaysian police cars |
-| 0.56 | ev | IN | press.autos India | Suzuki e-Access Price Cut From Rs 1.88 Lakh To Rs 1.75 Lakh – Down Rs 13k |
-| 0.53 | trends | IN | press.autos India | Renault Sales Rise 28.7% In 2026, Duster Hybrid Sold Out For The Year |
-
-By site: press.autos India 5, press.autos (main) 4
-By category: suvs 6, ev 2, trends 1
-- skipped (no readable source): One state hits the brakes on electric vehicle road tax
-- drafted for **press.autos India**: Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India (WordPress ID 1517, 4 review notes)
-- drafted for **press.autos**: Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,990 (WordPress ID 4781, 4 review notes)
-- drafted for **press.autos India**: Mahindra SUV price hike up to 3.5% from Jan 2027 (WordPress ID 1519, 6 review notes)
-
-Source pages that couldn't be read: camdencourier.com.au (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), hardenexpress.com.au (too little text (paywall or bot check?) x1), maitlandmercury.com.au (too little text (paywall or bot check?) x1), redlandcitybulletin.com.au (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
