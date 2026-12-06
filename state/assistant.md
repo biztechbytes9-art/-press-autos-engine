@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-06 08:00 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 25 pending engine drafts
+- Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027: SEO 25/100
+- Mahjong BE 07 electric SUV to launch by April 2027: SEO 42/100
+- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
+- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
+- Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh: SEO 25/100
+- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
+- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
+- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
+- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
+- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
+- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-06 06:45 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -541,24 +564,4 @@ Drafts checked this run: 14.
 - TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
 
 Drafts checked this run: 11.
-
-<!-- run -->
-# Assistant 2026-12-04 19:55 UTC
-
-**press.autos**: 10 pending engine drafts
-- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
-- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
-- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
-- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
-**press.autos India**: 27 pending engine drafts
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-
-Drafts checked this run: 12.
 
