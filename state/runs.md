@@ -1,4 +1,31 @@
 <!-- run -->
+# Run 2026-12-06 01:30 UTC
+
+Discovered 127 recent items, 4 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 1 items (2 searches ok, 3 failed, 2 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.56 | ev | IN | press.autos India | India-Spec BMW iX3 LWB Revealed, Launch in February 2027 |
+| 0.46 | trends | IN | press.autos India | JSW Reveals Why It Put New MG Car Launches In India On Hold |
+| 0.45 | motorcycles | IN | press.autos India | Honda ADV160 Arrives At Dealer Showroom – Deliveries To Start Soon |
+
+By site: press.autos India 3
+By category: ev 1, trends 1, motorcycles 1
+- drafted for **press.autos India**: BMW iX3 LWB India launch set for February 2027 (WordPress ID 1571, 4 review notes)
+- drafted for **press.autos India**: JSW delays MG car launches in India over local parts share (WordPress ID 1573, 4 review notes)
+- drafted for **press.autos India**: Honda ADV160 price and launch details for India (WordPress ID 1575, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-05 22:56 UTC
 
 Discovered 147 recent items, 6 candidate stories above score 0.45.
@@ -634,14 +661,4 @@ By category: ev 2, motorcycles 1, commercial 1, suvs 1, trends 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-03 23:57 UTC
-
-Discovered 222 recent items, 13 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
