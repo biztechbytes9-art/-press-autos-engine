@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-06 07:26 UTC
+
+Discovered 88 recent items, 2 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 1 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.58 | ev | IN | press.autos India | Maruti Suzuki’s Second Electric Car Likely To Debut At Auto Expo 2027 |
+
+By site: press.autos India 1
+By category: ev 1
+- drafted for **press.autos India**: Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027 (WordPress ID 1690, 5 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-06 05:18 UTC
 
 Discovered 96 recent items, 2 candidate stories above score 0.45.
@@ -604,37 +627,4 @@ By category: suvs 5, trends 3, ev 2, motorsport 1, reviews 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motor1.com (HTTP 403 x2), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-04 07:44 UTC
-
-Discovered 199 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 14 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.63 | ev | global | press.autos (main) | Royal Alloy Electra 400EV electric scooters unveiled, three models offer up to 220 km range |
-| 0.63 | ev | IN | press.autos India | Hyundai Ioniq P Electric SUV To Get 3 Battery Options – New Details Leak |
-| 0.63 | reviews | global | press.autos (main) | Singer Reveals Its Porsche 911 Jasmine, A Rolling Work Of Art |
-| 0.60 | ev | IN | press.autos India | Honda Alpha EV Production Begins in India, Deliveries From January 2027 |
-| 0.60 | suvs | MY | press.autos (main) | Nissan X-Trail e-Power e-4orce now open for booking in Malaysia – T33 FL launch in Q1 2027; CBU, RM185k est |
-| 0.55 | trends | IN | press.autos India | BEVs may account for just 8% of PV sales by FY32 under CAFE 3: ICCT |
-| 0.54 | ev | IN | press.autos India | Suzuki e-Access Price Cut From Rs 1.88 Lakh To Rs 1.75 Lakh – Down Rs 13k |
-| 0.50 | trends | IN | press.autos India | Renault Sales Rise 28.7% In 2026, Duster Hybrid Sold Out For The Year |
-
-By site: press.autos India 5, press.autos (main) 3
-By category: ev 4, trends 2, reviews 1, suvs 1
-- drafted for **press.autos**: Royal Alloy Electra 400EV electric scooters launch in the UK with up to 220 km range (WordPress ID 4784, 3 review notes)
-- drafted for **press.autos India**: Hyundai Ioniq P battery options reveal three sizes ahead of launch (WordPress ID 1524, 6 review notes)
-- skipped (no readable source): Singer Reveals Its Porsche 911 Jasmine, A Rolling Work Of Art
-- drafted for **press.autos India**: Honda Alpha EV production starts in India, deliveries from Jan 2027 (WordPress ID 1525, 3 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
