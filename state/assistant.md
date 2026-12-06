@@ -1,4 +1,17 @@
 <!-- run -->
+# Assistant 2026-12-06 21:32 UTC
+
+**press.autos**: 5 pending engine drafts
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
+**press.autos India**: 0 pending engine drafts
+
+Drafts checked this run: 5.
+
+<!-- run -->
 # Assistant 2026-12-06 20:33 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -470,27 +483,4 @@ Drafts checked this run: 15.
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 13.
-
-<!-- run -->
-# Assistant 2026-12-05 10:41 UTC
-
-**press.autos**: 13 pending engine drafts
-- Pirelli adds softest C6 tyre compound to 2027 Formula 1 range: SEO 25/100
-- 2027 Dodge Charger SRT unveiled for NASCAR Cup Series: SEO 58/100
-- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
-- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
-- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
-- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
-**press.autos India**: 33 pending engine drafts
-- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
-- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
-- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-
-Drafts checked this run: 15.
 
