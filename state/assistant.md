@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-06 06:45 UTC
+
+- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
+- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-06 04:50 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -553,12 +561,4 @@ Drafts checked this run: 11.
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-12-04 18:45 UTC
-
-**press.autos**: 10 pending engine drafts
-**press.autos India**: 27 pending engine drafts
-
-Drafts checked this run: 0.
 
