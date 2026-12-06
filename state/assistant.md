@@ -1,4 +1,16 @@
 <!-- run -->
+# Assistant 2026-12-06 15:30 UTC
+
+**press.autos**: 2 pending engine drafts
+- Kia patents under‑seat robotic arm for automatic seat cleaning: SEO 42/100
+**press.autos India**: 17 pending engine drafts
+- Honda overtakes Hero MotoCorp in India two-wheeler sales November 2026: SEO 17/100
+- Mahjong BE 07 electric SUV to launch by April 2027: SEO 42/100
+- Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027: SEO 25/100
+
+Drafts checked this run: 4.
+
+<!-- run -->
 # Assistant 2026-12-06 13:52 UTC
 
 **press.autos**: 1 pending engine drafts
@@ -532,27 +544,4 @@ Drafts checked this run: 15.
 - Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
 
 Drafts checked this run: 7.
-
-<!-- run -->
-# Assistant 2026-12-05 03:45 UTC
-
-**press.autos**: 11 pending engine drafts
-- 2027 Dodge Charger SRT unveiled for NASCAR Cup Series: SEO 58/100
-- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 67/100
-- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 33/100
-- Marc Marquez announces MotoGP retirement before Valencia practice: SEO 33/100
-- Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht: SEO 42/100
-**press.autos India**: 30 pending engine drafts
-- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
-- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
-- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
-- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-
-Drafts checked this run: 15.
 
