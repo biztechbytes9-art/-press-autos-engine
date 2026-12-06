@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-06 20:33 UTC
+
+**press.autos**: 4 pending engine drafts
+**press.autos India**: 0 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-06 19:38 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -485,20 +493,4 @@ Drafts checked this run: 13.
 - Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-05 09:39 UTC
-
-**press.autos**: 13 pending engine drafts
-- Pirelli adds softest C6 tyre compound to 2027 Formula 1 range: SEO 25/100
-**press.autos India**: 33 pending engine drafts
-- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
-- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
-- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
-- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-
-Drafts checked this run: 8.
 
