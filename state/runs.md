@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-06 13:12 UTC
+
+Discovered 95 recent items, 7 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (2 searches ok, 1 failed, 4 skipped: time limit).
+Room left today: press.autos 9, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | motorsport | global | press.autos (main) | McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull |
+| 0.61 | trends | IN | press.autos India | Two Wheeler Sales Nov 2026 – Honda, Hero, TVS, Bajaj, Royal Enfield, Suzuki |
+| 0.62 | tech | US | press.autos (main) | Lead Was Found In 509's Youth Snowmobiling Helmets, Leading to A Recall |
+| 0.57 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
+| 0.51 | tech | global | press.autos (main) | Kia Patents Underseat Robotic Arm – Automatic Seat Cleaning |
+
+By site: press.autos (main) 3, press.autos India 2
+By category: tech 2, motorsport 1, trends 1, motorcycles 1
+- skipped (no readable source): McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull
+- drafted for **press.autos India**: Honda overtakes Hero MotoCorp in India two-wheeler sales November 2026 (WordPress ID 1694, 5 review notes)
+- skipped (no readable source): Lead Was Found In 509's Youth Snowmobiling Helmets, Leading to A Recall
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-06 11:03 UTC
 
 Discovered 89 recent items, 5 candidate stories above score 0.45.
@@ -559,40 +588,4 @@ Daily limits reached; nothing to do.
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 37 stories in the last 30 h
 ### press.autos India: 15 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-04 13:36 UTC
-
-Discovered 212 recent items, 20 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 5 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 2, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | tech | global | press.autos (main) | Porsche Recalls 14,345 Panameras And 911s After Airbags May Deploy Unexpectedly |
-| 0.61 | ev | IN | press.autos India | Suzuki e-Access Gets Rs 13,290 Price Cut, Now Costs Rs 1.75 Lakh |
-| 0.65 | suvs | MY | press.autos (main) | 2027 Omoda C7 launched in Malaysia – 1.6T FWD petrol only, 186 PS, 275 Nm, PHEV later, priced at RM129,000 |
-| 0.57 | suvs | IN | press.autos India | Mahindra XUV 7XO Crosses 1 Lakh Sales in Less Than a Year |
-| 0.64 | suvs | US | press.autos (main) | 2027 Kia Seltos Hybrid Starts Under $30,000, Rated At 43 MPG |
-| 0.53 | ev | IN | press.autos India | Tata & Mahindra Dominate Electric Car Sales – Here’s Why |
-| 0.63 | tech | global | press.autos (main) | The Heated Seat Belt Is Here: ZF Begins Series Production |
-| 0.52 | trends | IN | press.autos India | Kia Cars To Get Costlier By Up To 2% From January 2027 |
-| 0.58 | ev | global | press.autos (main) | Zero Is Recalling Thousands of Dirt Bikes Over a Crash Hazard |
-| 0.51 | motorcycles | IN | press.autos India | Yamaha FZ-S V4 Family Discontinued – FZ-S, Rave, FZ-X, FZ V3 Still On Sale |
-| 0.54 | trends | global | press.autos (main) | Lamborghini's Record-Breaking 5-Year Sales Streak Is Under Threat |
-| 0.48 | motorsport | global | press.autos (main) | Ferrari reveals name for 2027 WEC Hypercar challenger |
-
-By site: press.autos (main) 7, press.autos India 5
-By category: ev 3, suvs 3, tech 2, trends 2, motorcycles 1, motorsport 1
-- skipped (no readable source): Porsche Recalls 14,345 Panameras And 911s After Airbags May Deploy Unexpectedly
-- drafted for **press.autos**: Chery Omoda C7 price and specs revealed for Malaysia launch (WordPress ID 4812, 6 review notes)
-- drafted for **press.autos**: 2027 Kia Seltos Hybrid starts under $30,000 in the US (WordPress ID 4814, 6 review notes)
-
-Source pages that couldn't be read: motor1.com (HTTP 403 x2).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
