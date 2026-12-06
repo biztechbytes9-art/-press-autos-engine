@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-12-06 22:57 UTC
+
+Discovered 117 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 1 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 3, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.50 | suvs | IN | press.autos India | New Honda Avancier 7-Seater SUV Set For India Debut In 2027 |
+| 0.46 | ev | IN | press.autos India | Foxconn Model A+ Electric SUV Patented In India – Market Entry On The Cards? |
+| 0.42 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
+
+By site: press.autos India 3
+By category: suvs 1, ev 1, motorcycles 1
+- model page update queued for **Honda Avancier** (press.autos India): New Honda Avancier 7-Seater SUV Set For India Debut In 2027
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-06 21:00 UTC
 
 Discovered 119 recent items, 5 candidate stories above score 0.45.
@@ -653,14 +678,4 @@ By category: trends 2, ev 1, suvs 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motoroids.com (ReadTimeout x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-04 23:04 UTC
-
-Discovered 210 recent items, 12 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
