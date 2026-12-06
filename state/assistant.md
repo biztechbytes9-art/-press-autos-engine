@@ -1,4 +1,13 @@
 <!-- run -->
+# Assistant 2026-12-06 11:37 UTC
+
+**press.autos**: 1 pending engine drafts
+- Alex Dunne clinches Formula 2 championship in Abu Dhabi decider: SEO 17/100
+**press.autos India**: 25 pending engine drafts
+
+Drafts checked this run: 1.
+
+<!-- run -->
 # Assistant 2026-12-06 10:40 UTC
 
 **press.autos**: 0 pending engine drafts
@@ -545,12 +554,4 @@ Drafts checked this run: 13.
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-12-04 23:41 UTC
-
-**press.autos**: 10 pending engine drafts
-**press.autos India**: 27 pending engine drafts
-
-Drafts checked this run: 0.
 
