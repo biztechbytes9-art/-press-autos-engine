@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-06 11:03 UTC
+
+Discovered 89 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.61 | motorsport | AE | press.autos (main) | Abu Dhabi GP lands 10-year contract extension with F1 until 2040 |
+| 0.56 | motorsport | global | press.autos (main) | How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season |
+| 0.55 | motorsport | global | press.autos (main) | Dunne wins F2 title after Tsolov taken out of decider |
+| 0.54 | motorsport | global | press.autos (main) | McLaren details Lambiase's future F1 role and agreement with Red Bull |
+| 0.54 | motorsport | global | press.autos (main) | McLaren on Abu Dhabi fight with Red Bull: 'Max Verstappen will want to win, not play tactical games' |
+
+By site: press.autos (main) 5
+By category: motorsport 5
+- skipped (same model as a story in the last 48 hours): Abu Dhabi GP lands 10-year contract extension with F1 until 2040
+- skipped (same model as a story in the last 48 hours): How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season
+- drafted for **press.autos**: Alex Dunne clinches Formula 2 championship in Abu Dhabi decider (WordPress ID 5068, 2 review notes)
+- skipped (same model as a story in the last 48 hours): McLaren on Abu Dhabi fight with Red Bull: 'Max Verstappen will want to win, not play tactical games'
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x3), motorsport.com (HTTP 403 x4).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-06 09:02 UTC
 
 Discovered 87 recent items, 3 candidate stories above score 0.45.
@@ -565,44 +595,4 @@ By category: ev 3, suvs 3, tech 2, trends 2, motorcycles 1, motorsport 1
 Source pages that couldn't be read: motor1.com (HTTP 403 x2).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-04 11:15 UTC
-
-Discovered 200 recent items, 21 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 5, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | ev | IN | press.autos India | Hyundai Ioniq P EV New Details Leak Ahead of January 16 Launch |
-| 0.62 | motorsport | global | press.autos (main) | Martin undergoes surgery after 2026 MotoGP season |
-| 0.60 | trends | IN | press.autos India | Tata & Mahindra Dominate Electric Car Sales – Here’s Why |
-| 0.59 | reviews | global | press.autos (main) | GWM Wey G9 PHEV – among cheapest luxury MPVs, half the price of Alphard turbo/Vellfire hybrid, but better? |
-| 0.60 | suvs | IN | press.autos India | Mahindra XUV 7XO Crosses 1 Lakh Sales in Less Than a Year |
-| 0.59 | suvs | global | press.autos (main) | Hyundai's BOF Hiring Spree Reveals New Details Of Upcoming Truck And SUV |
-| 0.59 | ev | IN | press.autos India | JSW Motors eyes ₹12-25 lakh sweet spot to drive NEV ambitions |
-| 0.58 | ev | global | press.autos (main) | 2027 Honda Accord Gets More Affordable With New LX Hybrid Model |
-| 0.55 | reviews | IN | press.autos India | JSW Combat Variant-Wise Features, Specs Explained |
-| 0.55 | motorsport | global | press.autos (main) | School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP |
-| 0.53 | trends | IN | press.autos India | Hyundai Crosses 1 Crore Sales In India In 30 Years |
-| 0.54 | motorsport | global | press.autos (main) | Why Mercedes waited until Abu Dhabi to test prototype Macarena wing |
-| 0.51 | trends | IN | press.autos India | JSW Motors Targets 20% Market Share – Addresses China Dependence |
-| 0.54 | motorsport | global | press.autos (main) | F1 Abu Dhabi GP: Max Verstappen leads Ferrari in FP1 despite harder tyres |
-| 0.50 | compare | IN | press.autos India | Honda Alpha Price Comparison Against Rivals – All Key Rivals |
-
-By site: press.autos India 8, press.autos (main) 7
-By category: motorsport 4, ev 3, trends 3, reviews 2, suvs 2, compare 1
-- model page update queued for **Hyundai Ioniq P** (press.autos India): Hyundai Ioniq P EV New Details Leak Ahead of January 16 Launch
-- drafted for **press.autos**: Jorge Martin undergoes surgery after 2026 MotoGP season (WordPress ID 4794, 2 review notes)
-- drafted for **press.autos**: Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vellfire (WordPress ID 4795, 4 review notes)
-- drafted for **press.autos**: Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV (WordPress ID 4797, 6 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
