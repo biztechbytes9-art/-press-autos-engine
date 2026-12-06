@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-06 15:02 UTC
+
+Discovered 99 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 9, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | motorsport | global | press.autos (main) | F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller |
+| 0.54 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
+| 0.59 | motorsport | global | press.autos (main) | Five quick takeaways from spectacular Abu Dhabi GP |
+| 0.51 | ev | IN | press.autos India | Foxconn Model A+ Electric SUV Patented In India – Market Entry On The Cards? |
+| 0.44 | tech | global | press.autos (main) | Kia Patents Underseat Robotic Arm – Automatic Seat Cleaning |
+
+By site: press.autos (main) 3, press.autos India 2
+By category: motorsport 2, motorcycles 1, ev 1, tech 1
+- skipped (same model as a story in the last 48 hours): F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller
+- skipped (same model as a story in the last 48 hours): Five quick takeaways from spectacular Abu Dhabi GP
+- drafted for **press.autos**: Kia patents under‑seat robotic arm for automatic seat cleaning (WordPress ID 5085, 4 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-06 14:28 UTC
 
 ## press.autos social sharing
@@ -578,14 +607,4 @@ Daily limits reached; nothing to do.
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 37 stories in the last 30 h
 ### press.autos India: 15 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-04 15:21 UTC
-
-Discovered 230 recent items, 20 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 19 items (2 searches ok, 1 failed, 4 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
