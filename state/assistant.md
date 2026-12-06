@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-06 16:29 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 0 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-06 15:30 UTC
 
 **press.autos**: 2 pending engine drafts
@@ -529,19 +537,4 @@ Drafts checked this run: 14.
 - Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-05 04:45 UTC
-
-**press.autos**: 11 pending engine drafts
-- 2027 Dodge Charger SRT unveiled for NASCAR Cup Series: SEO 58/100
-**press.autos India**: 30 pending engine drafts
-- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
-- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
-- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-
-Drafts checked this run: 7.
 
