@@ -1,4 +1,26 @@
 <!-- run -->
+# Assistant 2026-12-06 04:50 UTC
+
+**press.autos**: 0 pending engine drafts
+**press.autos India**: 33 pending engine drafts
+- BMW iX3 LWB India launch set for February 2027: SEO 58/100
+- JSW delays MG car launches in India over local parts share: SEO 25/100
+- Honda ADV160 price and launch details for India: SEO 58/100
+- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
+- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
+- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
+- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
+- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
+- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
+- Honda Activa sales jump 18% in October 2026: SEO 42/100
+- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
+- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
+- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
+- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
+
+Drafts checked this run: 14.
+
+<!-- run -->
 # Assistant 2026-12-06 03:43 UTC
 
 **press.autos**: 5 pending engine drafts
@@ -539,26 +561,4 @@ Drafts checked this run: 12.
 **press.autos India**: 27 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-04 17:44 UTC
-
-**press.autos**: 10 pending engine drafts
-- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 67/100
-- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 33/100
-- Marc Marquez announces MotoGP retirement before Valencia practice: SEO 33/100
-- Honda CR-V HRC Trailsport AWD launched in Thailand at 1.799 million baht: SEO 42/100
-**press.autos India**: 27 pending engine drafts
-- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-
-Drafts checked this run: 14.
 
