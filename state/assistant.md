@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-06 01:59 UTC
+
+**press.autos**: 5 pending engine drafts
+- Buick GL8 ENCASA plug‑in hybrid minivan opens orders in China with 738 hp: SEO 17/100
+- Union Pacific adds six FLXdrive hybrid slugs in 2027 after battery‑electric tria: SEO 25/100
+- Raul Fernandez avoids comparing MotoGP 850cc bikes with 1000cc machines ahead of: SEO 33/100
+**press.autos India**: 36 pending engine drafts
+- Honda ADV160 price and launch details for India: SEO 58/100
+- JSW delays MG car launches in India over local parts share: SEO 25/100
+- BMW iX3 LWB India launch set for February 2027: SEO 58/100
+- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
+- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
+- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
+- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
+- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
+- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
+- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
+- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
+- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-06 00:30 UTC
 
 **press.autos**: 5 pending engine drafts
@@ -536,26 +559,4 @@ Drafts checked this run: 14.
 - TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
 
 Drafts checked this run: 13.
-
-<!-- run -->
-# Assistant 2026-12-04 14:51 UTC
-
-**press.autos**: 10 pending engine drafts
-- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 42/100
-- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 75/100
-- Hyundai job listing hints at new body‑on‑frame off‑road truck and SUV: SEO 17/100
-- Jorge Martin undergoes surgery after 2026 MotoGP season: SEO 25/100
-- Wey G9 PHEV launches in Malaysia at RM269,800, half the price of Alphard and Vel: SEO 42/100
-- Audi RS5 plug‑in hybrid announced in Malaysia with 639 PS, prices from RM1,099,9: SEO 25/100
-**press.autos India**: 27 pending engine drafts
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-
-Drafts checked this run: 14.
 
