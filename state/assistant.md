@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-06 03:43 UTC
+
+**press.autos**: 5 pending engine drafts
+- NYC Council votes to phase out Class 3 e‑bikes: SEO 25/100
+- Tesla Semi order confirmed as WattEV opens Oakland charging depot: SEO 25/100
+**press.autos India**: 36 pending engine drafts
+- BMW iX3 LWB India launch set for February 2027: SEO 58/100
+- JSW delays MG car launches in India over local parts share: SEO 25/100
+- Honda ADV160 price and launch details for India: SEO 58/100
+- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
+- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
+- Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh: SEO 25/100
+- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
+- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
+- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
+- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
+- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
+- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
+- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-06 01:59 UTC
 
 **press.autos**: 5 pending engine drafts
@@ -538,25 +561,4 @@ Drafts checked this run: 0.
 - Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
 
 Drafts checked this run: 14.
-
-<!-- run -->
-# Assistant 2026-12-04 16:42 UTC
-
-**press.autos**: 10 pending engine drafts
-- 2027 Kia Seltos Hybrid starts under $30,000 in the US: SEO 33/100
-- Chery Omoda C7 price and specs revealed for Malaysia launch: SEO 67/100
-- Royal Alloy Electra 400EV electric scooters launch in the UK with up to 220 km r: SEO 58/100
-- Chevrolet Joy EV unveiled for Brazil with 2027 launch: SEO 67/100
-**press.autos India**: 27 pending engine drafts
-- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
-- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
-- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
-- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
-- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
-
-Drafts checked this run: 13.
 
