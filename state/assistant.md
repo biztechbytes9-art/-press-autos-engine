@@ -1,4 +1,21 @@
 <!-- run -->
+# Assistant 2026-12-07 08:26 UTC
+
+**press.autos**: 8 pending engine drafts
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
+**press.autos India**: 4 pending engine drafts
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+
+Drafts checked this run: 9.
+
+<!-- run -->
 # Assistant 2026-12-07 05:54 UTC
 
 **press.autos**: 7 pending engine drafts
@@ -412,18 +429,4 @@ Drafts checked this run: 12.
 - Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
 
 Drafts checked this run: 9.
-
-<!-- run -->
-# Assistant 2026-12-05 18:30 UTC
-
-**press.autos**: 3 pending engine drafts
-**press.autos India**: 33 pending engine drafts
-- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
-- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-
-Drafts checked this run: 6.
 
