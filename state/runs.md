@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-07 05:29 UTC
+
+Discovered 100 recent items, 7 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 8, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | motorsport | global | press.autos (main) | Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list |
+| 0.59 | trends | IN | press.autos India | Top 10 EV Brands Nov 2026 – Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai |
+| 0.59 | trends | IN | press.autos India | In a first, Maruti’s local sales cross 2mn, small cars set for growth after 4 years |
+| 0.58 | suvs | IN | press.autos India | Honda Flex Fuel Hybrid SUV, CNG SUV Launch Planned – Report |
+| 0.53 | trends | IN | press.autos India | Top 25 Car Exports Oct 2026 – Fronx, Jimny, i10, eVitara, Verna, Virtus, Magnite, Sonet, XUV3XO, Sunny |
+| 0.50 | suvs | IN | press.autos India | Honda Avancier India Launch Expected in 2027, Could Rival Fortuner |
+
+By site: press.autos India 5, press.autos (main) 1
+By category: trends 3, suvs 2, motorsport 1
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-07 03:14 UTC
 
 Discovered 108 recent items, 4 candidate stories above score 0.45.
@@ -650,31 +679,4 @@ By category: motorsport 1
 Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-05 05:18 UTC
-
-Discovered 164 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 9, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | motorcycles | IN | press.autos India | Italjet Scooters India Launch Price Rs 5.99 Lakh Onwards |
-| 0.53 | motorsport | US | press.autos (main) | Brian Deegan wins Dodge Sno-Brawl late model race at Five Flags Speedway |
-| 0.59 | ev | IN | press.autos India | Delhi exempts electric trucks from no-entry restrictions for 10 years |
-
-By site: press.autos India 2, press.autos (main) 1
-By category: motorcycles 1, motorsport 1, ev 1
-- drafted for **press.autos India**: Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh (WordPress ID 1560, 5 review notes)
-- drafted for **press.autos**: Brian Deegan wins Dodge Sno-Brawl race at Five Flags Speedway (WordPress ID 4904, 3 review notes)
-- skipped (no readable source): Delhi exempts electric trucks from no-entry restrictions for 10 years
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
