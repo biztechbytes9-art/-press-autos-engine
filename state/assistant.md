@@ -1,4 +1,21 @@
 <!-- run -->
+# Assistant 2026-12-07 11:43 UTC
+
+**press.autos**: 12 pending engine drafts
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+**press.autos India**: 6 pending engine drafts
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+
+Drafts checked this run: 9.
+
+<!-- run -->
 # Assistant 2026-12-07 10:00 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -409,24 +426,4 @@ Drafts checked this run: 10.
 **press.autos India**: 33 pending engine drafts
 
 Drafts checked this run: 2.
-
-<!-- run -->
-# Assistant 2026-12-05 20:35 UTC
-
-**press.autos**: 4 pending engine drafts
-- Raul Fernandez avoids comparing MotoGP 850cc bikes with 1000cc machines ahead of: SEO 33/100
-**press.autos India**: 33 pending engine drafts
-- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
-- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
-- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
-- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
-- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
-- Kia Seltos Hybrid to debut at Auto Expo 2027 with launch by June: SEO 50/100
-- Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
-
-Drafts checked this run: 12.
 
