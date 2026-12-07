@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-07 21:44 UTC
+
+**press.autos**: 14 pending engine drafts
+**press.autos India**: 6 pending engine drafts
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-07 20:46 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -394,26 +402,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-06 04:50 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 33 pending engine drafts
-- BMW iX3 LWB India launch set for February 2027: SEO 58/100
-- JSW delays MG car launches in India over local parts share: SEO 25/100
-- Honda ADV160 price and launch details for India: SEO 58/100
-- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-
-Drafts checked this run: 14.
 
