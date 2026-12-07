@@ -1,4 +1,47 @@
 <!-- run -->
+# Run 2026-12-07 09:45 UTC
+
+Discovered 115 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 7, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.62 | motorsport | global | press.autos (main) | Red Bull and McLaren "have a plan" for Lambiase switch |
+| 0.58 | commercial | IN | press.autos India | Ashok Leyland to hike prices of medium, heavy and light CVs by up to 2.5% from January |
+| 0.61 | ev | SE | press.autos (main) | The World’s First Autonomous Tracked EV Delivered Packages In Remote Sweden |
+| 0.58 | ev | IN | press.autos India | JSW Combat Variant Wise Features, Specs, Colours, Range & More |
+| 0.58 | trends | US | press.autos (main) | Audi Reassures US Dealers After Report Raises Fears Of American Exit |
+| 0.57 | ev | IN | press.autos India | Honda Alpha EV Owners Get Access To 7,000+ Jio-bp Charging Points In India |
+| 0.58 | trends | global | press.autos (main) | Half Of All Tesla EVs On The Road Were Made In China |
+| 0.54 | ev | IN | press.autos India | New Pluto Electric 3W Scooter Testing Starts In India |
+| 0.56 | tech | MY | press.autos (main) | SIRIM EV battery testing facility in Kulim to begin operations by mid-2027, expand capabilities – Sim |
+| 0.53 | motorcycles | IN | press.autos India | TVS Jupiter 125 Gets ABS, New Colour & More Features At Rs. 96,900 |
+| 0.55 | trends | global | press.autos (main) | Omoda & Jaecoo is world’s fastest-growing car brand, expects 110% sales increase in 2026 to 800,000 units |
+| 0.49 | motorcycles | IN | press.autos India | SMK Unveils New Stratos Racing Helmet and Allterra Carbon at IBW 2026 |
+| 0.53 | suvs | MY | press.autos (main) | Jaecoo J7 2WD discontinued in Malaysia to make way for Omoda C7 – AWD, PHEV to continue for now |
+
+By site: press.autos (main) 7, press.autos India 6
+By category: ev 4, trends 3, motorcycles 2, motorsport 1, commercial 1, tech 1, suvs 1
+- drafted for **press.autos**: McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief racing officer (WordPress ID 5129, 9 review notes)
+- skipped (no readable source): Ashok Leyland to hike prices of medium, heavy and light CVs by up to 2.5% from January
+- skipped (no readable source): The World’s First Autonomous Tracked EV Delivered Packages In Remote Sweden
+- model page update queued for **JSW Combat** (press.autos India): JSW Combat Variant Wise Features, Specs, Colours, Range & More
+- skipped (no readable source): Audi Reassures US Dealers After Report Raises Fears Of American Exit
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha EV Owners Get Access To 7,000+ Jio-bp Charging Points In India
+- skipped (no readable source): Half Of All Tesla EVs On The Road Were Made In China
+- drafted for **press.autos India**: Pluto Mobility launches road testing of its electric 3-wheeled scooter in India (WordPress ID 1929, 4 review notes)
+- drafted for **press.autos**: SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia (WordPress ID 5130, 5 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x2), insideevs.com (HTTP 403 x2), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-07 07:52 UTC
 
 Discovered 106 recent items, 14 candidate stories above score 0.45.
@@ -642,26 +685,4 @@ By category: motorsport 2, ev 1, suvs 1, trends 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x2), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-05 11:05 UTC
-
-Discovered 151 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 7, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.55 | suvs | IN | press.autos India | New Honda Avancier Hybrid 7 Seater India Launch 2027 – Report |
-| 0.47 | motorcycles | IN | press.autos India | Royal Enfield Hosts Third Edition Of Journeying Across The Himalayas In Delhi |
-
-By site: press.autos India 2
-By category: suvs 1, motorcycles 1
-- model page update queued for **Honda Avancier** (press.autos India) (new page created, pending): New Honda Avancier Hybrid 7 Seater India Launch 2027 – Report
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
