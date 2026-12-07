@@ -1,4 +1,13 @@
 <!-- run -->
+# Assistant 2026-12-07 00:30 UTC
+
+**press.autos**: 5 pending engine drafts
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+**press.autos India**: 0 pending engine drafts
+
+Drafts checked this run: 1.
+
+<!-- run -->
 # Assistant 2026-12-06 23:28 UTC
 
 **press.autos**: 5 pending engine drafts
@@ -442,20 +451,4 @@ Drafts checked this run: 15.
 - Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
 
 Drafts checked this run: 14.
-
-<!-- run -->
-# Assistant 2026-12-05 13:56 UTC
-
-**press.autos**: 15 pending engine drafts
-- Raul Fernandez avoids comparing MotoGP 850cc bikes with 1000cc machines ahead of: SEO 33/100
-- Lando Norris tops FP3 at Abu Dhabi Grand Prix, beating George Russell: SEO 17/100; did: 1 Wikimedia Commons photo(s) added with credits
-**press.autos India**: 33 pending engine drafts
-- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
-- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
-
-Drafts checked this run: 8.
 
