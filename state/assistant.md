@@ -1,4 +1,17 @@
 <!-- run -->
+# Assistant 2026-12-07 15:50 UTC
+
+**press.autos**: 14 pending engine drafts
+- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100; did: 1 Wikimedia Commons photo(s) added with credits
+- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+**press.autos India**: 6 pending engine drafts
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+
+Drafts checked this run: 5.
+
+<!-- run -->
 # Assistant 2026-12-07 14:13 UTC
 
 **press.autos**: 12 pending engine drafts
@@ -414,22 +427,6 @@ Drafts checked this run: 15.
 - Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
 - Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
 - Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-
-Drafts checked this run: 8.
-
-<!-- run -->
-# Assistant 2026-12-05 23:27 UTC
-
-**press.autos**: 5 pending engine drafts
-- Buick GL8 ENCASA plug‑in hybrid minivan opens orders in China with 738 hp: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
-- NYC Council votes to phase out Class 3 e‑bikes: SEO 25/100
-**press.autos India**: 33 pending engine drafts
-- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
-- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
-- JSW Motors spots Jaecoo J5 hybrid SUV on Indian roads: SEO 50/100
-- Hyundai Ki1i MPV development confirmed for India: SEO 50/100
-- Honda Activa sales jump 18% in October 2026: SEO 42/100
-- Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
 
 Drafts checked this run: 8.
 
