@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-07 16:45 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 20 stories in the last 30 h
+### press.autos India: 28 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-07 15:49 UTC
 
 ## press.autos social sharing
@@ -700,34 +710,6 @@ By site: press.autos India 3, press.autos (main) 2
 By category: ev 2, motorsport 1, trends 1, motorcycles 1
 - skipped (same model as a story in the last 48 hours): McLaren explains pace swing after Abu Dhabi GP qualifying deficit
 - drafted for **press.autos**: NYC Council votes to phase out Class 3 e‑bikes (WordPress ID 5022, 4 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-05 17:02 UTC
-
-Discovered 166 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 5 failed, 2 skipped: time limit).
-Room left today: press.autos 4, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.63 | ev | IN | press.autos India | India-Spec BMW iX3 LWB Revealed, Launch in February 2027 |
-| 0.61 | motorsport | global | press.autos (main) | Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi |
-| 0.52 | motorcycles | IN | press.autos India | Honda ADV160 Arrives At Dealer Showroom – Deliveries To Start Soon |
-| 0.54 | commercial | US | press.autos (main) | More battery-powered locomotives headed to Union Pacific yards in 2027 |
-| 0.52 | trends | IN | press.autos India | JSW Reveals Why It Put New MG Car Launches In India On Hold |
-
-By site: press.autos India 3, press.autos (main) 2
-By category: ev 1, motorsport 1, motorcycles 1, commercial 1, trends 1
-- skipped (same model as a story in the last 48 hours): Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi
-- drafted for **press.autos**: Union Pacific adds six FLXdrive hybrid slugs in 2027 after battery‑electric trial (WordPress ID 4992, 6 review notes)
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
 
