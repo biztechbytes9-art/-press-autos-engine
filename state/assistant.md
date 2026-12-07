@@ -1,4 +1,24 @@
 <!-- run -->
+# Assistant 2026-12-07 12:46 UTC
+
+**press.autos**: 12 pending engine drafts
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
+**press.autos India**: 6 pending engine drafts
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+
+Drafts checked this run: 12.
+
+<!-- run -->
 # Assistant 2026-12-07 11:43 UTC
 
 **press.autos**: 12 pending engine drafts
@@ -416,14 +436,4 @@ Drafts checked this run: 8.
 - Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
 
 Drafts checked this run: 10.
-
-<!-- run -->
-# Assistant 2026-12-05 21:30 UTC
-
-**press.autos**: 4 pending engine drafts
-- NYC Council votes to phase out Class 3 e‑bikes: SEO 25/100
-- Union Pacific adds six FLXdrive hybrid slugs in 2027 after battery‑electric tria: SEO 25/100
-**press.autos India**: 33 pending engine drafts
-
-Drafts checked this run: 2.
 
