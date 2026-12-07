@@ -1,4 +1,18 @@
 <!-- run -->
+# Assistant 2026-12-07 14:13 UTC
+
+**press.autos**: 12 pending engine drafts
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+**press.autos India**: 6 pending engine drafts
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 6.
+
+<!-- run -->
 # Assistant 2026-12-07 12:46 UTC
 
 **press.autos**: 12 pending engine drafts
@@ -418,22 +432,4 @@ Drafts checked this run: 8.
 - Electric car sales surge 72.91% in India festive season 2026: SEO 25/100
 
 Drafts checked this run: 8.
-
-<!-- run -->
-# Assistant 2026-12-05 22:30 UTC
-
-**press.autos**: 4 pending engine drafts
-- Tesla Semi order confirmed as WattEV opens Oakland charging depot: SEO 25/100
-**press.autos India**: 33 pending engine drafts
-- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
-- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
-- Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh: SEO 25/100
-- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Keeway TecoJet electric scooter patented in India, launch speculated: SEO 50/100
-
-Drafts checked this run: 10.
 
