@@ -1,4 +1,43 @@
 <!-- run -->
+# Run 2026-12-07 17:16 UTC
+
+Discovered 182 recent items, 19 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 6 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 1, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | trends | IN | press.autos India | India Electric Car Registrations Surge 95 . 5 % To 33 , 420 Units In November ; Tata Motors Leads EV Market |
+| 0.61 | tech | CN | press.autos (main) | Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons |
+| 0.61 | ev | IN | press.autos India | Mahindra BE 6 SPORTEQ, XEV 9S Get New Battery Options – Revised Prices |
+| 0.61 | reviews | global | press.autos (main) | Chery Arrizo 9 revealed – 5-metre fastback follows Arrizo S concept; 261 PS 2.0T, 1.5T hybrid |
+| 0.60 | trends | IN | press.autos India | Car Retail Sales Nov 2026 – Maruti, Tata, Mahindra, Hyundai, Kia, Toyota, Skoda VW, MG, BMW, Mercedes |
+| 0.60 | ev | DE | press.autos (main) | Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it |
+| 0.51 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS125 UG TFT Reach Dealers – Launch Soon |
+| 0.58 | commercial | global | press.autos (main) | Bad day for big oil as big EVs save Fortescue 500,000 gallons of diesel PER DAY |
+| 0.45 | suvs | IN | press.autos India | Honda Avancier India Launch Expected in 2027, Could Rival Fortuner |
+| 0.58 | suvs | US | press.autos (main) | Toyota Just Made Its Cheapest 4Runner Harder To Pass Up, But Also More Expensive |
+| 0.56 | ev | US | press.autos (main) | The First Three Years Of Owning An EV Can Be Expensive For One Big Reason: Study |
+| 0.54 | motorsport | global | press.autos (main) | Who is driving in F1's post-season Abu Dhabi test? |
+| 0.54 | motorsport | global | press.autos (main) | BMW and Porsche issue clear commitment to motorsport after Stellantis exit |
+| 0.52 | suvs | global | press.autos (main) | BMW Alpina B7 and XB7 Confirmed for 2027, B7 to Arrive First |
+| 0.49 | motorsport | US | press.autos (main) | Familiar faces anchor Gradient Racing’s 2027 IMSA Endurance Cup effort |
+
+By site: press.autos (main) 10, press.autos India 5
+By category: ev 3, suvs 3, motorsport 3, trends 2, tech 1, reviews 1, motorcycles 1, commercial 1
+- drafted for **press.autos**: Tesla FSD v14 goes viral in China after launch crashes (WordPress ID 5144, 7 review notes)
+- skipped (same model as a story in the last 48 hours): Who is driving in F1's post-season Abu Dhabi test?
+- model page update queued for **Porsche 911 GT3 R** (press.autos) (new page created, pending): Wright Motorsports completes lineups for two-car Rolex 24 and Endurance Cup effort
+
+Source pages that couldn't be read: motorsport.com (HTTP 403 x2).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-07 16:45 UTC
 
 ## press.autos social sharing
@@ -686,32 +725,4 @@ By site: press.autos India 3
 By category: ev 1, trends 1, motorcycles 1
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-05 19:05 UTC
-
-Discovered 166 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 3, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.61 | ev | IN | press.autos India | India-Spec BMW iX3 LWB Revealed, Launch in February 2027 |
-| 0.60 | motorsport | global | press.autos (main) | McLaren explains pace swing after Abu Dhabi GP qualifying deficit |
-| 0.50 | trends | IN | press.autos India | JSW Reveals Why It Put New MG Car Launches In India On Hold |
-| 0.58 | ev | US | press.autos (main) | Why NYC is trying to ban street-legal e-bikes |
-| 0.50 | motorcycles | IN | press.autos India | Honda ADV160 Arrives At Dealer Showroom – Deliveries To Start Soon |
-
-By site: press.autos India 3, press.autos (main) 2
-By category: ev 2, motorsport 1, trends 1, motorcycles 1
-- skipped (same model as a story in the last 48 hours): McLaren explains pace swing after Abu Dhabi GP qualifying deficit
-- drafted for **press.autos**: NYC Council votes to phase out Class 3 e‑bikes (WordPress ID 5022, 4 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
