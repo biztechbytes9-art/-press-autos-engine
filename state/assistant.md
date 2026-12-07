@@ -1,4 +1,21 @@
 <!-- run -->
+# Assistant 2026-12-07 10:00 UTC
+
+**press.autos**: 10 pending engine drafts
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+**press.autos India**: 5 pending engine drafts
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 9.
+
+<!-- run -->
 # Assistant 2026-12-07 08:26 UTC
 
 **press.autos**: 8 pending engine drafts
@@ -412,21 +429,4 @@ Drafts checked this run: 2.
 - Royal Enfield announces Rs 1,000 crore EV investment in Tamil Nadu: SEO 8/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-12-05 19:41 UTC
-
-**press.autos**: 4 pending engine drafts
-- NYC Council votes to phase out Class 3 e‑bikes: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Union Pacific adds six FLXdrive hybrid slugs in 2027 after battery‑electric tria: SEO 25/100
-**press.autos India**: 33 pending engine drafts
-- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Foxconn registers Model A+ electric SUV design in India: SEO 33/100
-- Bajaj adventure motorcycle expected early 2027 with Rs 2 lakh price: SEO 50/100
-- Honda Alpha, Hyundai Ioniq P and Tata Safari.ev electric SUVs set for India laun: SEO 8/100
-- Hyundai Ki1i MPV to launch in 2029 with Rs 20 lakh price tag: SEO 58/100
-
-Drafts checked this run: 9.
 
