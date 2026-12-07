@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-07 07:52 UTC
+
+Discovered 106 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 8, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | trends | IN | press.autos India | Auto retail sales surge 21% to hit record 41.7 lakh units in November |
+| 0.53 | suvs | global | press.autos (main) | MG Introducing A Hybrid Tiguan-Sized SUV In 2028 And We Spied It |
+| 0.60 | suvs | IN | press.autos India | Honda Flex Fuel Hybrid SUV, CNG SUV Launch Planned – Report |
+| 0.59 | suvs | IN | press.autos India | New Mahindra Compact SUV Based On Vision.S To Arrive In 2027 |
+| 0.57 | ev | IN | press.autos India | New Pluto Electric 3W Scooter Testing Starts In India |
+| 0.56 | commercial | IN | press.autos India | Ashok Leyland to hike prices of medium, heavy and light CVs by up to 2.5% from January |
+| 0.55 | ev | IN | press.autos India | JSW Combat Variant Wise Features, Specs, Colours, Range & More |
+
+By site: press.autos India 6, press.autos (main) 1
+By category: suvs 3, ev 2, trends 1, commercial 1
+- drafted for **press.autos India**: Auto retail sales surge 21% in November 2026, record 41.7 lakh units (WordPress ID 1925, 2 review notes)
+- drafted for **press.autos**: MG hybrid SUV spotted testing in Europe, Tiguan-sized (WordPress ID 5126, 7 review notes)
+- drafted for **press.autos India**: Honda plans mid-size SUV with hybrid and CNG powertrains for India (WordPress ID 1926, 6 review notes)
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-07 05:52 UTC
 
 ## press.autos guides
@@ -635,32 +664,4 @@ By category: suvs 1, motorcycles 1
 - model page update queued for **Honda Avancier** (press.autos India) (new page created, pending): New Honda Avancier Hybrid 7 Seater India Launch 2027 – Report
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-05 09:08 UTC
-
-Discovered 148 recent items, 3 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, ET Auto 10.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Sources not working: Motoroids (failed).
-Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.62 | trends | IN | press.autos India | Maruti Suzuki Nears 20 Lakh Sales In FY27 As UV Volumes Surge 36.5% |
-| 0.61 | motorsport | global | press.autos (main) | Pirelli to boost F1 strategy with softest C6 compound for 2027 |
-| 0.52 | ev | IN | press.autos India | Mahindra BE 7 Production Ready Interiors Spied – New Details |
-
-By site: press.autos India 2, press.autos (main) 1
-By category: trends 1, motorsport 1, ev 1
-- drafted for **press.autos India**: Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27 (WordPress ID 1565, 5 review notes)
-- drafted for **press.autos**: Pirelli adds softest C6 tyre compound to 2027 Formula 1 range (WordPress ID 4906, 3 review notes)
-- drafted for **press.autos India**: Mahindra BE 7 interiors spied ahead of 2027 launch (WordPress ID 1566, 6 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
