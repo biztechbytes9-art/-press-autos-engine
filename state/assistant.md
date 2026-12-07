@@ -1,4 +1,21 @@
 <!-- run -->
+# Assistant 2026-12-07 18:48 UTC
+
+**press.autos**: 14 pending engine drafts
+- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
+- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
+- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+**press.autos India**: 6 pending engine drafts
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 9.
+
+<!-- run -->
 # Assistant 2026-12-07 17:46 UTC
 
 **press.autos**: 15 pending engine drafts
@@ -408,29 +425,6 @@ Drafts checked this run: 14.
 - Volkswagen Virtus production begins ahead of December launch: SEO 42/100
 - Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
 - Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-06 01:59 UTC
-
-**press.autos**: 5 pending engine drafts
-- Buick GL8 ENCASA plug‑in hybrid minivan opens orders in China with 738 hp: SEO 17/100
-- Union Pacific adds six FLXdrive hybrid slugs in 2027 after battery‑electric tria: SEO 25/100
-- Raul Fernandez avoids comparing MotoGP 850cc bikes with 1000cc machines ahead of: SEO 33/100
-**press.autos India**: 36 pending engine drafts
-- Honda ADV160 price and launch details for India: SEO 58/100
-- JSW delays MG car launches in India over local parts share: SEO 25/100
-- BMW iX3 LWB India launch set for February 2027: SEO 58/100
-- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
-- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
-- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
-- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
-- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-- Bajaj Dominar 400 price launch: Rs 2.13 Lakh with 5‑inch TFT display: SEO 50/100
-- TVS Jupiter 125 ABS variant spotted ahead of launch: SEO 58/100
 
 Drafts checked this run: 15.
 
