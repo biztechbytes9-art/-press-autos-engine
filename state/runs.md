@@ -1,4 +1,36 @@
 <!-- run -->
+# Run 2026-12-07 13:34 UTC
+
+Discovered 144 recent items, 15 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 3, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.59 | trends | IN | press.autos India | Car Retail Sales Nov 2026 – Maruti, Tata, Mahindra, Hyundai, Kia, Toyota, Skoda VW, MG, BMW, Mercedes |
+| 0.59 | motorsport | global | press.autos (main) | Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle |
+| 0.55 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS125 UG TFT Reach Dealers – Launch Soon |
+| 0.56 | suvs | global | press.autos (main) | BMW Alpina B7 and XB7 Confirmed for 2027, B7 to Arrive First |
+| 0.48 | motorcycles | IN | press.autos India | TVS Jupiter 125 Gets ABS, New Colour & More Features At Rs. 96,900 |
+| 0.53 | commercial | US | press.autos (main) | AEV Turns Four Heavy-Duty Trucks Into Turnkey Hunting Rigs |
+| 0.47 | suvs | IN | press.autos India | Honda Avancier India Launch Expected in 2027, Could Rival Fortuner |
+| 0.53 | motorsport | global | press.autos (main) | Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship |
+| 0.53 | motorsport | global | press.autos (main) | Max Verstappen: "I'm not touching this car ever again, maybe only to clean it" |
+| 0.48 | motorcycles | US | press.autos (main) | Arctic Cat Was Just Given $5 Million From The State Of Minnesota To Keep Doing What It's Doing |
+
+By site: press.autos (main) 6, press.autos India 4
+By category: motorsport 3, motorcycles 3, suvs 2, trends 1, commercial 1
+- waiting: press.autos — 500 Server Error: Internal Server Error for url: https://press.autos/wp-json/wp/v2/users/me?context=edit Stories for it are kept and retried next run.
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-07 11:25 UTC
 
 Discovered 128 recent items, 16 candidate stories above score 0.45.
@@ -687,14 +719,4 @@ By category: ev 1, commercial 1, motorcycles 1, tech 1, trends 1
 Source pages that couldn't be read: motor1.com (HTTP 403 x1).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-05 14:29 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 10 stories in the last 30 h
-### press.autos India: 15 stories in the last 30 h
 
