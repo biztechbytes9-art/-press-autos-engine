@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-12-07 01:31 UTC
+
+Discovered 112 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 1 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | tech | global | press.autos (main) | New GM patent extends winter range by using brakes to heat the cabin |
+| 0.46 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: tech 1, motorcycles 1
+- drafted for **press.autos**: GM patent uses brake waste heat to cut EV cabin heating loss by up to 40% (WordPress ID 5122, 4 review notes)
+- drafted for **press.autos India**: TVS Apache RR 450 expected at EICMA 2026 (WordPress ID 1919, 7 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-06 22:57 UTC
 
 Discovered 117 recent items, 3 candidate stories above score 0.45.
@@ -648,34 +673,6 @@ By category: motorsport 1, ev 1
 - drafted for **press.autos India**: JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027 (WordPress ID 1557, 6 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-05 01:40 UTC
-
-Discovered 189 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (1 searches ok, 4 failed, 2 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.55 | trends | IN | press.autos India | Mahindra XUV 7XO Crosses 1 Lakh Sales in Less Than a Year |
-| 0.55 | ev | IN | press.autos India | Suzuki e-Access Gets Rs 13,290 Price Cut, Now Costs Rs 1.75 Lakh |
-| 0.51 | trends | IN | press.autos India | Tata & Mahindra Dominate Electric Car Sales – Here’s Why |
-| 0.45 | suvs | IN | press.autos India | Hyundai Santa Fe Facelift Teased, Gets New H-Edge LED Lighting |
-
-By site: press.autos India 4
-By category: trends 2, ev 1, suvs 1
-- drafted for **press.autos India**: Mahindra XUV 7XO hits 100,000 sales in under a year (WordPress ID 1552, 4 review notes)
-- drafted for **press.autos India**: India electric car registrations hit 323,121 units Jan‑Nov 2026 (WordPress ID 1554, 6 review notes)
-- model page update queued for **Hyundai Santa Fe** (press.autos): Hyundai Santa Fe Facelift Teased, Gets New H-Edge LED Lighting
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motoroids.com (ReadTimeout x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
