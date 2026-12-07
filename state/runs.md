@@ -1,4 +1,11 @@
 <!-- run -->
+# Run 2026-12-07 05:52 UTC
+
+## press.autos guides
+
+- skipped 'BH series registration: eligibility, road tax and how to apply': official sources could not be read (morth.gov.in, pib.gov.in). Check the URLs in config.yaml.
+
+<!-- run -->
 # Run 2026-12-07 05:29 UTC
 
 Discovered 100 recent items, 7 candidate stories above score 0.45.
@@ -656,27 +663,4 @@ By category: trends 1, motorsport 1, ev 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-05 07:25 UTC
-
-Discovered 159 recent items, 1 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
-GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
-Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.53 | motorsport | US | press.autos (main) | Matt Kaulig, Chris Rice silence the skeptic, right now, with Dodge roll out |
-
-By site: press.autos (main) 1
-By category: motorsport 1
-- skipped (not enough facts): Matt Kaulig, Chris Rice silence the skeptic, right now, with Dodge roll out
-
-Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
