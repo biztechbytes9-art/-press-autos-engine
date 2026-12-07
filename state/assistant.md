@@ -1,4 +1,20 @@
 <!-- run -->
+# Assistant 2026-12-07 22:48 UTC
+
+**press.autos**: 14 pending engine drafts
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+**press.autos India**: 6 pending engine drafts
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+
+Drafts checked this run: 8.
+
+<!-- run -->
 # Assistant 2026-12-07 21:44 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -394,12 +410,4 @@ Drafts checked this run: 12.
 - Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-06 06:45 UTC
-
-- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
-- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
-
-Drafts checked this run: 0.
 
