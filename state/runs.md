@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-07 14:50 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 20 stories in the last 30 h
+### press.autos India: 28 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-07 13:34 UTC
 
 Discovered 144 recent items, 15 candidate stories above score 0.45.
@@ -691,32 +701,4 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 10 stories in the last 30 h
 ### press.autos India: 15 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-05 14:58 UTC
-
-Discovered 157 recent items, 8 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 5, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.71 | ev | IN | press.autos India | India-Spec BMW iX3 LWB Revealed, Launch in February 2027 |
-| 0.66 | commercial | US | press.autos (main) | Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it |
-| 0.60 | motorcycles | IN | press.autos India | Honda ADV160 Arrives At Dealer Showroom – Deliveries To Start Soon |
-| 0.58 | tech | global | press.autos (main) | He Tore Down A 375-HP Mercedes Engine. Then He Found A Bizarre Failure |
-| 0.54 | trends | IN | press.autos India | JSW Reveals Why It Put New MG Car Launches In India On Hold |
-
-By site: press.autos India 3, press.autos (main) 2
-By category: ev 1, commercial 1, motorcycles 1, tech 1, trends 1
-- drafted for **press.autos**: Tesla Semi order confirmed as WattEV opens Oakland charging depot (WordPress ID 4918, 3 review notes)
-- skipped (no readable source): He Tore Down A 375-HP Mercedes Engine. Then He Found A Bizarre Failure
-
-Source pages that couldn't be read: motor1.com (HTTP 403 x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
