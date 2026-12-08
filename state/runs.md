@@ -1,4 +1,39 @@
 <!-- run -->
+# Run 2026-12-08 17:24 UTC
+
+Discovered 204 recent items, 16 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 2, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.71 | ev | global | press.autos (main) | After 20 Years, Aptera's Solar-Powered EV Is Finally Here |
+| 0.62 | trends | IN | press.autos India | Electric Car Sales Nov 2026 – Tata, Mahindra, MG, Kia, VinFast, Maruti, BYD, Hyundai, BMW, Tesla, Mercedes |
+| 0.70 | tech | global | press.autos (main) | LG Cyberattack Shut Down The Battery Factories Supplying GM, Tesla, And Hyundai |
+| 0.53 | motorcycles | IN | press.autos India | Bajaj Pulsar NS125 With USD Forks, Rear Disc Showcased On Official Website |
+| 0.66 | ev | global | press.autos (main) | Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X |
+| 0.52 | tech | IN | press.autos India | Exclusive: Forvia Hella to Invest €100 million in manufacturing in India; to enter the OEM lighting business |
+| 0.64 | trends | global | press.autos (main) | Zeekr passes 1 million deliveries worldwide in five years – 353,766 delivered this year, up 82% |
+| 0.52 | trends | IN | press.autos India | Jeep, Citroen Cars to Become Costlier in India From January 2027 |
+| 0.59 | motorsport | global | press.autos (main) | Chevrolet reveals Corvette Z06 GT3.R EVO with targeted updates for 2027 |
+| 0.56 | motorsport | global | press.autos (main) | Aprilia tests different aero solutions on 2027 MotoGP bike |
+| 0.53 | motorsport | global | press.autos (main) | JDC-Miller MotorSports confirms Sebastien Bourdais, Pietro Fittipaldi for 2027 IMSA GTP campaign |
+
+By site: press.autos (main) 7, press.autos India 4
+By category: trends 3, motorsport 3, ev 2, tech 2, motorcycles 1
+- skipped (no readable source): After 20 Years, Aptera's Solar-Powered EV Is Finally Here
+- drafted for **press.autos**: LG cyberattack forces global battery factory shutdown on 6 December 2026 (WordPress ID 5178, 3 review notes)
+- drafted for **press.autos**: Toyota Highlander 9X to debut as first extended‑range EV in early 2027 (WordPress ID 5179, 3 review notes)
+
+Source pages that couldn't be read: motor1.com (HTTP 403 x1), pressroom.toyota.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-08 16:52 UTC
 
 ## press.autos social sharing
@@ -696,31 +731,4 @@ By category: motorsport 2, ev 1, motorcycles 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 19:05 UTC
-
-Discovered 119 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 1 items (1 searches ok, 4 failed, 2 skipped: time limit).
-Room left today: press.autos 6, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | motorsport | global | press.autos (main) | McLaren loses third place in F1 constructors' championship after Norris penalty |
-| 0.50 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
-| 0.53 | reviews | global | press.autos (main) | Hyundai's Staria Looks Like A Spaceship And Drives Like An SUV |
-| 0.48 | ev | IN | press.autos India | Foxconn Model A+ Electric SUV Patented In India – Market Entry On The Cards? |
-
-By site: press.autos (main) 2, press.autos India 2
-By category: motorsport 1, motorcycles 1, reviews 1, ev 1
-- drafted for **press.autos**: Lando Norris penalty drops McLaren to fourth in F1 constructors' standings (WordPress ID 5115, 2 review notes)
-- drafted for **press.autos**: 2027 Hyundai Staria Lounge Hybrid praised for space and steering (WordPress ID 5116, 5 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
