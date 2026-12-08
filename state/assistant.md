@@ -1,4 +1,17 @@
 <!-- run -->
+# Assistant 2026-12-08 02:08 UTC
+
+**press.autos**: 14 pending engine drafts
+- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+**press.autos India**: 7 pending engine drafts
+- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 8/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+
+Drafts checked this run: 5.
+
+<!-- run -->
 # Assistant 2026-12-08 00:40 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -383,24 +396,4 @@ Drafts checked this run: 1.
 - Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027: SEO 25/100
 
 Drafts checked this run: 2.
-
-<!-- run -->
-# Assistant 2026-12-06 09:38 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 25 pending engine drafts
-- Mahjong BE 07 electric SUV to launch by April 2027: SEO 42/100
-- Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027: SEO 25/100
-- BMW iX3 LWB India launch set for February 2027: SEO 58/100
-- JSW delays MG car launches in India over local parts share: SEO 25/100
-- Honda ADV160 price and launch details for India: SEO 58/100
-- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-
-Drafts checked this run: 12.
 
