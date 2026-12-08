@@ -1,4 +1,31 @@
 <!-- run -->
+# Run 2026-12-08 05:24 UTC
+
+Discovered 172 recent items, 7 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.63 | motorcycles | IN | press.autos India | 2027 Triumph Bonneville T100 India Launch Price Rs 9.69 L – Cheaper By Rs 1.16 L |
+| 0.58 | used-cars | MY | press.autos (main) | Gov’t looking into development of a standardised battery health assessment mechanism for used EVs – MITI |
+| 0.56 | ev | IN | press.autos India | Honda Alpha EV Variant-Wise Features – Full Details, Walkaround |
+| 0.54 | trends | MY | press.autos (main) | Perodua’s order book down 67% YoY to 30,000 bookings, considering forming its own financing arm – report |
+| 0.49 | motorcycles | ID | press.autos (main) | Yamaha MX King 150 gets three new colours in Indonesia, priced from RM8,000 |
+
+By site: press.autos (main) 3, press.autos India 2
+By category: motorcycles 2, used-cars 1, ev 1, trends 1
+- drafted for **press.autos India**: Triumph Bonneville T100 price drops to Rs 9.69 lakh in India (WordPress ID 1954, 5 review notes)
+- drafted for **press.autos**: Malaysia to launch standardised battery health assessment for used EVs (WordPress ID 5156, 5 review notes)
+- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha EV Variant-Wise Features – Full Details, Walkaround
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-08 03:12 UTC
 
 Discovered 183 recent items, 3 candidate stories above score 0.45.
@@ -660,27 +687,4 @@ AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 | --- | --- | --- | --- | --- |
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 07:26 UTC
-
-Discovered 88 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 1 items (2 searches ok, 2 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.58 | ev | IN | press.autos India | Maruti Suzuki’s Second Electric Car Likely To Debut At Auto Expo 2027 |
-
-By site: press.autos India 1
-By category: ev 1
-- drafted for **press.autos India**: Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027 (WordPress ID 1690, 5 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
