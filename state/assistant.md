@@ -1,4 +1,22 @@
 <!-- run -->
+# Assistant 2026-12-08 04:51 UTC
+
+**press.autos**: 14 pending engine drafts
+- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
+- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+**press.autos India**: 8 pending engine drafts
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 8/100
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 10.
+
+<!-- run -->
 # Assistant 2026-12-08 03:45 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -395,13 +413,4 @@ Drafts checked this run: 12.
 - Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
 
 Drafts checked this run: 14.
-
-<!-- run -->
-# Assistant 2026-12-06 11:37 UTC
-
-**press.autos**: 1 pending engine drafts
-- Alex Dunne clinches Formula 2 championship in Abu Dhabi decider: SEO 17/100
-**press.autos India**: 25 pending engine drafts
-
-Drafts checked this run: 1.
 
