@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-08 08:51 UTC
+
+**press.autos**: 16 pending engine drafts
+- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
+- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
+- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
+- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
+- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+**press.autos India**: 11 pending engine drafts
+- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-08 06:48 UTC
 
 **press.autos**: 15 pending engine drafts
@@ -386,24 +409,4 @@ Drafts checked this run: 0.
 - Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027: SEO 25/100
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-12-06 13:52 UTC
-
-**press.autos**: 1 pending engine drafts
-- Alex Dunne clinches Formula 2 championship in Abu Dhabi decider: SEO 17/100
-**press.autos India**: 26 pending engine drafts
-- Honda overtakes Hero MotoCorp in India two-wheeler sales November 2026: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
-- BMW iX3 LWB India launch set for February 2027: SEO 58/100
-- JSW delays MG car launches in India over local parts share: SEO 25/100
-- Honda ADV160 price and launch details for India: SEO 58/100
-- JSW Combat PHEV bookings start Dec 21, delivery in Jan 2027: SEO 67/100
-- Toyota Fortuner Legender Limited Edition launched at Rs 43.35 lakh in India: SEO 17/100
-- Mahindra SUV price hike up to 3.5% from Jan 2027: SEO 33/100
-- Honda ZR-V price rises to Rs 50 lakh after introductory offer ends: SEO 58/100
-- Royal Enfield to launch new 250cc motorcycles next fiscal year: SEO 42/100
-- Volkswagen Taigun crosses 100,000 sales in India after five years: SEO 33/100
-- Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
-
-Drafts checked this run: 12.
 
