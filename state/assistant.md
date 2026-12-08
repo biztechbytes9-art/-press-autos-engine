@@ -1,4 +1,13 @@
 <!-- run -->
+# Assistant 2026-12-08 23:44 UTC
+
+**press.autos**: 24 pending engine drafts
+**press.autos India**: 12 pending engine drafts
+- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
+
+Drafts checked this run: 1.
+
+<!-- run -->
 # Assistant 2026-12-08 22:41 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -498,13 +507,4 @@ Drafts checked this run: 6.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100; did: 1 Wikimedia Commons photo(s) added with credits
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-12-07 00:30 UTC
-
-**press.autos**: 5 pending engine drafts
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 0 pending engine drafts
-
-Drafts checked this run: 1.
 
