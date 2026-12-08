@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-08 03:12 UTC
+
+Discovered 183 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.53 | trends | IN | press.autos India | Top 10 2W Brands Nov 2026 – Hero, Honda, TVS, Bajaj, Yamaha, Suzuki |
+
+By site: press.autos India 1
+By category: trends 1
+- drafted for **press.autos India**: Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 units (WordPress ID 1952, 8 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), tvsmotor.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-08 01:32 UTC
 
 Discovered 185 recent items, 2 candidate stories above score 0.45.
@@ -658,31 +681,6 @@ By category: ev 1
 - drafted for **press.autos India**: Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027 (WordPress ID 1690, 5 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 05:18 UTC
-
-Discovered 96 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.65 | suvs | IN | press.autos India | New Honda Avancier 7-Seater SUV Set For India Debut In 2027 |
-| 0.57 | ev | IN | press.autos India | Mahindra BE 07 & New Premium Pickup To Go On Sale By April 2027 |
-
-By site: press.autos India 2
-By category: suvs 1, ev 1
-- model page update queued for **Honda Avancier** (press.autos India): New Honda Avancier 7-Seater SUV Set For India Debut In 2027
-- drafted for **press.autos India**: Mahjong BE 07 electric SUV to launch by April 2027 (WordPress ID 1679, 5 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
