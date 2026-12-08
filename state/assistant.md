@@ -1,4 +1,22 @@
 <!-- run -->
+# Assistant 2026-12-08 03:45 UTC
+
+**press.autos**: 14 pending engine drafts
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+**press.autos India**: 8 pending engine drafts
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 8/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+
+Drafts checked this run: 10.
+
+<!-- run -->
 # Assistant 2026-12-08 02:08 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -386,14 +404,4 @@ Drafts checked this run: 14.
 **press.autos India**: 25 pending engine drafts
 
 Drafts checked this run: 1.
-
-<!-- run -->
-# Assistant 2026-12-06 10:40 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 25 pending engine drafts
-- Mahjong BE 07 electric SUV to launch by April 2027: SEO 42/100
-- Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027: SEO 25/100
-
-Drafts checked this run: 2.
 
