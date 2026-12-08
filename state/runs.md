@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-08 23:11 UTC
+
+Discovered 199 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-08 21:03 UTC
 
 Discovered 204 recent items, 8 candidate stories above score 0.45.
@@ -670,31 +680,6 @@ By site: press.autos (main) 3, press.autos India 1
 By category: trends 2, motorcycles 1, suvs 1
 - drafted for **press.autos**: MV Agusta backs US investor, rejects Asian offers (WordPress ID 5124, 3 review notes)
 - drafted for **press.autos India**: Royal Enfield sales milestone: 8.65 lakh units sold in FY27 (WordPress ID 1923, 3 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-07 01:31 UTC
-
-Discovered 112 recent items, 3 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 1 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | tech | global | press.autos (main) | New GM patent extends winter range by using brakes to heat the cabin |
-| 0.46 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: tech 1, motorcycles 1
-- drafted for **press.autos**: GM patent uses brake waste heat to cut EV cabin heating loss by up to 40% (WordPress ID 5122, 4 review notes)
-- drafted for **press.autos India**: TVS Apache RR 450 expected at EICMA 2026 (WordPress ID 1919, 7 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
