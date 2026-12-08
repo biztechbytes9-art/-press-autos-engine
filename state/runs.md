@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-08 16:52 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 1 stories in the last 30 h
+### press.autos India: 15 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-08 15:43 UTC
 
 ## press.autos social sharing
@@ -711,38 +721,6 @@ By category: motorsport 1, motorcycles 1, reviews 1, ev 1
 - drafted for **press.autos**: 2027 Hyundai Staria Lounge Hybrid praised for space and steering (WordPress ID 5116, 5 review notes)
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 17:01 UTC
-
-Discovered 112 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 8, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | motorsport | global | press.autos (main) | Rovanpera victorious on rallying return, Pajari crashes after 'fans' throw snow on road |
-| 0.54 | ev | IN | press.autos India | Foxconn Model A+ Electric SUV Patented In India – Market Entry On The Cards? |
-| 0.66 | motorsport | global | press.autos (main) | Verstappen reflects on emotional Abu Dhabi GP win: "I thought GP was being sarcastic!" |
-| 0.52 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
-| 0.59 | motorsport | global | press.autos (main) | Norris investigation threatens McLaren's third place in F1 constructors' championship |
-| 0.57 | suvs | global | press.autos (main) | Here's Our First Look At The New Nissan Skyline Sedan |
-| 0.53 | used-cars | global | press.autos (main) | Even Sealed Transmissions With 'Lifetime Fluid' Need A Flush Under Certain Circumstances |
-
-By site: press.autos (main) 5, press.autos India 2
-By category: motorsport 3, ev 1, motorcycles 1, suvs 1, used-cars 1
-- drafted for **press.autos**: Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return (WordPress ID 5111, 2 review notes)
-- skipped (same model as a story in the last 48 hours): Verstappen reflects on emotional Abu Dhabi GP win: "I thought GP was being sarcastic!"
-- skipped (no readable source): Here's Our First Look At The New Nissan Skyline Sedan
-- drafted for **press.autos**: Lifetime transmission fluid may still need changes under hard use (WordPress ID 5112, 3 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x2), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
