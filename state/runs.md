@@ -1,4 +1,42 @@
 <!-- run -->
+# Run 2026-12-08 09:29 UTC
+
+Discovered 172 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | ev | global | press.autos (main) | VW Developed EV Tech For China. Its Electric Golf Could Use It Too |
+| 0.49 | trends | IN | press.autos India | Kia Crosses 3 Lakh Sales In CY2026 – New Seltos Key To Growth |
+| 0.64 | ev | global | press.autos (main) | The 2027 BMW i3 Costs Less Than A Comparable Gas-Powered 3 Series |
+| 0.63 | ev | CN | press.autos (main) | 2027 Voyah Taishan BEV launched in China – 646 PS, 120 kWh, 705 km CLTC range, 429,900 yuan (RM268k) |
+| 0.60 | motorsport | global | press.autos (main) | Rossi announces Bathurst 12 Hour return for 2027 |
+| 0.58 | suvs | global | press.autos (main) | Toyota Is Keeping The 42-Year-Old Land Cruiser Alive With Animal Fat And Used Cooking Oil |
+| 0.54 | motorsport | global | press.autos (main) | Super Formula champion becomes latest Toyota star to make F2 switch |
+| 0.54 | motorsport | global | press.autos (main) | Toyota star Sho Tsuboi secures Formula 2 move with Prema |
+| 0.54 | ev | TH | press.autos (main) | Honda WN7 electric big bike goes on sale in Thailand – 50 kW, 156 km range, RM85,000 |
+| 0.54 | tech | global | press.autos (main) | Your EV is more than a vehicle: It could become a data business |
+| 0.47 | trends | MY | press.autos (main) | Jetour Malaysia posts 381% growth, over 13k deliveries in 2026 – premium models and further exports in 2027 |
+| 0.47 | trends | LK | press.autos (main) | Made-In-India Skoda Kylaq, Kushaq & Slavia Go On Sale In Sri Lanka |
+
+By site: press.autos (main) 11, press.autos India 1
+By category: ev 4, trends 3, motorsport 3, suvs 1, tech 1
+- skipped (no readable source): VW Developed EV Tech For China. Its Electric Golf Could Use It Too
+- drafted for **press.autos India**: Kia sales India cross 3‑lakh units in 2026, Seltos drives growth (WordPress ID 1965, 8 review notes)
+- skipped (no readable source): The 2027 BMW i3 Costs Less Than A Comparable Gas-Powered 3 Series
+- drafted for **press.autos**: Voyah Taishan BEV launches in China with 646 PS and 705 km range (WordPress ID 5160, 3 review notes)
+- drafted for **press.autos**: Valentino Rossi to race in 2027 Bathurst 12 Hour event (WordPress ID 5162, 2 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x2), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-08 07:40 UTC
 
 Discovered 168 recent items, 10 candidate stories above score 0.45.
@@ -673,36 +711,6 @@ By category: tech 2, motorsport 1, trends 1, motorcycles 1
 - skipped (no readable source): Lead Was Found In 509's Youth Snowmobiling Helmets, Leading to A Recall
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 11:03 UTC
-
-Discovered 89 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.61 | motorsport | AE | press.autos (main) | Abu Dhabi GP lands 10-year contract extension with F1 until 2040 |
-| 0.56 | motorsport | global | press.autos (main) | How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season |
-| 0.55 | motorsport | global | press.autos (main) | Dunne wins F2 title after Tsolov taken out of decider |
-| 0.54 | motorsport | global | press.autos (main) | McLaren details Lambiase's future F1 role and agreement with Red Bull |
-| 0.54 | motorsport | global | press.autos (main) | McLaren on Abu Dhabi fight with Red Bull: 'Max Verstappen will want to win, not play tactical games' |
-
-By site: press.autos (main) 5
-By category: motorsport 5
-- skipped (same model as a story in the last 48 hours): Abu Dhabi GP lands 10-year contract extension with F1 until 2040
-- skipped (same model as a story in the last 48 hours): How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season
-- drafted for **press.autos**: Alex Dunne clinches Formula 2 championship in Abu Dhabi decider (WordPress ID 5068, 2 review notes)
-- skipped (same model as a story in the last 48 hours): McLaren on Abu Dhabi fight with Red Bull: 'Max Verstappen will want to win, not play tactical games'
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x3), motorsport.com (HTTP 403 x4).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
