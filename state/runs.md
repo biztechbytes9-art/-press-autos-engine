@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-08 19:13 UTC
+
+Discovered 203 recent items, 12 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-08 17:24 UTC
 
 Discovered 204 recent items, 16 candidate stories above score 0.45.
@@ -704,31 +714,4 @@ By category: suvs 1, ev 1, motorcycles 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 21:00 UTC
-
-Discovered 119 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 5 failed, 2 skipped: time limit).
-Room left today: press.autos 4, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.61 | motorsport | global | press.autos (main) | McLaren considering right of review request after "disappointing" Lando Norris penalty |
-| 0.52 | ev | IN | press.autos India | Foxconn Model A+ Electric SUV Patented In India – Market Entry On The Cards? |
-| 0.54 | motorsport | global | press.autos (main) | Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: "Would have been a pain" |
-| 0.48 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
-
-By site: press.autos (main) 2, press.autos India 2
-By category: motorsport 2, ev 1, motorcycles 1
-- skipped (same model as a story in the last 48 hours): McLaren considering right of review request after "disappointing" Lando Norris penalty
-- drafted for **press.autos**: Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand Prix (WordPress ID 5120, 6 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x2).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
