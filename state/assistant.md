@@ -1,4 +1,25 @@
 <!-- run -->
+# Assistant 2026-12-08 10:43 UTC
+
+**press.autos**: 18 pending engine drafts
+- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
+- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
+- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
+- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
+**press.autos India**: 12 pending engine drafts
+- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
+- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
+- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100; did: 1 Wikimedia Commons photo(s) added with credits
+- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
+- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100; did: official photo set as featured image (Image: Mahindra)
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 13.
+
+<!-- run -->
 # Assistant 2026-12-08 08:51 UTC
 
 **press.autos**: 16 pending engine drafts
@@ -397,16 +418,4 @@ Drafts checked this run: 2.
 **press.autos India**: 0 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-06 15:30 UTC
-
-**press.autos**: 2 pending engine drafts
-- Kia patents under‑seat robotic arm for automatic seat cleaning: SEO 42/100
-**press.autos India**: 17 pending engine drafts
-- Honda overtakes Hero MotoCorp in India two-wheeler sales November 2026: SEO 17/100
-- Mahjong BE 07 electric SUV to launch by April 2027: SEO 42/100
-- Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027: SEO 25/100
-
-Drafts checked this run: 4.
 
