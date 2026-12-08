@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-08 19:52 UTC
+
+**press.autos**: 24 pending engine drafts
+- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
+- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
+- BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charg: SEO 58/100
+- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
+- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
+- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+**press.autos India**: 12 pending engine drafts
+- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
+- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-08 18:39 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -465,17 +488,4 @@ Drafts checked this run: 3.
 **press.autos India**: 0 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-06 21:32 UTC
-
-**press.autos**: 5 pending engine drafts
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
-**press.autos India**: 0 pending engine drafts
-
-Drafts checked this run: 5.
 
