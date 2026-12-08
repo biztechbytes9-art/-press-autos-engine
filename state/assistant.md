@@ -1,4 +1,23 @@
 <!-- run -->
+# Assistant 2026-12-08 14:50 UTC
+
+**press.autos**: 21 pending engine drafts
+- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
+- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
+- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
+- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
+- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
+**press.autos India**: 12 pending engine drafts
+- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
+- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 11.
+
+<!-- run -->
 # Assistant 2026-12-08 12:53 UTC
 
 **press.autos**: 20 pending engine drafts
@@ -437,12 +456,4 @@ Drafts checked this run: 0.
 **press.autos India**: 0 pending engine drafts
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-12-06 18:28 UTC
-
-**press.autos**: 2 pending engine drafts
-**press.autos India**: 0 pending engine drafts
-
-Drafts checked this run: 0.
 
