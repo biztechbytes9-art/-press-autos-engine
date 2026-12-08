@@ -1,4 +1,26 @@
 <!-- run -->
+# Run 2026-12-08 01:32 UTC
+
+Discovered 185 recent items, 2 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.54 | ev | IN | press.autos India | Mahindra BE 6 SPORTEQ, XEV 9S Get New Battery Options – Revised Prices |
+| 0.46 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS125 UG TFT Reach Dealers – Launch Soon |
+
+By site: press.autos India 2
+By category: ev 1, motorcycles 1
+- drafted for **press.autos India**: Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options (WordPress ID 1950, 8 review notes)
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-07 23:18 UTC
 
 Discovered 192 recent items, 7 candidate stories above score 0.45.
@@ -663,20 +685,4 @@ By category: suvs 1, ev 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 03:01 UTC
-
-Discovered 113 recent items, 0 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
