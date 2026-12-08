@@ -1,4 +1,37 @@
 <!-- run -->
+# Run 2026-12-08 11:13 UTC
+
+Discovered 176 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 6, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | motorsport | global | press.autos (main) | WEC announces entry list for 2027 as Ford and McLaren join Hypercar |
+| 0.53 | motorcycles | IN | press.autos India | India Bike Week 2026 Wraps Up: Italjet, Harley-Davidson, Triumph and More |
+| 0.56 | suvs | US | press.autos (main) | Dodge Recalls 15 Durangos With The Wrong Engine, Risking Sudden Power Loss |
+| 0.53 | tech | global | press.autos (main) | BMW And Mini Bring Apple Music To 2 Million Cars Without An iPhone |
+| 0.49 | commercial | global | press.autos (main) | Toyota Has A Clever Idea For Making Truck Beds More Useful |
+| 0.47 | tech | global | press.autos (main) | Your EV is more than a vehicle: It could become a data business |
+| 0.45 | trends | LK | press.autos (main) | Made-In-India Skoda Kylaq, Kushaq & Slavia Go On Sale In Sri Lanka |
+
+By site: press.autos (main) 6, press.autos India 1
+By category: tech 2, motorsport 1, motorcycles 1, suvs 1, commercial 1, trends 1
+- drafted for **press.autos**: 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar (WordPress ID 5165, 5 review notes)
+- skipped (no readable source): Dodge Recalls 15 Durangos With The Wrong Engine, Risking Sudden Power Loss
+- skipped (no readable source): BMW And Mini Bring Apple Music To 2 Million Cars Without An iPhone
+- skipped (no readable source): Toyota Has A Clever Idea For Making Truck Beds More Useful
+- drafted for **press.autos**: Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka (WordPress ID 5167, 4 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-08 09:29 UTC
 
 Discovered 172 recent items, 14 candidate stories above score 0.45.
@@ -684,33 +717,4 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 15 stories in the last 30 h
 ### press.autos India: 13 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-06 13:12 UTC
-
-Discovered 95 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (2 searches ok, 1 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | motorsport | global | press.autos (main) | McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull |
-| 0.61 | trends | IN | press.autos India | Two Wheeler Sales Nov 2026 – Honda, Hero, TVS, Bajaj, Royal Enfield, Suzuki |
-| 0.62 | tech | US | press.autos (main) | Lead Was Found In 509's Youth Snowmobiling Helmets, Leading to A Recall |
-| 0.57 | motorcycles | IN | press.autos India | TVS Gears Up For Multiple New Two-Wheeler Launches |
-| 0.51 | tech | global | press.autos (main) | Kia Patents Underseat Robotic Arm – Automatic Seat Cleaning |
-
-By site: press.autos (main) 3, press.autos India 2
-By category: tech 2, motorsport 1, trends 1, motorcycles 1
-- skipped (no readable source): McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull
-- drafted for **press.autos India**: Honda overtakes Hero MotoCorp in India two-wheeler sales November 2026 (WordPress ID 1694, 5 review notes)
-- skipped (no readable source): Lead Was Found In 509's Youth Snowmobiling Helmets, Leading to A Recall
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
