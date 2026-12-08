@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-08 15:43 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 1 stories in the last 30 h
+### press.autos India: 15 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-08 15:21 UTC
 
 Discovered 196 recent items, 15 candidate stories above score 0.45.
@@ -735,14 +745,4 @@ By category: motorsport 3, ev 1, motorcycles 1, suvs 1, used-cars 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x2), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 16:30 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 20 stories in the last 30 h
-### press.autos India: 13 stories in the last 30 h
 
