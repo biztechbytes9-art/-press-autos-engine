@@ -1,4 +1,26 @@
 <!-- run -->
+# Assistant 2026-12-08 11:45 UTC
+
+**press.autos**: 20 pending engine drafts
+- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
+- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
+- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
+- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
+- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
+- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+**press.autos India**: 12 pending engine drafts
+- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
+- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
+- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
+- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+
+Drafts checked this run: 14.
+
+<!-- run -->
 # Assistant 2026-12-08 10:43 UTC
 
 **press.autos**: 18 pending engine drafts
@@ -410,12 +432,4 @@ Drafts checked this run: 0.
 **press.autos India**: 0 pending engine drafts
 
 Drafts checked this run: 2.
-
-<!-- run -->
-# Assistant 2026-12-06 16:29 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 0 pending engine drafts
-
-Drafts checked this run: 0.
 
