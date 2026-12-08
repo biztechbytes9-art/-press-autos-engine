@@ -1,4 +1,22 @@
 <!-- run -->
+# Assistant 2026-12-08 21:39 UTC
+
+**press.autos**: 24 pending engine drafts
+- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
+- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
+- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
+- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+**press.autos India**: 12 pending engine drafts
+- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
+- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+
+Drafts checked this run: 10.
+
+<!-- run -->
 # Assistant 2026-12-08 19:52 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -480,12 +498,4 @@ Drafts checked this run: 1.
 **press.autos India**: 0 pending engine drafts
 
 Drafts checked this run: 3.
-
-<!-- run -->
-# Assistant 2026-12-06 22:30 UTC
-
-**press.autos**: 5 pending engine drafts
-**press.autos India**: 0 pending engine drafts
-
-Drafts checked this run: 0.
 
