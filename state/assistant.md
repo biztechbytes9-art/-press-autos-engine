@@ -1,4 +1,20 @@
 <!-- run -->
+# Assistant 2026-12-08 00:40 UTC
+
+**press.autos**: 14 pending engine drafts
+- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
+- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+**press.autos India**: 6 pending engine drafts
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 8.
+
+<!-- run -->
 # Assistant 2026-12-07 22:48 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -387,27 +403,4 @@ Drafts checked this run: 2.
 - Tata Motors hits 400,000 EV sales and delivers 25,000+ cars for Diwali: SEO 25/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-12-06 08:00 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 25 pending engine drafts
-- Maruti Suzuki expected to debut second electric MPV at Auto Expo 2027: SEO 25/100
-- Mahjong BE 07 electric SUV to launch by April 2027: SEO 42/100
-- Maruti Suzuki sales fall 1.09 lakh short of 20 lakh target in FY27: SEO 42/100
-- Mahindra BE 7 interiors spied ahead of 2027 launch: SEO 58/100
-- Italjet Dragster 300 scooter launches in India at Rs 5.99 lakh: SEO 25/100
-- Mahindra XUV 7XO hits 100,000 sales in under a year: SEO 25/100
-- India electric car registrations hit 323,121 units Jan‑Nov 2026: SEO 33/100
-- Hyundai Ioniq P battery options reveal three sizes ahead of launch: SEO 42/100
-- Honda Alpha EV production starts in India, deliveries from Jan 2027: SEO 42/100
-- Kawasaki KLE500 S launched in India at Rs 6.70 lakh: SEO 42/100
-- JSW Combat plug‑in hybrid SUV launches in India from Rs 40.99 lakhs: SEO 17/100
-- Hyundai India hits 10 million sales as Bayon becomes milestone model: SEO 17/100
-- Mahindra XEV 9e Stiluxe edition teased ahead of Dec 8 launch: SEO 67/100
-- Volkswagen Virtus production begins ahead of December launch: SEO 42/100
-- Nissan India sales surge 43% in November, FY27 volumes double: SEO 42/100
-
-Drafts checked this run: 15.
 
