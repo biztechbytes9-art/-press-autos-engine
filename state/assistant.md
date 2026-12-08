@@ -1,4 +1,23 @@
 <!-- run -->
+# Assistant 2026-12-08 16:51 UTC
+
+**press.autos**: 22 pending engine drafts
+- BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charg: SEO 58/100; did: 2 Wikimedia Commons photo(s) added with credits
+- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
+- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
+- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+**press.autos India**: 12 pending engine drafts
+- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
+- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
+- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+
+Drafts checked this run: 11.
+
+<!-- run -->
 # Assistant 2026-12-08 14:50 UTC
 
 **press.autos**: 21 pending engine drafts
@@ -444,16 +463,4 @@ Drafts checked this run: 5.
 **press.autos India**: 0 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-06 19:38 UTC
-
-**press.autos**: 4 pending engine drafts
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
-**press.autos India**: 0 pending engine drafts
-
-Drafts checked this run: 4.
 
