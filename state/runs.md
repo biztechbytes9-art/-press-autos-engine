@@ -1,4 +1,38 @@
 <!-- run -->
+# Run 2026-12-08 07:40 UTC
+
+Discovered 168 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 9, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.75 | ev | IN | press.autos India | Mahindra XEV 9e Stiluxe Launched In India At Rs. 22.75 Lakh |
+| 0.64 | suvs | global | press.autos (main) | 2027 Hyundai Santa Fe facelift teased – radical makeover for polarising boxy SUV, full reveal later this month |
+| 0.57 | trends | IN | press.autos India | 2W Retail Sales Nov 2026 – Hero, Honda, TVS, Bajaj, RE, Suzuki, Yamaha, Ather, Ampere, Ola, Jawa, River |
+| 0.59 | suvs | global | press.autos (main) | 2028 Nissan Skyline set for world debut on December 14 |
+| 0.56 | trends | IN | press.autos India | Kia Crosses 3 Lakh Sales In CY2026 – New Seltos Key To Growth |
+| 0.58 | trends | US | press.autos (main) | Audi Wins Key Approval For First US Factory, But There's A Catch |
+| 0.56 | ev | TH | press.autos (main) | Honda WN7 electric big bike goes on sale in Thailand – 50 kW, 156 km range, RM85,000 |
+| 0.54 | motorsport | global | press.autos (main) | Valentino Rossi announces Bathurst 12 Hour return for 2027 |
+| 0.54 | tech | global | press.autos (main) | BMW Reveals M5 Touring Unicorn That Was Left On The Cutting Room Floor |
+| 0.50 | trends | MY | press.autos (main) | Jetour Malaysia posts 381% growth, over 13k deliveries in 2026 – premium models and further exports in 2027 |
+
+By site: press.autos (main) 7, press.autos India 3
+By category: trends 4, ev 2, suvs 2, motorsport 1, tech 1
+- drafted for **press.autos India**: Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8 (WordPress ID 1959, 6 review notes)
+- drafted for **press.autos**: 2027 Hyundai Santa Fe facelift teased with radical rear redesign (WordPress ID 5158, 3 review notes)
+- drafted for **press.autos India**: India two-wheeler sales hit record 3.38 million units in November 2026 (WordPress ID 1961, 9 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), tvsmotor.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-08 05:24 UTC
 
 Discovered 172 recent items, 7 candidate stories above score 0.45.
@@ -671,20 +705,4 @@ By category: motorsport 5
 Source pages that couldn't be read: autosport.com (HTTP 403 x3), motorsport.com (HTTP 403 x4).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-06 09:02 UTC
-
-Discovered 87 recent items, 3 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
