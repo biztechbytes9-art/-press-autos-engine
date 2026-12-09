@@ -1,4 +1,43 @@
 <!-- run -->
+# Run 2026-12-09 11:59 UTC
+
+Discovered 162 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 2, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.69 | suvs | IN | press.autos India | New Hyundai Santa Fe Revealed With Massive Styling Changes |
+| 0.63 | suvs | US | press.autos (main) | 2027 Mazda CX-50 Gets More Hybrid Power, A Cheaper Turbo Version, And A Hybrid Off-Road Trim |
+| 0.69 | suvs | IN | press.autos India | Kia Sorento Scores 5 Stars in Bharat NCAP Crash Test |
+| 0.60 | motorsport | global | press.autos (main) | Chevy's Corvette Race Car Gets A Major Upgrade Ahead Of Daytona Debut |
+| 0.64 | ev | IN | press.autos India | Top 10 Electric Two-Wheeler Brands Nov 2026 – TVS, Bajaj, Ather, Vida, Ola |
+| 0.59 | motorsport | global | press.autos (main) | Formula E launches new initiative to help female karters |
+| 0.59 | motorsport | global | press.autos (main) | Nissan reveals new-look Formula E challenger ahead of Gen4 debut |
+| 0.58 | ev | global | press.autos (main) | This Kia EV9 Has Had No Repairs In 183,000 Miles. That's Not Even The Most Surprising Part |
+| 0.55 | ev | MY | press.autos (main) | Bomba recorded four EV fires during charging from 2023 to September 2026 – two in Terengganu |
+| 0.54 | trends | MY | press.autos (main) | Malaysian fuel prices December 10-16, 2026 – RON97 up to RM3.75, RON95 unchanged, diesel down to RM4.37 |
+| 0.53 | motorsport | global | press.autos (main) | Mercedes still chasing first WEC victory after two LMGT3 seasons |
+| 0.53 | motorsport | global | press.autos (main) | BMW confirms Marco Wittmann for IMSA: Is a DTM exit inevitable? |
+
+By site: press.autos (main) 9, press.autos India 3
+By category: motorsport 5, suvs 3, ev 3, trends 1
+- model page update queued for **Hyundai Santa Fe** (press.autos): New Hyundai Santa Fe Revealed With Massive Styling Changes
+- skipped (no readable source): 2027 Mazda CX-50 Gets More Hybrid Power, A Cheaper Turbo Version, And A Hybrid Off-Road Trim
+- drafted for **press.autos India**: Kia Sorento gets five‑star Bharat NCAP rating in India (WordPress ID 1975, 4 review notes)
+- skipped (no readable source): Chevy's Corvette Race Car Gets A Major Upgrade Ahead Of Daytona Debut
+- drafted for **press.autos India**: India electric two-wheeler sales hit 223,858 units in November 2026 (WordPress ID 1977, 13 review notes)
+- drafted for **press.autos**: Formula E launches Women’s Driver Programme for 2027 season (WordPress ID 5207, 3 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x3), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-09 10:09 UTC
 
 Discovered 157 recent items, 16 candidate stories above score 0.45.
@@ -668,45 +707,4 @@ By category: motorsport 3, motorcycles 3, suvs 2, trends 1, commercial 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-07 11:25 UTC
-
-Discovered 128 recent items, 16 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 5, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.59 | motorsport | global | press.autos (main) | Max Verstappen hailed after "very emotional" Abu Dhabi win: "Lump in my throat" |
-| 0.58 | trends | IN | press.autos India | In a first, Maruti’s local sales cross 2mn, small cars set for growth after 4 years |
-| 0.58 | tech | global | press.autos (main) | Ferrari SF90 Gets An F40-Inspired Tribute Without The Prancing Horse |
-| 0.55 | suvs | IN | press.autos India | New Mahindra Compact SUV Based On Vision.S To Arrive In 2027 |
-| 0.58 | trends | global | press.autos (main) | Omoda & Jaecoo is world’s fastest-growing car brand, expects 110% sales increase in 2026 to 800,000 units |
-| 0.53 | ev | IN | press.autos India | Top 10 EV Brands Nov 2026 – Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai |
-| 0.54 | motorsport | global | press.autos (main) | Why Carlos Sainz can't believe rivals are skipping Abu Dhabi F1 tyre test |
-| 0.51 | motorcycles | IN | press.autos India | TVS Jupiter 125 Gets ABS, New Colour & More Features At Rs. 96,900 |
-| 0.54 | motorsport | global | press.autos (main) | Porsche extends Preining deal as 2027 driver line-up leaves questions |
-| 0.49 | suvs | IN | press.autos India | Honda Avancier India Launch Expected in 2027, Could Rival Fortuner |
-| 0.54 | motorsport | global | press.autos (main) | Yamaha's 850cc bike still lacks top speed, but shows promise in other areas |
-| 0.47 | motorcycles | IN | press.autos India | SMK Unveils New Stratos Racing Helmet and Allterra Carbon at IBW 2026 |
-| 0.53 | tech | global | press.autos (main) | Rolls-Royce's Latest Interior Trim Has A 1,000-Year-Old Secret |
-
-By site: press.autos (main) 7, press.autos India 6
-By category: motorsport 4, trends 2, tech 2, suvs 2, motorcycles 2, ev 1
-- skipped (same model as a story in the last 48 hours): Max Verstappen hailed after "very emotional" Abu Dhabi win: "Lump in my throat"
-- skipped (no readable source): In a first, Maruti’s local sales cross 2mn, small cars set for growth after 4 years
-- skipped (no readable source): Ferrari SF90 Gets An F40-Inspired Tribute Without The Prancing Horse
-- drafted for **press.autos India**: Mahindra Vision.S SUV to launch in India in early 2027 (WordPress ID 1932, 4 review notes)
-- drafted for **press.autos**: Omoda & Jaecoo sales target 800,000 units in 2026 (WordPress ID 5133, 2 review notes)
-- skipped (same model as a story in the last 48 hours): Why Carlos Sainz can't believe rivals are skipping Abu Dhabi F1 tyre test
-- drafted for **press.autos**: Porsche extends Thomas Preining contract for 2027 DTM season (WordPress ID 5134, 3 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x3).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
