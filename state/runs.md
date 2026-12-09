@@ -1,4 +1,40 @@
 <!-- run -->
+# Run 2026-12-09 01:38 UTC
+
+Discovered 194 recent items, 12 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | ev | global | press.autos (main) | Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts |
+| 0.62 | ev | IN | press.autos India | Mahindra XEV 9e Stiluxe Launched at Rs 22.75 Lakh – What’s New? |
+| 0.64 | motorsport | global | press.autos (main) | McLaren launches bid to overturn F1 Abu Dhabi GP result |
+| 0.52 | trends | IN | press.autos India | Electric Car Sales Nov 2026 – Tata, Mahindra, MG, Kia, VinFast, Maruti, BYD, Hyundai, BMW, Tesla, Mercedes |
+| 0.60 | tech | global | press.autos (main) | Tesla’s 4680 battery chief exits as cells hold back vehicle production |
+| 0.58 | ev | global | press.autos (main) | Lucid Shared A Bunch Of Details About Its Model Y Rival's Batteries And Motors. Here's What's New |
+| 0.53 | ev | global | press.autos (main) | Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y |
+| 0.48 | ev | global | press.autos (main) | Most Owners Won't Drive Their Boxster EV In The Winter, But Porsche Still Tests For It |
+
+By site: press.autos (main) 6, press.autos India 2
+By category: ev 5, motorsport 1, trends 1, tech 1
+- skipped (no readable source): Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts
+- model page update queued for **Mahindra XEV 9e Stiluxe** (press.autos India): Mahindra XEV 9e Stiluxe Launched at Rs 22.75 Lakh – What’s New?
+- skipped (same model as a story in the last 48 hours): McLaren launches bid to overturn F1 Abu Dhabi GP result
+- drafted for **press.autos India**: Indian EV registrations surge 97% to 34,746 units in November 2026 (WordPress ID 1971, 5 review notes)
+- drafted for **press.autos**: Tesla 4680 battery chief leaves as cell output limits production (WordPress ID 5182, 2 review notes)
+- skipped (no readable source): Lucid Shared A Bunch Of Details About Its Model Y Rival's Batteries And Motors. Here's What's New
+- drafted for **press.autos**: Porsche Boxster EV prototype spotted ahead of early 2025 launch (WordPress ID 5183, 3 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-08 23:11 UTC
 
 Discovered 199 recent items, 10 candidate stories above score 0.45.
@@ -657,31 +693,4 @@ By category: trends 3, suvs 2, motorsport 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-07 03:14 UTC
-
-Discovered 108 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 1 items (2 searches ok, 2 failed, 3 skipped: time limit).
-Room left today: press.autos 9, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.58 | motorcycles | global | press.autos (main) | MV Agusta rejects Asian investors, favours US-backed ownership |
-| 0.57 | trends | IN | press.autos India | Royal Enfield Nears 10 Lakh Unit Sales In FY27 In India |
-| 0.55 | suvs | MY | press.autos (main) | TQ Wuling Darion teased for Malaysia – 7-seat MPV with 2-2-3 seating layout; are we getting EV, PHEV or both? |
-| 0.48 | trends | MY | press.autos (main) | Motor insurance framework needs review to fix claims issues in accidents caused by uninsured vehicles |
-
-By site: press.autos (main) 3, press.autos India 1
-By category: trends 2, motorcycles 1, suvs 1
-- drafted for **press.autos**: MV Agusta backs US investor, rejects Asian offers (WordPress ID 5124, 3 review notes)
-- drafted for **press.autos India**: Royal Enfield sales milestone: 8.65 lakh units sold in FY27 (WordPress ID 1923, 3 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
