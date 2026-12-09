@@ -1,4 +1,25 @@
 <!-- run -->
+# Assistant 2026-12-09 02:11 UTC
+
+**press.autos**: 26 pending engine drafts
+- Porsche Boxster EV prototype spotted ahead of early 2025 launch: SEO 42/100; did: official video embedded (Porsche)
+- Tesla 4680 battery chief leaves as cell output limits production: SEO 58/100
+- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
+- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
+- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
+- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+**press.autos India**: 13 pending engine drafts
+- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
+- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
+- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+
+Drafts checked this run: 13.
+
+<!-- run -->
 # Assistant 2026-12-09 00:47 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -502,18 +523,4 @@ Drafts checked this run: 9.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 5.
-
-<!-- run -->
-# Assistant 2026-12-07 03:48 UTC
-
-**press.autos**: 7 pending engine drafts
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-**press.autos India**: 2 pending engine drafts
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 6.
 
