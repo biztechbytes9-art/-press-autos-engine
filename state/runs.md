@@ -1,4 +1,37 @@
 <!-- run -->
+# Run 2026-12-09 08:04 UTC
+
+Discovered 154 recent items, 7 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 6, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.67 | ev | global | press.autos (main) | 2027 Mercedes-AMG C53 EV – 680 PS performance sedan, 666 km WLTP range, fake gearshifts |
+| 0.62 | ev | IN | press.autos India | Electric 2W Sales Nov 2026 – TVS, Bajaj, Ather, Hero Vida, Ampere, Ola, Rive, Bgauss, Simple |
+| 0.67 | suvs | global | press.autos (main) | 2028 Hyundai Santa Fe Revealed With Massive Design Changes |
+| 0.57 | trends | IN | press.autos India | Toyota Domestic Sales Get Past 3 Lakh Units In CY26 So Far |
+| 0.62 | ev | global | press.autos (main) | Lucid Confirms New Cosmos And Earth EVs Will Cost Less Than $50,000 |
+| 0.60 | tech | global | press.autos (main) | Hyundai Nexo Sets Hydrogen Range Record By Driving 912 Miles On A Single Tank |
+
+By site: press.autos (main) 4, press.autos India 2
+By category: ev 3, suvs 1, trends 1, tech 1
+- drafted for **press.autos**: 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range (WordPress ID 5195, 4 review notes)
+- failed: Electric 2W Sales Nov 2026 – TVS, Bajaj, Ather, Hero Vida, Ampere, Ola, Rive, Bgauss, Simple: Expecting ',' delimiter: line 146 column 35 (char 5967)
+- model page update queued for **Hyundai Santa Fe** (press.autos): 2028 Hyundai Santa Fe Revealed With Massive Design Changes
+- drafted for **press.autos India**: Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed (WordPress ID 1974, 3 review notes)
+- skipped (no readable source): Lucid Confirms New Cosmos And Earth EVs Will Cost Less Than $50,000
+- skipped (no readable source): Hyundai Nexo Sets Hydrogen Range Record By Driving 912 Miles On A Single Tank
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x3), pressroom.toyota.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-09 05:51 UTC
 
 Discovered 162 recent items, 6 candidate stories above score 0.45.
@@ -678,35 +711,6 @@ By category: ev 4, trends 3, motorcycles 2, motorsport 1, commercial 1, tech 1, 
 - drafted for **press.autos**: SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia (WordPress ID 5130, 5 review notes)
 
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x2), insideevs.com (HTTP 403 x2), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-07 07:52 UTC
-
-Discovered 106 recent items, 14 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 8, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | trends | IN | press.autos India | Auto retail sales surge 21% to hit record 41.7 lakh units in November |
-| 0.53 | suvs | global | press.autos (main) | MG Introducing A Hybrid Tiguan-Sized SUV In 2028 And We Spied It |
-| 0.60 | suvs | IN | press.autos India | Honda Flex Fuel Hybrid SUV, CNG SUV Launch Planned – Report |
-| 0.59 | suvs | IN | press.autos India | New Mahindra Compact SUV Based On Vision.S To Arrive In 2027 |
-| 0.57 | ev | IN | press.autos India | New Pluto Electric 3W Scooter Testing Starts In India |
-| 0.56 | commercial | IN | press.autos India | Ashok Leyland to hike prices of medium, heavy and light CVs by up to 2.5% from January |
-| 0.55 | ev | IN | press.autos India | JSW Combat Variant Wise Features, Specs, Colours, Range & More |
-
-By site: press.autos India 6, press.autos (main) 1
-By category: suvs 3, ev 2, trends 1, commercial 1
-- drafted for **press.autos India**: Auto retail sales surge 21% in November 2026, record 41.7 lakh units (WordPress ID 1925, 2 review notes)
-- drafted for **press.autos**: MG hybrid SUV spotted testing in Europe, Tiguan-sized (WordPress ID 5126, 7 review notes)
-- drafted for **press.autos India**: Honda plans mid-size SUV with hybrid and CNG powertrains for India (WordPress ID 1926, 6 review notes)
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
