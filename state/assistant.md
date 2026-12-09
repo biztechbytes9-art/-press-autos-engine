@@ -1,4 +1,22 @@
 <!-- run -->
+# Assistant 2026-12-09 21:52 UTC
+
+**press.autos**: 4 pending engine drafts
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 18 pending engine drafts
+- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
+- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
+- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+
+Drafts checked this run: 10.
+
+<!-- run -->
 # Assistant 2026-12-09 19:58 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -552,16 +570,4 @@ Drafts checked this run: 8.
 **press.autos India**: 6 pending engine drafts
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-07 20:46 UTC
-
-**press.autos**: 14 pending engine drafts
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-**press.autos India**: 6 pending engine drafts
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 4.
 
