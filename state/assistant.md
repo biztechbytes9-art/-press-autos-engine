@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-09 17:17 UTC
+
+**press.autos**: 4 pending engine drafts
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 18 pending engine drafts
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
+- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
+- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
+- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-09 15:26 UTC
 
 **press.autos**: 15 pending engine drafts
@@ -550,17 +573,4 @@ Drafts checked this run: 9.
 - Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-12-07 15:50 UTC
-
-**press.autos**: 14 pending engine drafts
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100; did: 1 Wikimedia Commons photo(s) added with credits
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-**press.autos India**: 6 pending engine drafts
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 5.
 
