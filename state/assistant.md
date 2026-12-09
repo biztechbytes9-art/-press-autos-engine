@@ -1,4 +1,19 @@
 <!-- run -->
+# Assistant 2026-12-09 23:45 UTC
+
+**press.autos**: 4 pending engine drafts
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+**press.autos India**: 18 pending engine drafts
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
+- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 7.
+
+<!-- run -->
 # Assistant 2026-12-09 21:52 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -562,12 +577,4 @@ Drafts checked this run: 8.
 - Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 
 Drafts checked this run: 8.
-
-<!-- run -->
-# Assistant 2026-12-07 21:44 UTC
-
-**press.autos**: 14 pending engine drafts
-**press.autos India**: 6 pending engine drafts
-
-Drafts checked this run: 0.
 
