@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-09 06:25 UTC
+
+**press.autos**: 28 pending engine drafts
+- Perodua QV‑E price and specs revealed as launch hits Seychelles: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time: SEO 58/100
+- Tesla 4680 battery chief leaves as cell output limits production: SEO 58/100
+- Porsche Boxster EV prototype spotted ahead of early 2025 launch: SEO 42/100
+- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
+- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
+- BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charg: SEO 58/100
+- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
+- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
+- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
+- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
+- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
+- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
+- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
+- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
+**press.autos India**: 14 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-09 04:04 UTC
 
 **press.autos**: 27 pending engine drafts
@@ -514,23 +537,6 @@ Drafts checked this run: 9.
 - Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 9.
-
-<!-- run -->
-# Assistant 2026-12-07 08:26 UTC
-
-**press.autos**: 8 pending engine drafts
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
-**press.autos India**: 4 pending engine drafts
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 
 Drafts checked this run: 9.
 
