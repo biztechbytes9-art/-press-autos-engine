@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-09 08:52 UTC
+
+**press.autos**: 29 pending engine drafts
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+- Perodua QV‑E price and specs revealed as launch hits Seychelles: SEO 25/100
+- Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time: SEO 58/100
+- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
+- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
+- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
+- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
+- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
+- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+**press.autos India**: 15 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-09 06:25 UTC
 
 **press.autos**: 28 pending engine drafts
@@ -520,23 +543,6 @@ Drafts checked this run: 12.
 - Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
 - Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 9.
-
-<!-- run -->
-# Assistant 2026-12-07 10:00 UTC
-
-**press.autos**: 10 pending engine drafts
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 5 pending engine drafts
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 9.
 
