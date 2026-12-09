@@ -1,4 +1,17 @@
 <!-- run -->
+# Assistant 2026-12-09 19:58 UTC
+
+**press.autos**: 4 pending engine drafts
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+**press.autos India**: 18 pending engine drafts
+- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
+- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
+- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
+
+Drafts checked this run: 5.
+
+<!-- run -->
 # Assistant 2026-12-09 18:45 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -551,21 +564,4 @@ Drafts checked this run: 0.
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
 
 Drafts checked this run: 4.
-
-<!-- run -->
-# Assistant 2026-12-07 18:48 UTC
-
-**press.autos**: 14 pending engine drafts
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 6 pending engine drafts
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 9.
 
