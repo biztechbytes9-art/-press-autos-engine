@@ -1,4 +1,37 @@
 <!-- run -->
+# Run 2026-12-09 13:55 UTC
+
+Discovered 173 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 1, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | motorcycles | IN | press.autos India | KTM 160 Duke Reached Showrooms With Quickshifter, TCS – Launch Soon |
+| 0.59 | ev | global | press.autos (main) | Rolls-Royce Unveils Ultra-Rare Spectre Inspired By A Record-Breaking Jet |
+| 0.58 | ev | MY | press.autos (main) | Bomba recorded four EV fires during charging from 2023 to September 2026 – two in Terengganu |
+| 0.58 | ev | CN | press.autos (main) | Xiaomi Wants Its New SU7 Ultra To Set An Even Faster Nürburgring Lap Time |
+| 0.55 | commercial | global | press.autos (main) | Woolworths goes green with 41 new electric delivery vans |
+| 0.54 | motorsport | global | press.autos (main) | George Russell buoyed by late form in F1 2026 – even if results don't show |
+| 0.53 | motorcycles | GB | press.autos (main) | Motorcycles of Manchester File For Bankruptcy After Being Sued By Yamaha |
+| 0.53 | motorsport | global | press.autos (main) | All F1 2027 race start times in full |
+
+By site: press.autos (main) 7, press.autos India 1
+By category: ev 3, motorcycles 2, motorsport 2, commercial 1
+- drafted for **press.autos India**: KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms (WordPress ID 1978, 6 review notes)
+- skipped (no readable source): Rolls-Royce Unveils Ultra-Rare Spectre Inspired By A Record-Breaking Jet
+- drafted for **press.autos**: Bomba records four EV charging fires in Malaysia from 2023 to September 2026 (WordPress ID 5209, 3 review notes)
+- skipped (same model as a story in the last 48 hours): George Russell buoyed by late form in F1 2026 – even if results don't show
+
+Source pages that couldn't be read: motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-09 11:59 UTC
 
 Discovered 162 recent items, 14 candidate stories above score 0.45.
@@ -675,36 +708,4 @@ Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 20 stories in the last 30 h
 ### press.autos India: 28 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-07 13:34 UTC
-
-Discovered 144 recent items, 15 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 3, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.59 | trends | IN | press.autos India | Car Retail Sales Nov 2026 – Maruti, Tata, Mahindra, Hyundai, Kia, Toyota, Skoda VW, MG, BMW, Mercedes |
-| 0.59 | motorsport | global | press.autos (main) | Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle |
-| 0.55 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS125 UG TFT Reach Dealers – Launch Soon |
-| 0.56 | suvs | global | press.autos (main) | BMW Alpina B7 and XB7 Confirmed for 2027, B7 to Arrive First |
-| 0.48 | motorcycles | IN | press.autos India | TVS Jupiter 125 Gets ABS, New Colour & More Features At Rs. 96,900 |
-| 0.53 | commercial | US | press.autos (main) | AEV Turns Four Heavy-Duty Trucks Into Turnkey Hunting Rigs |
-| 0.47 | suvs | IN | press.autos India | Honda Avancier India Launch Expected in 2027, Could Rival Fortuner |
-| 0.53 | motorsport | global | press.autos (main) | Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship |
-| 0.53 | motorsport | global | press.autos (main) | Max Verstappen: "I'm not touching this car ever again, maybe only to clean it" |
-| 0.48 | motorcycles | US | press.autos (main) | Arctic Cat Was Just Given $5 Million From The State Of Minnesota To Keep Doing What It's Doing |
-
-By site: press.autos (main) 6, press.autos India 4
-By category: motorsport 3, motorcycles 3, suvs 2, trends 1, commercial 1
-- waiting: press.autos — 500 Server Error: Internal Server Error for url: https://press.autos/wp-json/wp/v2/users/me?context=edit Stories for it are kept and retried next run.
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
