@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-09 03:29 UTC
+
+Discovered 178 recent items, 4 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 1 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.59 | suvs | MY | press.autos (main) | Proton Saga Cross/X30 i-HEV confirmed with 8.65-sec 0-100 km/h time, dedicated liquid cooling for hybrid battery |
+| 0.54 | ev | IN | press.autos India | Mahindra XEV 9e STILUXE Sixth Sense Feature – First In India |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: suvs 1, ev 1
+- drafted for **press.autos**: Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time (WordPress ID 5187, 4 review notes)
+- model page update queued for **Mahindra XEV 9e Stiluxe** (press.autos India): Mahindra XEV 9e STILUXE Sixth Sense Feature – First In India
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-09 01:38 UTC
 
 Discovered 194 recent items, 12 candidate stories above score 0.45.
@@ -664,33 +687,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 ## press.autos guides
 
 - skipped 'BH series registration: eligibility, road tax and how to apply': official sources could not be read (morth.gov.in, pib.gov.in). Check the URLs in config.yaml.
-
-<!-- run -->
-# Run 2026-12-07 05:29 UTC
-
-Discovered 100 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 8, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | motorsport | global | press.autos (main) | Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list |
-| 0.59 | trends | IN | press.autos India | Top 10 EV Brands Nov 2026 – Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai |
-| 0.59 | trends | IN | press.autos India | In a first, Maruti’s local sales cross 2mn, small cars set for growth after 4 years |
-| 0.58 | suvs | IN | press.autos India | Honda Flex Fuel Hybrid SUV, CNG SUV Launch Planned – Report |
-| 0.53 | trends | IN | press.autos India | Top 25 Car Exports Oct 2026 – Fronx, Jimny, i10, eVitara, Verna, Virtus, Magnite, Sonet, XUV3XO, Sunny |
-| 0.50 | suvs | IN | press.autos India | Honda Avancier India Launch Expected in 2027, Could Rival Fortuner |
-
-By site: press.autos India 5, press.autos (main) 1
-By category: trends 3, suvs 2, motorsport 1
-- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
-- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
