@@ -1,4 +1,19 @@
 <!-- run -->
+# Assistant 2026-12-09 18:45 UTC
+
+**press.autos**: 4 pending engine drafts
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+**press.autos India**: 18 pending engine drafts
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
+- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
+- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
+
+Drafts checked this run: 7.
+
+<!-- run -->
 # Assistant 2026-12-09 17:17 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -553,24 +568,4 @@ Drafts checked this run: 4.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 9.
-
-<!-- run -->
-# Assistant 2026-12-07 17:46 UTC
-
-**press.autos**: 15 pending engine drafts
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
-**press.autos India**: 6 pending engine drafts
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-
-Drafts checked this run: 12.
 
