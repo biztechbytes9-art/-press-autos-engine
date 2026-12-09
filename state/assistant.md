@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-09 11:28 UTC
+
+**press.autos**: 32 pending engine drafts
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Johan Kristoffersson to enter 2027 Dakar Rally in Toyota Hilux for SVR: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+- Perodua QV‑E price and specs revealed as launch hits Seychelles: SEO 25/100
+- Tesla 4680 battery chief leaves as cell output limits production: SEO 58/100
+- Porsche Boxster EV prototype spotted ahead of early 2025 launch: SEO 42/100
+- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
+- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
+- BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charg: SEO 58/100
+- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
+- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
+- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
+- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
+- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
+**press.autos India**: 15 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-09 08:52 UTC
 
 **press.autos**: 29 pending engine drafts
@@ -528,21 +551,4 @@ Drafts checked this run: 6.
 - Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-12-07 11:43 UTC
-
-**press.autos**: 12 pending engine drafts
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-**press.autos India**: 6 pending engine drafts
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 9.
 
