@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-09 04:04 UTC
+
+**press.autos**: 27 pending engine drafts
+- Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time: SEO 58/100
+- Tesla 4680 battery chief leaves as cell output limits production: SEO 58/100
+- Porsche Boxster EV prototype spotted ahead of early 2025 launch: SEO 42/100
+- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
+- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
+- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
+- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
+- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
+- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
+- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
+**press.autos India**: 13 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-09 02:11 UTC
 
 **press.autos**: 26 pending engine drafts
@@ -510,17 +533,4 @@ Drafts checked this run: 9.
 - Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 
 Drafts checked this run: 9.
-
-<!-- run -->
-# Assistant 2026-12-07 05:54 UTC
-
-**press.autos**: 7 pending engine drafts
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 2 pending engine drafts
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 5.
 
