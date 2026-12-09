@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-09 15:52 UTC
+
+Discovered 184 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-09 15:23 UTC
 
 ## press.autos social sharing
@@ -667,45 +677,4 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 20 stories in the last 30 h
 ### press.autos India: 28 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-07 15:22 UTC
-
-Discovered 167 recent items, 21 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 7 items (2 searches ok, 2 failed, 3 skipped: time limit).
-Room left today: press.autos 3, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.71 | trends | IN | press.autos India | India Electric Car Registrations Surge 95 . 5 % To 33 , 420 Units In November ; Tata Motors Leads EV Market |
-| 0.66 | motorsport | global | press.autos (main) | Audi to build new engine for F1 2028 amid plan to become title contender in 2030 |
-| 0.62 | trends | IN | press.autos India | Car Retail Sales Nov 2026 – Maruti, Tata, Mahindra, Hyundai, Kia, Toyota, Skoda VW, MG, BMW, Mercedes |
-| 0.60 | motorcycles | global | press.autos (main) | Meet the Turbocharged Scooter Concept That’s Faster Than A Miata |
-| 0.54 | ev | IN | press.autos India | BMW Alpina B7 and XB7 Confirmed for 2027, B7 to Arrive First |
-| 0.58 | ev | global | press.autos (main) | 'We Wanted To Keep It Affordable:' The Next Corolla Won't Go Hybrid-Only |
-| 0.50 | trends | IN | press.autos India | Top 10 EV Brands Nov 2026 – Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai |
-| 0.57 | tech | global | press.autos (main) | GM Thinks Heat From EV Brakes Could Boost Winter Range |
-| 0.48 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS125 UG TFT Reach Dealers – Launch Soon |
-| 0.54 | motorcycles | US | press.autos (main) | Buell's Prices For Its 175-Horsepower Super Cruisers Aren't That Bad |
-| 0.46 | suvs | IN | press.autos India | Honda Avancier India Launch Expected in 2027, Could Rival Fortuner |
-| 0.54 | motorsport | global | press.autos (main) | Wayne Taylor Racing confirms 2027 IMSA GTD lineup with new Lamborghini Temerario GT3 |
-| 0.41 | motorcycles | IN | press.autos India | TVS Jupiter 125 Gets ABS, New Colour & More Features At Rs. 96,900 |
-
-By site: press.autos India 7, press.autos (main) 6
-By category: motorcycles 4, trends 3, motorsport 2, ev 2, tech 1, suvs 1
-- drafted for **press.autos**: Audi to develop new Formula 1 engine for 2028 season (WordPress ID 5137, 2 review notes)
-- skipped (no readable source): Meet the Turbocharged Scooter Concept That’s Faster Than A Miata
-- skipped (no readable source): 'We Wanted To Keep It Affordable:' The Next Corolla Won't Go Hybrid-Only
-- skipped (same model as a story in the last 48 hours): Top 10 EV Brands Nov 2026 – Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai
-- skipped (no readable source): GM Thinks Heat From EV Brakes Could Boost Winter Range
-- skipped (no readable source): Buell's Prices For Its 175-Horsepower Super Cruisers Aren't That Bad
-- drafted for **press.autos**: Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3 (WordPress ID 5138, 5 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x2), rideapart.com (HTTP 403 x2).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
