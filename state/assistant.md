@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-09 13:08 UTC
+
+**press.autos**: 33 pending engine drafts
+- Formula E launches Women’s Driver Programme for 2027 season: SEO 25/100
+- Johan Kristoffersson to enter 2027 Dakar Rally in Toyota Hilux for SVR: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+- Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time: SEO 58/100
+- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
+- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
+- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
+- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
+- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
+- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
+- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
+- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
+- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
+**press.autos India**: 17 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-09 11:28 UTC
 
 **press.autos**: 32 pending engine drafts
@@ -531,24 +554,4 @@ Drafts checked this run: 5.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 6.
-
-<!-- run -->
-# Assistant 2026-12-07 12:46 UTC
-
-**press.autos**: 12 pending engine drafts
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-- Lifetime transmission fluid may still need changes under hard use: SEO 42/100
-**press.autos India**: 6 pending engine drafts
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-
-Drafts checked this run: 12.
 
