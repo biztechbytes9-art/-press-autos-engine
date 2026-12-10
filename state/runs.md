@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-10 15:57 UTC
+
+Discovered 195 recent items, 20 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 6 items (2 searches ok, 3 failed, 2 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-10 15:26 UTC
 
 ## press.autos social sharing
@@ -627,39 +637,4 @@ Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 1 stories in the last 30 h
 ### press.autos India: 15 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-08 15:21 UTC
-
-Discovered 196 recent items, 15 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 3, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | trends | IN | press.autos India | Electric Car Sales Nov 2026 – Tata, Mahindra, MG, Kia, VinFast, Maruti, BYD, Hyundai, BMW, Tesla, Mercedes |
-| 0.62 | ev | MY | press.autos (main) | Gentari and BYD launch Malaysia’s first dedicated fuel station-style BYD Flash Charging hub at Petronas KLIA2 |
-| 0.53 | tech | IN | press.autos India | Exclusive: Forvia Hella to Invest €100 million in manufacturing in India; to enter the OEM lighting business |
-| 0.60 | ev | global | press.autos (main) | Lexus' Next Four Models Will Be Hybrid And EV Only |
-| 0.50 | motorcycles | IN | press.autos India | Bajaj Pulsar NS125 With USD Forks, Rear Disc Showcased On Official Website |
-| 0.58 | motorsport | global | press.autos (main) | Supercars champion Broc Feeney to race NASCAR Cup in multi-year deal |
-| 0.56 | motorsport | global | press.autos (main) | Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue |
-| 0.55 | tech | US | press.autos (main) | Tesla Loses Another Senior Executive As Battery Production Chief Departs: Report |
-| 0.54 | trends | MY | press.autos (main) | Gov’t sticking with SST, not GST – how car prices moved the last two times Malaysia switched taxes |
-
-By site: press.autos (main) 6, press.autos India 3
-By category: trends 2, ev 2, tech 2, motorsport 2, motorcycles 1
-- drafted for **press.autos**: BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charger (WordPress ID 5173, 5 review notes)
-- skipped (no readable source): Lexus' Next Four Models Will Be Hybrid And EV Only
-- model page update queued for **Ford Mustang** (press.autos) (new page created, pending): Supercars champion Broc Feeney to race NASCAR Cup in multi-year deal
-- skipped (same model as a story in the last 48 hours): Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue
-- skipped (no readable source): Tesla Loses Another Senior Executive As Battery Production Chief Departs: Report
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x2).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
