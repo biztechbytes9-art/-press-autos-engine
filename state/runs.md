@@ -1,4 +1,42 @@
 <!-- run -->
+# Run 2026-12-10 10:20 UTC
+
+Discovered 165 recent items, 17 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 4, press.autos India 1. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | ev | global | press.autos (main) | BYD Sealion 8 spotted without camo in Malaysia – EV version sighted; seven-seat SUV launching on Dec 17 |
+| 0.57 | commercial | IN | press.autos India | CV Retail Sales Nov 2026 – Tata, Mahindra, Ashok Leyland, VECV, Maruti, Daimler, Force |
+| 0.59 | ev | global | press.autos (main) | Canada’s Largest Railway Company Just Got Its First Battery-Powered Locomotive |
+| 0.46 | tech | IN | press.autos India | Mahindra’s New SixthSense Drive Can Anticipate Speed Breakers & Sharp Curves |
+| 0.59 | ev | global | press.autos (main) | KGM Rexton PHEV revealed – Chery Tiggo 9-based, up to 141 km EV range, 464 PS AWD; Korea in Jan |
+| 0.58 | trends | global | press.autos (main) | Honda names Mahito Shikama as Global CEO, succeeding Toshihiro Mibe from April 2027 |
+| 0.56 | motorsport | global | press.autos (main) | Grosjean on IndyCar exit: "Time to leave the seat to someone else" |
+| 0.55 | motorsport | global | press.autos (main) | "Quite obvious" where Ferrari must improve for F1 2027 - Vasseur |
+| 0.54 | trends | MY | press.autos (main) | Malaysia EV car sales in November 2026 – Perodua QV-E jumps to third with its best month yet |
+| 0.51 | suvs | global | press.autos (main) | New Hyundai Santa Fe Revealed With Massive Styling Changes |
+| 0.49 | motorsport | global | press.autos (main) | Audi DTM comeback: Could three R8 LMS GT3s race in 2027? |
+| 0.49 | motorsport | global | press.autos (main) | Genesis continues GT3 project but makes no firm plans for its future |
+
+By site: press.autos (main) 10, press.autos India 2
+By category: motorsport 4, ev 3, trends 2, commercial 1, tech 1, suvs 1
+- drafted for **press.autos**: BYD Sealion 8 launches in Malaysia on 17 December 2026 (WordPress ID 5478, 3 review notes)
+- drafted for **press.autos India**: India commercial vehicle sales 99,769 in November 2026 (WordPress ID 2028, 10 review notes)
+- skipped (no readable source): Canada’s Largest Railway Company Just Got Its First Battery-Powered Locomotive
+- skipped (no readable source): Honda names Mahito Shikama as Global CEO, succeeding Toshihiro Mibe from April 2027
+- drafted for **press.autos**: Romain Grosjean announces retirement from IndyCar after 2026 season (WordPress ID 5480, 4 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-10 08:12 UTC
 
 Discovered 163 recent items, 17 candidate stories above score 0.45.
@@ -639,42 +677,4 @@ By category: tech 2, motorsport 1, motorcycles 1, suvs 1, commercial 1, trends 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-08 09:29 UTC
-
-Discovered 172 recent items, 14 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | ev | global | press.autos (main) | VW Developed EV Tech For China. Its Electric Golf Could Use It Too |
-| 0.49 | trends | IN | press.autos India | Kia Crosses 3 Lakh Sales In CY2026 – New Seltos Key To Growth |
-| 0.64 | ev | global | press.autos (main) | The 2027 BMW i3 Costs Less Than A Comparable Gas-Powered 3 Series |
-| 0.63 | ev | CN | press.autos (main) | 2027 Voyah Taishan BEV launched in China – 646 PS, 120 kWh, 705 km CLTC range, 429,900 yuan (RM268k) |
-| 0.60 | motorsport | global | press.autos (main) | Rossi announces Bathurst 12 Hour return for 2027 |
-| 0.58 | suvs | global | press.autos (main) | Toyota Is Keeping The 42-Year-Old Land Cruiser Alive With Animal Fat And Used Cooking Oil |
-| 0.54 | motorsport | global | press.autos (main) | Super Formula champion becomes latest Toyota star to make F2 switch |
-| 0.54 | motorsport | global | press.autos (main) | Toyota star Sho Tsuboi secures Formula 2 move with Prema |
-| 0.54 | ev | TH | press.autos (main) | Honda WN7 electric big bike goes on sale in Thailand – 50 kW, 156 km range, RM85,000 |
-| 0.54 | tech | global | press.autos (main) | Your EV is more than a vehicle: It could become a data business |
-| 0.47 | trends | MY | press.autos (main) | Jetour Malaysia posts 381% growth, over 13k deliveries in 2026 – premium models and further exports in 2027 |
-| 0.47 | trends | LK | press.autos (main) | Made-In-India Skoda Kylaq, Kushaq & Slavia Go On Sale In Sri Lanka |
-
-By site: press.autos (main) 11, press.autos India 1
-By category: ev 4, trends 3, motorsport 3, suvs 1, tech 1
-- skipped (no readable source): VW Developed EV Tech For China. Its Electric Golf Could Use It Too
-- drafted for **press.autos India**: Kia sales India cross 3‑lakh units in 2026, Seltos drives growth (WordPress ID 1965, 8 review notes)
-- skipped (no readable source): The 2027 BMW i3 Costs Less Than A Comparable Gas-Powered 3 Series
-- drafted for **press.autos**: Voyah Taishan BEV launches in China with 646 PS and 705 km range (WordPress ID 5160, 3 review notes)
-- drafted for **press.autos**: Valentino Rossi to race in 2027 Bathurst 12 Hour event (WordPress ID 5162, 2 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x2), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
