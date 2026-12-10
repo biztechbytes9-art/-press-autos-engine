@@ -1,4 +1,44 @@
 <!-- run -->
+# Run 2026-12-10 12:02 UTC
+
+Discovered 168 recent items, 17 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 2, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.67 | ev | KR | press.autos (main) | KGM Rexton PHEV revealed – Chery Tiggo 9-based, up to 141 km EV range, 464 PS AWD; Korea in Jan |
+| 0.58 | trends | IN | press.autos India | JSW Group raises stake in MG Motor India to 47.5% with ₹1,750 crore investment: Report |
+| 0.66 | trends | global | press.autos (main) | Honda appoints Mahito Shikama as new president, CEO beginning April 1, 2027 – succeeds Toshihiro Mibe |
+| 0.52 | suvs | IN | press.autos India | Honda Planning New Creta Rival With Flex-Fuel Hybrid & CNG Variants |
+| 0.63 | motorsport | global | press.autos (main) | Why Max Verstappen is skipping Daytona test before Rolex 24 debut |
+| 0.51 | suvs | IN | press.autos India | New Hyundai Santa Fe Revealed With Massive Styling Changes |
+| 0.61 | ev | global | press.autos (main) | Rolls-Royce Spectre Black Badge Airspeed Unveiled, Limited to 24 Units |
+| 0.50 | tech | IN | press.autos India | Mahindra’s New SixthSense Drive Can Anticipate Speed Breakers & Sharp Curves |
+| 0.58 | trends | MY | press.autos (main) | Malaysia EV car sales in November 2026 – Perodua QV-E jumps to third with its best month yet |
+| 0.57 | ev | DE | press.autos (main) | Mercedes E-Class Electric Faces The Cold As Europe's EV Market Heats Up |
+| 0.53 | motorsport | global | press.autos (main) | "Quite obvious" where Ferrari must improve for F1 2027 - Vasseur |
+| 0.53 | ev | global | press.autos (main) | Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase |
+| 0.53 | motorsport | global | press.autos (main) | Jorge Martin: ‘Francesco Bagnaia has no idea how strong a rival he will face at Aprilia’ |
+| 0.53 | motorsport | global | press.autos (main) | Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy” |
+| 0.53 | trends | MY | press.autos (main) | Malaysia EV brand sales in November 2026 – Tesla bounces back into the top three |
+
+By site: press.autos (main) 11, press.autos India 4
+By category: ev 4, trends 4, motorsport 4, suvs 2, tech 1
+- drafted for **press.autos**: KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD (WordPress ID 5481, 6 review notes)
+- drafted for **press.autos**: Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut (WordPress ID 5483, 4 review notes)
+- model page update queued for **Hyundai Santa Fe** (press.autos): New Hyundai Santa Fe Revealed With Massive Styling Changes
+- skipped (same model as a story in the last 48 hours): Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy”
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x2).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-10 10:20 UTC
 
 Discovered 165 recent items, 17 candidate stories above score 0.45.
@@ -644,37 +684,4 @@ By category: motorcycles 3, trends 2, tech 1, motorsport 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x2).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-08 11:13 UTC
-
-Discovered 176 recent items, 10 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | motorsport | global | press.autos (main) | WEC announces entry list for 2027 as Ford and McLaren join Hypercar |
-| 0.53 | motorcycles | IN | press.autos India | India Bike Week 2026 Wraps Up: Italjet, Harley-Davidson, Triumph and More |
-| 0.56 | suvs | US | press.autos (main) | Dodge Recalls 15 Durangos With The Wrong Engine, Risking Sudden Power Loss |
-| 0.53 | tech | global | press.autos (main) | BMW And Mini Bring Apple Music To 2 Million Cars Without An iPhone |
-| 0.49 | commercial | global | press.autos (main) | Toyota Has A Clever Idea For Making Truck Beds More Useful |
-| 0.47 | tech | global | press.autos (main) | Your EV is more than a vehicle: It could become a data business |
-| 0.45 | trends | LK | press.autos (main) | Made-In-India Skoda Kylaq, Kushaq & Slavia Go On Sale In Sri Lanka |
-
-By site: press.autos (main) 6, press.autos India 1
-By category: tech 2, motorsport 1, motorcycles 1, suvs 1, commercial 1, trends 1
-- drafted for **press.autos**: 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar (WordPress ID 5165, 5 review notes)
-- skipped (no readable source): Dodge Recalls 15 Durangos With The Wrong Engine, Risking Sudden Power Loss
-- skipped (no readable source): BMW And Mini Bring Apple Music To 2 Million Cars Without An iPhone
-- skipped (no readable source): Toyota Has A Clever Idea For Making Truck Beds More Useful
-- drafted for **press.autos**: Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka (WordPress ID 5167, 4 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
