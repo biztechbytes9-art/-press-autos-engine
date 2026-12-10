@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-10 05:28 UTC
+
+**press.autos**: 7 pending engine drafts
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
+- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+**press.autos India**: 21 pending engine drafts
+- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100; did: 1 Wikimedia Commons photo(s) added with credits
+- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
+- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
+- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-10 03:26 UTC
 
 **press.autos**: 6 pending engine drafts
@@ -565,17 +588,4 @@ Drafts checked this run: 10.
 - Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 
 Drafts checked this run: 10.
-
-<!-- run -->
-# Assistant 2026-12-08 02:08 UTC
-
-**press.autos**: 14 pending engine drafts
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-**press.autos India**: 7 pending engine drafts
-- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 8/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 5.
 
