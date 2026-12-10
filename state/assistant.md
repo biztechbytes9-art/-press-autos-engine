@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-10 22:00 UTC
+
+**press.autos**: 14 pending engine drafts
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
+- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 24 pending engine drafts
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-10 20:15 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -568,25 +591,6 @@ Drafts checked this run: 15.
 - Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
 - Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 11.
-
-<!-- run -->
-# Assistant 2026-12-08 14:50 UTC
-
-**press.autos**: 21 pending engine drafts
-- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
-- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
-- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
-- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-**press.autos India**: 12 pending engine drafts
-- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
-- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 11.
 
