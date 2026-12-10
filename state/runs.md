@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-10 16:22 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 40 stories in the last 30 h
+### press.autos India: 30 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-10 15:57 UTC
 
 Discovered 195 recent items, 20 candidate stories above score 0.45.
@@ -620,16 +630,6 @@ Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-08 16:52 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 1 stories in the last 30 h
-### press.autos India: 15 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-08 15:43 UTC
 
 ## press.autos social sharing
 
