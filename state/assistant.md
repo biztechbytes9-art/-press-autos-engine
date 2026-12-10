@@ -1,4 +1,17 @@
 <!-- run -->
+# Assistant 2026-12-10 00:57 UTC
+
+**press.autos**: 4 pending engine drafts
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+**press.autos India**: 18 pending engine drafts
+- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
+- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
+- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
+
+Drafts checked this run: 5.
+
+<!-- run -->
 # Assistant 2026-12-09 23:45 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -559,22 +572,6 @@ Drafts checked this run: 5.
 **press.autos India**: 6 pending engine drafts
 - Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 8.
-
-<!-- run -->
-# Assistant 2026-12-07 22:48 UTC
-
-**press.autos**: 14 pending engine drafts
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-**press.autos India**: 6 pending engine drafts
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 
 Drafts checked this run: 8.
 
