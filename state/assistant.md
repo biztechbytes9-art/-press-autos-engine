@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-10 09:49 UTC
+
+**press.autos**: 10 pending engine drafts
+- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 23 pending engine drafts
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
+- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
+- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-10 07:24 UTC
 
 **press.autos**: 8 pending engine drafts
@@ -572,22 +595,4 @@ Drafts checked this run: 15.
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
 
 Drafts checked this run: 7.
-
-<!-- run -->
-# Assistant 2026-12-08 04:51 UTC
-
-**press.autos**: 14 pending engine drafts
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 8 pending engine drafts
-- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
-- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 8/100
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 10.
 
