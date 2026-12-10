@@ -1,4 +1,24 @@
 <!-- run -->
+# Assistant 2026-12-10 03:26 UTC
+
+**press.autos**: 6 pending engine drafts
+- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
+- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 19 pending engine drafts
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
+- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
+- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
+- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
+- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
+- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
+- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
+- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
+
+Drafts checked this run: 12.
+
+<!-- run -->
 # Assistant 2026-12-10 00:57 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -558,20 +578,4 @@ Drafts checked this run: 10.
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
 
 Drafts checked this run: 5.
-
-<!-- run -->
-# Assistant 2026-12-08 00:40 UTC
-
-**press.autos**: 14 pending engine drafts
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 6 pending engine drafts
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 8.
 
