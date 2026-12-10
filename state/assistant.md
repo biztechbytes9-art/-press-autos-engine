@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-10 20:15 UTC
+
+- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
+- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-10 18:15 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -581,27 +589,4 @@ Drafts checked this run: 11.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 11.
-
-<!-- run -->
-# Assistant 2026-12-08 12:53 UTC
-
-**press.autos**: 20 pending engine drafts
-- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
-- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
-- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
-- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-**press.autos India**: 12 pending engine drafts
-
-Drafts checked this run: 15.
 
