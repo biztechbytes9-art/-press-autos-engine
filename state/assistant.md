@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-10 12:21 UTC
+
+**press.autos**: 14 pending engine drafts
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
+- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
+**press.autos India**: 24 pending engine drafts
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
+- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-10 09:49 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -580,19 +603,4 @@ Drafts checked this run: 13.
 - India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-08 06:48 UTC
-
-**press.autos**: 15 pending engine drafts
-- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-**press.autos India**: 9 pending engine drafts
-- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 7.
 
