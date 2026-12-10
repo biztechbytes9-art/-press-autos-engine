@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-10 14:45 UTC
+
+**press.autos**: 14 pending engine drafts
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 24 pending engine drafts
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
+- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-10 12:21 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -580,27 +603,4 @@ Drafts checked this run: 14.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 13.
-
-<!-- run -->
-# Assistant 2026-12-08 08:51 UTC
-
-**press.autos**: 16 pending engine drafts
-- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
-- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-**press.autos India**: 11 pending engine drafts
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
-
-Drafts checked this run: 15.
 
