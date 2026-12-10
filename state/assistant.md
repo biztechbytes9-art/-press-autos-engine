@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-10 16:25 UTC
+
+**press.autos**: 14 pending engine drafts
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
+- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
+**press.autos India**: 24 pending engine drafts
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
+- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-10 14:45 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -582,25 +605,4 @@ Drafts checked this run: 15.
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
 
 Drafts checked this run: 14.
-
-<!-- run -->
-# Assistant 2026-12-08 10:43 UTC
-
-**press.autos**: 18 pending engine drafts
-- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
-- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
-- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
-- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
-**press.autos India**: 12 pending engine drafts
-- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
-- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100; did: 1 Wikimedia Commons photo(s) added with credits
-- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
-- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100; did: official photo set as featured image (Image: Mahindra)
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 13.
 
