@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-10 13:59 UTC
+
+Discovered 182 recent items, 22 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
+Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+Daily limits reached; nothing to do.
+
+<!-- run -->
 # Run 2026-12-10 12:02 UTC
 
 Discovered 168 recent items, 17 candidate stories above score 0.45.
@@ -652,36 +662,4 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 1 stories in the last 30 h
 ### press.autos India: 15 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-08 13:31 UTC
-
-Discovered 185 recent items, 18 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 4, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | trends | IN | press.autos India | Electric Car Sales Nov 2026 – Tata, Mahindra, MG, Kia, VinFast, Maruti, BYD, Hyundai, BMW, Tesla, Mercedes |
-| 0.64 | trends | EU | press.autos (main) | Europe’s EV Boom Hits New Milestone With Record Market Share |
-| 0.57 | motorcycles | IN | press.autos India | Bajaj Pulsar NS125 With USD Forks, Rear Disc Showcased On Official Website |
-| 0.64 | motorcycles | global | press.autos (main) | Kawasaki Has Its Own Electronic Clutch System Coming. It's Called Smartride |
-| 0.55 | tech | IN | press.autos India | Exclusive: Forvia Hella to Invest €100 million in manufacturing in India; to enter the OEM lighting business |
-| 0.59 | motorsport | global | press.autos (main) | McLaren pivots away from F2 in junior programme overhaul for 2027 |
-| 0.53 | motorcycles | global | press.autos (main) | This Mini Sportbike Has Winglets And Traction Control. Because Why Not? |
-
-By site: press.autos (main) 4, press.autos India 3
-By category: motorcycles 3, trends 2, tech 1, motorsport 1
-- skipped (no readable source): Europe’s EV Boom Hits New Milestone With Record Market Share
-- skipped (no readable source): Kawasaki Has Its Own Electronic Clutch System Coming. It's Called Smartride
-- drafted for **press.autos**: McLaren junior programme 2027 overhaul shifts focus away from F2 (WordPress ID 5171, 2 review notes)
-- skipped (no readable source): This Mini Sportbike Has Winglets And Traction Control. Because Why Not?
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x2).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
