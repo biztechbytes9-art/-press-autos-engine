@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-10 05:59 UTC
+
+Discovered 162 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 7, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.61 | trends | IN | press.autos India | Top 10 Car Brands In Retail Sales Nov 2026 – Maruti, Tata, Mahindra, Hyundai, Kia |
+| 0.53 | reviews | global | press.autos (main) | Here's Maserati's New Grille-Less Gullwing Sports Car Before You're Meant To See It |
+| 0.56 | tech | IN | press.autos India | Mahindra’s New SixthSense Drive Can Anticipate Speed Breakers & Sharp Curves |
+| 0.53 | trends | MX | press.autos (main) | Proton Saga will be exported to Mexico, rebadged as a Geely – P1 profits from homegrown AMA platform’s IP |
+| 0.48 | trends | IN | press.autos India | VinFast India CEO Tapan Ghosh takes on expanded role as Director – Overseas Automotive Sales |
+
+By site: press.autos India 3, press.autos (main) 2
+By category: trends 3, reviews 1, tech 1
+- drafted for **press.autos India**: India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads (WordPress ID 2024, 5 review notes)
+- drafted for **press.autos**: Maserati unveils grille-less gullwing concept ahead of live webcast (WordPress ID 5470, 5 review notes)
+- model page update queued for **Proton Saga** (press.autos) (new page created, pending): Proton Saga will be exported to Mexico, rebadged as a Geely – P1 profits from homegrown AMA platform’s IP
+- skipped (no readable source): VinFast India CEO Tapan Ghosh takes on expanded role as Director – Overseas Automotive Sales
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-10 04:00 UTC
 
 Discovered 171 recent items, 8 candidate stories above score 0.45.
@@ -640,31 +670,4 @@ By category: trends 4, ev 2, suvs 2, motorsport 1, tech 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), tvsmotor.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-08 05:24 UTC
-
-Discovered 172 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.63 | motorcycles | IN | press.autos India | 2027 Triumph Bonneville T100 India Launch Price Rs 9.69 L – Cheaper By Rs 1.16 L |
-| 0.58 | used-cars | MY | press.autos (main) | Gov’t looking into development of a standardised battery health assessment mechanism for used EVs – MITI |
-| 0.56 | ev | IN | press.autos India | Honda Alpha EV Variant-Wise Features – Full Details, Walkaround |
-| 0.54 | trends | MY | press.autos (main) | Perodua’s order book down 67% YoY to 30,000 bookings, considering forming its own financing arm – report |
-| 0.49 | motorcycles | ID | press.autos (main) | Yamaha MX King 150 gets three new colours in Indonesia, priced from RM8,000 |
-
-By site: press.autos (main) 3, press.autos India 2
-By category: motorcycles 2, used-cars 1, ev 1, trends 1
-- drafted for **press.autos India**: Triumph Bonneville T100 price drops to Rs 9.69 lakh in India (WordPress ID 1954, 5 review notes)
-- drafted for **press.autos**: Malaysia to launch standardised battery health assessment for used EVs (WordPress ID 5156, 5 review notes)
-- model page update queued for **Honda Alpha** (press.autos India): Honda Alpha EV Variant-Wise Features – Full Details, Walkaround
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
