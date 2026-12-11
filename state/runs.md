@@ -1,4 +1,38 @@
 <!-- run -->
+# Run 2026-12-11 10:03 UTC
+
+Discovered 154 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 4, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | suvs | US | press.autos (main) | Nissan Teases 2029 Xterra, Frontier, And Unnamed Body-On-Frame SUV As Part Of U.S. Investment |
+| 0.63 | ev | IN | press.autos India | Mahindra And Hyundai To Launch New Electric Cars Soon |
+| 0.64 | motorsport | global | press.autos (main) | McLaren "all in" on Mercedes V8 engines for F1 2030 |
+| 0.56 | motorsport | IN | press.autos India | TVS To Become First Indian Brand To Enter Moto2, Buys 50% Stake In REDS Racing |
+| 0.59 | suvs | US | press.autos (main) | Infiniti Prepping Rogue Hybrid-Based E-Power Variant Plus Two Dedicated Body-On-Frame SUVs |
+| 0.59 | motorsport | global | press.autos (main) | McLaren "all in" to stay with Mercedes for when F1 imposes customer limit |
+| 0.58 | ev | US | press.autos (main) | Audi’s $4 Billion US Factory Hits Roadblock As VW Delays Decision |
+| 0.57 | reviews | global | press.autos (main) | The Most Powerful Skoda Kodiaq Ever Is A Plug-In Hybrid That Can Fast-Charge |
+| 0.54 | ev | US | press.autos (main) | The Most Expensive Tesla Model Y Just Got Even More Expensive |
+
+By site: press.autos (main) 7, press.autos India 2
+By category: ev 3, motorsport 3, suvs 2, reviews 1
+- drafted for **press.autos**: Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs (WordPress ID 5524, 5 review notes)
+- drafted for **press.autos India**: Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut (WordPress ID 2038, 6 review notes)
+- model page update queued for **McLaren Formula 1 car** (press.autos) (new page created, pending): McLaren "all in" on Mercedes V8 engines for F1 2030
+- drafted for **press.autos**: McLaren to keep Mercedes power unit through 2030 season despite new customer limits (WordPress ID 5527, 3 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-11 08:05 UTC
 
 Discovered 151 recent items, 8 candidate stories above score 0.45.
@@ -567,45 +601,6 @@ By category: motorsport 5, suvs 3, ev 3, trends 1
 - drafted for **press.autos**: Formula E launches Women’s Driver Programme for 2027 season (WordPress ID 5207, 3 review notes)
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x3), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-09 10:09 UTC
-
-Discovered 157 recent items, 16 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 5, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.67 | motorsport | global | press.autos (main) | Rallycross star Johan Kristoffersson to make top-class Dakar debut with Toyota |
-| 0.56 | ev | IN | press.autos India | Mahindra XEV 9e Stiluxe Launched at Rs 22.75 Lakh – What’s New? |
-| 0.63 | trends | global | press.autos (main) | Volkswagen Offers Employees $50,000 Bonus To Leave The Company Voluntarily |
-| 0.61 | ev | US | press.autos (main) | Hundreds Of New EV Fast Chargers Are Coming To Michigan |
-| 0.61 | motorsport | global | press.autos (main) | Nissan reveals new-look Formula E challenger ahead of Gen4 debut |
-| 0.61 | motorsport | US | press.autos (main) | Herta to drive fourth Team Penske entry in Indianapolis 500 |
-| 0.59 | motorsport | global | press.autos (main) | Abu Dhabi GP "a good showing" that Lewis Hamilton and Charles Leclerc can race cleanly |
-| 0.58 | trends | DE | press.autos (main) | Mercedes-Benz staves off German plant closures but increases work hours, cuts bonuses |
-| 0.57 | ev | MY | press.autos (main) | Bomba recorded four EV fires during charging from 2023 to September 2026 – two in Terengganu |
-| 0.53 | tech | global | press.autos (main) | BMW battery supplier EVE Energy reveals 100C racing cell – theoretical full charge in just 36 seconds |
-| 0.52 | trends | MY | press.autos (main) | Malaysian fuel prices December 10-16, 2026 – RON97 up to RM3.75, RON95 unchanged, diesel down to RM4.37 |
-
-By site: press.autos (main) 10, press.autos India 1
-By category: motorsport 4, ev 3, trends 3, tech 1
-- drafted for **press.autos**: Johan Kristoffersson to enter 2027 Dakar Rally in Toyota Hilux for SVR (WordPress ID 5198, 4 review notes)
-- model page update queued for **Mahindra XEV 9e Stiluxe** (press.autos India): Mahindra XEV 9e Stiluxe Launched at Rs 22.75 Lakh – What’s New?
-- skipped (no readable source): Volkswagen Offers Employees $50,000 Bonus To Leave The Company Voluntarily
-- skipped (no readable source): Hundreds Of New EV Fast Chargers Are Coming To Michigan
-- drafted for **press.autos**: Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500 (WordPress ID 5200, 3 review notes)
-- skipped (same model as a story in the last 48 hours): Abu Dhabi GP "a good showing" that Lewis Hamilton and Charles Leclerc can race cleanly
-- drafted for **press.autos**: Mercedes-Benz secures German plant agreement, adds 2.5 hours work week (WordPress ID 5201, 5 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x2), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x3).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
