@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-11 01:57 UTC
+
+Discovered 175 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.69 | ev | global | press.autos (main) | LiveWire, Harley-Davidson’s EV Company, Has Filed for Bankruptcy |
+| 0.41 | reviews | IN | press.autos India | Next-Gen Hyundai i20 Spied in Europe, India Launch Expected in 2027-28 |
+| 0.60 | ev | global | press.autos (main) | Uber Is Putting EV Charging Features Right In Its Driver App |
+| 0.53 | motorsport | global | press.autos (main) | Bryan Herta exits Andretti Global, says it has nothing to do with son Colton's Penske move |
+| 0.51 | launches | global | press.autos (main) | Next-Gen Nissan Skyline To Debut On December 14 |
+
+By site: press.autos (main) 4, press.autos India 1
+By category: ev 2, reviews 1, motorsport 1, launches 1
+- drafted for **press.autos**: Harley LiveWire bankruptcy filing shows $79.9 million debt (WordPress ID 5506, 9 review notes)
+- drafted for **press.autos India**: Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28 (WordPress ID 2030, 4 review notes)
+- skipped (no readable source): Uber Is Putting EV Charging Features Right In Its Driver App
+- drafted for **press.autos**: Bryan Herta departs Andretti Global on 21 September 2026 (WordPress ID 5507, 2 review notes)
+
+Source pages that couldn't be read: hyundai.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-10 23:35 UTC
 
 Discovered 192 recent items, 11 candidate stories above score 0.45.
@@ -576,40 +606,4 @@ By category: suvs 1, ev 1
 - model page update queued for **Mahindra XEV 9e Stiluxe** (press.autos India): Mahindra XEV 9e STILUXE Sixth Sense Feature – First In India
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-09 01:38 UTC
-
-Discovered 194 recent items, 12 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | ev | global | press.autos (main) | Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts |
-| 0.62 | ev | IN | press.autos India | Mahindra XEV 9e Stiluxe Launched at Rs 22.75 Lakh – What’s New? |
-| 0.64 | motorsport | global | press.autos (main) | McLaren launches bid to overturn F1 Abu Dhabi GP result |
-| 0.52 | trends | IN | press.autos India | Electric Car Sales Nov 2026 – Tata, Mahindra, MG, Kia, VinFast, Maruti, BYD, Hyundai, BMW, Tesla, Mercedes |
-| 0.60 | tech | global | press.autos (main) | Tesla’s 4680 battery chief exits as cells hold back vehicle production |
-| 0.58 | ev | global | press.autos (main) | Lucid Shared A Bunch Of Details About Its Model Y Rival's Batteries And Motors. Here's What's New |
-| 0.53 | ev | global | press.autos (main) | Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y |
-| 0.48 | ev | global | press.autos (main) | Most Owners Won't Drive Their Boxster EV In The Winter, But Porsche Still Tests For It |
-
-By site: press.autos (main) 6, press.autos India 2
-By category: ev 5, motorsport 1, trends 1, tech 1
-- skipped (no readable source): Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts
-- model page update queued for **Mahindra XEV 9e Stiluxe** (press.autos India): Mahindra XEV 9e Stiluxe Launched at Rs 22.75 Lakh – What’s New?
-- skipped (same model as a story in the last 48 hours): McLaren launches bid to overturn F1 Abu Dhabi GP result
-- drafted for **press.autos India**: Indian EV registrations surge 97% to 34,746 units in November 2026 (WordPress ID 1971, 5 review notes)
-- drafted for **press.autos**: Tesla 4680 battery chief leaves as cell output limits production (WordPress ID 5182, 2 review notes)
-- skipped (no readable source): Lucid Shared A Bunch Of Details About Its Model Y Rival's Batteries And Motors. Here's What's New
-- drafted for **press.autos**: Porsche Boxster EV prototype spotted ahead of early 2025 launch (WordPress ID 5183, 3 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
