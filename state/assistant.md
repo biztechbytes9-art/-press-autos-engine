@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-11 10:28 UTC
+
+**press.autos**: 22 pending engine drafts
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 28 pending engine drafts
+- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
+- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
+- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
+- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-11 08:44 UTC
 
 **press.autos**: 20 pending engine drafts
@@ -581,13 +604,4 @@ Drafts checked this run: 13.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 13.
-
-<!-- run -->
-# Assistant 2026-12-08 23:44 UTC
-
-**press.autos**: 24 pending engine drafts
-**press.autos India**: 12 pending engine drafts
-- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
-
-Drafts checked this run: 1.
 
