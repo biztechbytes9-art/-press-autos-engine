@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-11 06:24 UTC
+
+**press.autos**: 18 pending engine drafts
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100; did: 1 Wikimedia Commons photo(s) added with credits
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 26 pending engine drafts
+- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
+- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
+- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
+- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-11 04:24 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -564,22 +587,4 @@ Drafts checked this run: 1.
 **press.autos India**: 12 pending engine drafts
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-12-08 21:39 UTC
-
-**press.autos**: 24 pending engine drafts
-- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
-- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
-- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-**press.autos India**: 12 pending engine drafts
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
-- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
-- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 10.
 
