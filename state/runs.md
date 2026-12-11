@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-11 15:17 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 15 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-11 13:54 UTC
 
 Discovered 170 recent items, 13 candidate stories above score 0.45.
@@ -594,14 +604,4 @@ GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-12-09 15:23 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 31 stories in the last 30 h
-### press.autos India: 30 stories in the last 30 h
 
