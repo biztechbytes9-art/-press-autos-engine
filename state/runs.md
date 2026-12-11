@@ -1,4 +1,41 @@
 <!-- run -->
+# Run 2026-12-11 13:54 UTC
+
+Discovered 170 recent items, 13 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 1, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.62 | commercial | US | press.autos (main) | Nissan invests $1.4 billion in US factories — and not a single EV |
+| 0.57 | ev | IN | press.autos India | A Gujarat-based startup bets ₹700 crore on the emerging EV industry; collabs with a foreign OEM to take on incumbent players |
+| 0.58 | trends | global | press.autos (main) | Ex-Volkswagen Boss Warns Some Chinese Cars Could Become Worthless As Brands Disappear |
+| 0.58 | suvs | global | press.autos (main) | Shortened Defender 100 Packs 700 HP And A $419,000 Price Tag |
+| 0.57 | ev | global | press.autos (main) | Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date |
+| 0.56 | motorsport | global | press.autos (main) | Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing |
+| 0.53 | motorsport | global | press.autos (main) | New WRC team hires ERC champion as manager |
+| 0.50 | motorcycles | global | press.autos (main) | REV'IT!'s New Heated Motorcycle Gloves Can Keep Your Fingers Toasty For More Than 12 Hours |
+| 0.49 | ev | US | press.autos (main) | Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more |
+| 0.48 | suvs | global | press.autos (main) | Ferrari F40 Gets Extreme Makeover From Liberty Walk For Tokyo Auto Salon |
+
+By site: press.autos (main) 9, press.autos India 1
+By category: ev 3, suvs 2, motorsport 2, commercial 1, trends 1, motorcycles 1
+- model page update queued for **Nissan Xterra** (press.autos): Nissan invests $1.4 billion in US factories — and not a single EV
+- skipped (no readable source): Ex-Volkswagen Boss Warns Some Chinese Cars Could Become Worthless As Brands Disappear
+- skipped (no readable source): Shortened Defender 100 Packs 700 HP And A $419,000 Price Tag
+- skipped (no readable source): Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date
+- skipped (same model as a story in the last 48 hours): Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing
+- drafted for **press.autos**: Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manager (WordPress ID 5532, 2 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x2), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x2).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-11 11:53 UTC
 
 Discovered 163 recent items, 13 candidate stories above score 0.45.
@@ -567,37 +604,4 @@ Daily limits reached; nothing to do.
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 31 stories in the last 30 h
 ### press.autos India: 30 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-09 13:55 UTC
-
-Discovered 173 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 1, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | motorcycles | IN | press.autos India | KTM 160 Duke Reached Showrooms With Quickshifter, TCS – Launch Soon |
-| 0.59 | ev | global | press.autos (main) | Rolls-Royce Unveils Ultra-Rare Spectre Inspired By A Record-Breaking Jet |
-| 0.58 | ev | MY | press.autos (main) | Bomba recorded four EV fires during charging from 2023 to September 2026 – two in Terengganu |
-| 0.58 | ev | CN | press.autos (main) | Xiaomi Wants Its New SU7 Ultra To Set An Even Faster Nürburgring Lap Time |
-| 0.55 | commercial | global | press.autos (main) | Woolworths goes green with 41 new electric delivery vans |
-| 0.54 | motorsport | global | press.autos (main) | George Russell buoyed by late form in F1 2026 – even if results don't show |
-| 0.53 | motorcycles | GB | press.autos (main) | Motorcycles of Manchester File For Bankruptcy After Being Sued By Yamaha |
-| 0.53 | motorsport | global | press.autos (main) | All F1 2027 race start times in full |
-
-By site: press.autos (main) 7, press.autos India 1
-By category: ev 3, motorcycles 2, motorsport 2, commercial 1
-- drafted for **press.autos India**: KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms (WordPress ID 1978, 6 review notes)
-- skipped (no readable source): Rolls-Royce Unveils Ultra-Rare Spectre Inspired By A Record-Breaking Jet
-- drafted for **press.autos**: Bomba records four EV charging fires in Malaysia from 2023 to September 2026 (WordPress ID 5209, 3 review notes)
-- skipped (same model as a story in the last 48 hours): George Russell buoyed by late form in F1 2026 – even if results don't show
-
-Source pages that couldn't be read: motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
