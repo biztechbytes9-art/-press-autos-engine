@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-11 02:32 UTC
+
+**press.autos**: 16 pending engine drafts
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
+- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+**press.autos India**: 25 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-10 23:55 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -572,29 +595,6 @@ Drafts checked this run: 10.
 - Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
 - Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-08 18:39 UTC
-
-**press.autos**: 24 pending engine drafts
-- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
-- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
-- BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charg: SEO 58/100
-- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
-- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
-- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 12 pending engine drafts
 
 Drafts checked this run: 15.
 
