@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-11 08:44 UTC
+
+**press.autos**: 20 pending engine drafts
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
+**press.autos India**: 27 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-11 06:24 UTC
 
 **press.autos**: 18 pending engine drafts
@@ -567,24 +590,4 @@ Drafts checked this run: 13.
 - Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
 
 Drafts checked this run: 1.
-
-<!-- run -->
-# Assistant 2026-12-08 22:41 UTC
-
-**press.autos**: 24 pending engine drafts
-- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
-- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
-- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 12 pending engine drafts
-
-Drafts checked this run: 12.
 
