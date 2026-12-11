@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-12-11 03:55 UTC
+
+Discovered 165 recent items, 2 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (2 searches ok, 3 failed, 2 skipped: time limit).
+Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | motorcycles | MY | press.autos (main) | 2026 Honda NX500, CB750 and Transalp now with E-Clutch for Malaysia, priced from RM34,999 |
+| 0.57 | suvs | global | press.autos (main) | New Genesis G90 (Facelift) Revealed With Notable Changes |
+
+By site: press.autos (main) 2
+By category: motorcycles 1, suvs 1
+- drafted for **press.autos**: Honda NX500 E‑Clutch launched in Malaysia from RM34,099 (WordPress ID 5510, 4 review notes)
+- drafted for **press.autos**: Genesis G90 facelift unveiled with longer body and stronger engine (WordPress ID 5512, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-11 01:57 UTC
 
 Discovered 175 recent items, 6 candidate stories above score 0.45.
@@ -583,27 +608,4 @@ By category: ev 3, suvs 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-09 03:29 UTC
-
-Discovered 178 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 1 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.59 | suvs | MY | press.autos (main) | Proton Saga Cross/X30 i-HEV confirmed with 8.65-sec 0-100 km/h time, dedicated liquid cooling for hybrid battery |
-| 0.54 | ev | IN | press.autos India | Mahindra XEV 9e STILUXE Sixth Sense Feature – First In India |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: suvs 1, ev 1
-- drafted for **press.autos**: Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time (WordPress ID 5187, 4 review notes)
-- model page update queued for **Mahindra XEV 9e Stiluxe** (press.autos India): Mahindra XEV 9e STILUXE Sixth Sense Feature – First In India
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
