@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-11 20:10 UTC
+
+**press.autos**: 24 pending engine drafts
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+**press.autos India**: 30 pending engine drafts
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-11 18:11 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -552,29 +575,6 @@ Drafts checked this run: 15.
 - 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
 - Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
 - Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-**press.autos India**: 15 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-09 08:52 UTC
-
-**press.autos**: 29 pending engine drafts
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-- Perodua QV‑E price and specs revealed as launch hits Seychelles: SEO 25/100
-- Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time: SEO 58/100
-- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
-- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
-- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
 **press.autos India**: 15 pending engine drafts
 
 Drafts checked this run: 15.
