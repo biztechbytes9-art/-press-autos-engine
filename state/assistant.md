@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-11 18:11 UTC
+
+**press.autos**: 24 pending engine drafts
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
+- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
+- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
+**press.autos India**: 30 pending engine drafts
+- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-11 16:17 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -553,29 +576,6 @@ Drafts checked this run: 15.
 - GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
 - Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
 **press.autos India**: 15 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-09 06:25 UTC
-
-**press.autos**: 28 pending engine drafts
-- Perodua QV‑E price and specs revealed as launch hits Seychelles: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time: SEO 58/100
-- Tesla 4680 battery chief leaves as cell output limits production: SEO 58/100
-- Porsche Boxster EV prototype spotted ahead of early 2025 launch: SEO 42/100
-- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
-- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
-- BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charg: SEO 58/100
-- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
-- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
-- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
-- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-**press.autos India**: 14 pending engine drafts
 
 Drafts checked this run: 15.
 
