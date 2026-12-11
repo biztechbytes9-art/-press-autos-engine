@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-11 12:11 UTC
+
+- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
+- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-11 10:28 UTC
 
 **press.autos**: 22 pending engine drafts
@@ -581,27 +589,6 @@ Drafts checked this run: 15.
 - Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
 - Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 13.
-
-<!-- run -->
-# Assistant 2026-12-09 00:47 UTC
-
-**press.autos**: 24 pending engine drafts
-- BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charg: SEO 58/100
-- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
-- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
-- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
-- Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
-- 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
-- Kalle Rovanpera wins Rallye National Hivernal du Devoluy on rally return: SEO 17/100
-**press.autos India**: 12 pending engine drafts
-- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
-- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 13.
 
