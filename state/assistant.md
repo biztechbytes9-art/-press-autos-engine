@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-11 21:49 UTC
+
+**press.autos**: 24 pending engine drafts
+**press.autos India**: 30 pending engine drafts
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
+- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
+- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
+- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
+- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
+- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
+- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-11 20:10 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -553,29 +576,6 @@ Drafts checked this run: 15.
 - McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
 - SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
 **press.autos India**: 17 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-09 11:28 UTC
-
-**press.autos**: 32 pending engine drafts
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Johan Kristoffersson to enter 2027 Dakar Rally in Toyota Hilux for SVR: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-- Perodua QV‑E price and specs revealed as launch hits Seychelles: SEO 25/100
-- Tesla 4680 battery chief leaves as cell output limits production: SEO 58/100
-- Porsche Boxster EV prototype spotted ahead of early 2025 launch: SEO 42/100
-- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
-- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
-- BYD Flash Charging Hub opens at KLIA2, Malaysia’s first fuel‑station‑style charg: SEO 58/100
-- 2027 WEC entry list set at 35 cars as Ford and McLaren join Hypercar: SEO 50/100
-- Skoda launches India‑built Kylaq, Kushaq and Slavia in Sri Lanka: SEO 25/100
-- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
-- Malaysia to launch standardised battery health assessment for used EVs: SEO 33/100
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-**press.autos India**: 15 pending engine drafts
 
 Drafts checked this run: 15.
 
