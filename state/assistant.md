@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-11 14:33 UTC
+
+**press.autos**: 24 pending engine drafts
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100; did: 1 Wikimedia Commons photo(s) added with credits
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+**press.autos India**: 30 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-11 12:11 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -570,25 +593,4 @@ Drafts checked this run: 15.
 **press.autos India**: 13 pending engine drafts
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-09 02:11 UTC
-
-**press.autos**: 26 pending engine drafts
-- Porsche Boxster EV prototype spotted ahead of early 2025 launch: SEO 42/100; did: official video embedded (Porsche)
-- Tesla 4680 battery chief leaves as cell output limits production: SEO 58/100
-- LG cyberattack forces global battery factory shutdown on 6 December 2026: SEO 25/100
-- Toyota Highlander 9X to debut as first extended‑range EV in early 2027: SEO 50/100
-- 2027 Hyundai Santa Fe facelift teased with radical rear redesign: SEO 42/100
-- Tesla FSD v14 goes viral in China after launch crashes: SEO 17/100
-- MG hybrid SUV spotted testing in Europe, Tiguan-sized: SEO 50/100
-**press.autos India**: 13 pending engine drafts
-- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
-- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
-- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-
-Drafts checked this run: 13.
 
