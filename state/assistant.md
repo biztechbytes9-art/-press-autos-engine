@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-11 16:17 UTC
+
+- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
+- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-11 14:33 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -568,29 +576,6 @@ Drafts checked this run: 15.
 - Lando Norris penalty drops McLaren to fourth in F1 constructors' standings: SEO 42/100
 - 2027 Hyundai Staria Lounge Hybrid praised for space and steering: SEO 67/100
 **press.autos India**: 14 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-09 04:04 UTC
-
-**press.autos**: 27 pending engine drafts
-- Proton Saga Cross i-HEV confirmed with 8.65‑sec 0‑100 km/h time: SEO 58/100
-- Tesla 4680 battery chief leaves as cell output limits production: SEO 58/100
-- Porsche Boxster EV prototype spotted ahead of early 2025 launch: SEO 42/100
-- McLaren junior programme 2027 overhaul shifts focus away from F2: SEO 58/100
-- Voyah Taishan BEV launches in China with 646 PS and 705 km range: SEO 58/100
-- Valentino Rossi to race in 2027 Bathurst 12 Hour event: SEO 25/100
-- Audi to develop new Formula 1 engine for 2028 season: SEO 25/100
-- Wayne Taylor Racing unveils 2027 IMSA GTD lineup with Lamborghini Temerario GT3: SEO 50/100
-- Omoda & Jaecoo sales target 800,000 units in 2026: SEO 25/100
-- Porsche extends Thomas Preining contract for 2027 DTM season: SEO 42/100
-- McLaren and Red Bull outline provisional plan for Gianpiero Liambiase as chief r: SEO 17/100
-- SIRIM EV Battery Testing Facility to Open Mid‑2027 in Kulim, Malaysia: SEO 42/100
-- MV Agusta backs US investor, rejects Asian offers: SEO 25/100
-- GM patent uses brake waste heat to cut EV cabin heating loss by up to 40%: SEO 33/100
-- Leclerc relieved to finish 2026 season cleanly with Hamilton at Abu Dhabi Grand : SEO 17/100
-**press.autos India**: 13 pending engine drafts
 
 Drafts checked this run: 15.
 
