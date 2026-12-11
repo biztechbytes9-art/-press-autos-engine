@@ -1,4 +1,41 @@
 <!-- run -->
+# Run 2026-12-11 08:05 UTC
+
+Discovered 151 recent items, 8 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 6, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.80 | ev | global | press.autos (main) | Harley-Davidson’s LiveWire electric motorcycle company files for bankruptcy – Harley bids for its assets |
+| 0.65 | reviews | IN | press.autos India | New Volkswagen Virtus Facelift Revealed – Bookings Open At Rs 11k, Gets ADAS, 8AT |
+| 0.65 | suvs | global | press.autos (main) | Controversial BYD Ti 7 Launches In JLR Home Market Despite EU Sales Ban |
+| 0.60 | ev | IN | press.autos India | TROMOX MC10 Electric Dirt Bike Launched in India at Rs 2.50 Lakh |
+| 0.60 | reviews | US | press.autos (main) | Shelby Unleashes 2027 Super Snake With 850+ HP And $193,000 Price Tag |
+| 0.55 | commercial | IN | press.autos India | Tata Motors to hike commercial vehicle prices by up to 2% from January 1 |
+| 0.53 | suvs | global | press.autos (main) | 2028 Maserati Levante Interior Gets A Moving Screen |
+| 0.51 | motorsport | JP | press.autos (main) | Fukuzumi tops Suzuka test as rookies sample Super Formula machinery |
+
+By site: press.autos (main) 5, press.autos India 3
+By category: ev 2, reviews 2, suvs 2, commercial 1, motorsport 1
+- drafted for **press.autos**: LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid (WordPress ID 5519, 4 review notes)
+- model page update queued for **Volkswagen Virtus** (press.autos India): New Volkswagen Virtus Facelift Revealed – Bookings Open At Rs 11k, Gets ADAS, 8AT
+- skipped (no readable source): Controversial BYD Ti 7 Launches In JLR Home Market Despite EU Sales Ban
+- drafted for **press.autos India**: TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh (WordPress ID 2036, 4 review notes)
+- skipped (no readable source): Shelby Unleashes 2027 Super Snake With 850+ HP And $193,000 Price Tag
+- skipped (no readable source): Tata Motors to hike commercial vehicle prices by up to 2% from January 1
+- skipped (no readable source): 2028 Maserati Levante Interior Gets A Moving Screen
+- drafted for **press.autos**: Fukuzumi sets fastest lap at Suzuka Super Formula test (WordPress ID 5520, 6 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-11 05:55 UTC
 
 Discovered 154 recent items, 3 candidate stories above score 0.45.
@@ -571,37 +608,4 @@ By category: motorsport 4, ev 3, trends 3, tech 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x2), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x3).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-09 08:04 UTC
-
-Discovered 154 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.67 | ev | global | press.autos (main) | 2027 Mercedes-AMG C53 EV – 680 PS performance sedan, 666 km WLTP range, fake gearshifts |
-| 0.62 | ev | IN | press.autos India | Electric 2W Sales Nov 2026 – TVS, Bajaj, Ather, Hero Vida, Ampere, Ola, Rive, Bgauss, Simple |
-| 0.67 | suvs | global | press.autos (main) | 2028 Hyundai Santa Fe Revealed With Massive Design Changes |
-| 0.57 | trends | IN | press.autos India | Toyota Domestic Sales Get Past 3 Lakh Units In CY26 So Far |
-| 0.62 | ev | global | press.autos (main) | Lucid Confirms New Cosmos And Earth EVs Will Cost Less Than $50,000 |
-| 0.60 | tech | global | press.autos (main) | Hyundai Nexo Sets Hydrogen Range Record By Driving 912 Miles On A Single Tank |
-
-By site: press.autos (main) 4, press.autos India 2
-By category: ev 3, suvs 1, trends 1, tech 1
-- drafted for **press.autos**: 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range (WordPress ID 5195, 4 review notes)
-- failed: Electric 2W Sales Nov 2026 – TVS, Bajaj, Ather, Hero Vida, Ampere, Ola, Rive, Bgauss, Simple: Expecting ',' delimiter: line 146 column 35 (char 5967)
-- model page update queued for **Hyundai Santa Fe** (press.autos): 2028 Hyundai Santa Fe Revealed With Massive Design Changes
-- drafted for **press.autos India**: Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed (WordPress ID 1974, 3 review notes)
-- skipped (no readable source): Lucid Confirms New Cosmos And Earth EVs Will Cost Less Than $50,000
-- skipped (no readable source): Hyundai Nexo Sets Hydrogen Range Record By Driving 912 Miles On A Single Tank
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x3), pressroom.toyota.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
