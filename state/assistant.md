@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 18:41 UTC
+
+**press.autos**: 22 pending engine drafts
+- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
+- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
+- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
+- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
+- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
+- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+**press.autos India**: 36 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 16:49 UTC
 
 **press.autos**: 19 pending engine drafts
@@ -587,24 +610,4 @@ Drafts checked this run: 15.
 - Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-10 07:24 UTC
-
-**press.autos**: 8 pending engine drafts
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-**press.autos India**: 22 pending engine drafts
-- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
-- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
-- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 12.
 
