@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 23:45 UTC
+
+**press.autos**: 24 pending engine drafts
+- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
+- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100
+- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
+- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
+- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+**press.autos India**: 36 pending engine drafts
+- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 21:50 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -585,29 +608,6 @@ Drafts checked this run: 13.
 - Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
 - India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
 - KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-10 14:45 UTC
-
-**press.autos**: 14 pending engine drafts
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
-- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
-- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-**press.autos India**: 24 pending engine drafts
-- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
-- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
-- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
 
 Drafts checked this run: 15.
 
