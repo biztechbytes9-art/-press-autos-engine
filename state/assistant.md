@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 08:33 UTC
+
+**press.autos**: 16 pending engine drafts
+- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+**press.autos India**: 36 pending engine drafts
+- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
+- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
+- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 06:14 UTC
 
 **press.autos**: 21 pending engine drafts
@@ -558,17 +581,4 @@ Drafts checked this run: 7.
 - Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
 
 Drafts checked this run: 10.
-
-<!-- run -->
-# Assistant 2026-12-09 19:58 UTC
-
-**press.autos**: 4 pending engine drafts
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-**press.autos India**: 18 pending engine drafts
-- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
-- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
-
-Drafts checked this run: 5.
 
