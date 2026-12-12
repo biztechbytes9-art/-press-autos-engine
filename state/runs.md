@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-12 14:56 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1796979137&_=1797087137 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
+- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1796979137&_=1797087258 (Caused by NewConne). Is Core 0.7.1+ installed?
+
+<!-- run -->
 # Run 2026-12-12 13:31 UTC
 
 Discovered 130 recent items, 12 candidate stories above score 0.45.
@@ -580,14 +590,4 @@ GDELT: 6 items (2 searches ok, 3 failed, 2 skipped: time limit).
 Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
 AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 Daily limits reached; nothing to do.
-
-<!-- run -->
-# Run 2026-12-10 15:26 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 40 stories in the last 30 h
-### press.autos India: 30 stories in the last 30 h
 
