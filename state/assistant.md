@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 02:37 UTC
+
+**press.autos**: 25 pending engine drafts
+- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
+- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
+**press.autos India**: 32 pending engine drafts
+- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-11 23:48 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -553,29 +576,6 @@ Drafts checked this run: 7.
 - Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
 - Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
 - Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-09 15:26 UTC
-
-**press.autos**: 15 pending engine drafts
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Formula E launches Women’s Driver Programme for 2027 season: SEO 25/100
-- Johan Kristoffersson to enter 2027 Dakar Rally in Toyota Hilux for SVR: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-**press.autos India**: 18 pending engine drafts
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
-- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
-- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
-- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
 
 Drafts checked this run: 15.
 
