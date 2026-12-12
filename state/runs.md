@@ -1,4 +1,31 @@
 <!-- run -->
+# Run 2026-12-12 09:35 UTC
+
+Discovered 119 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Sources not working: RushLane (failed (415)), MotorBeam (failed).
+Room left today: press.autos 9, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | motorsport | global | press.autos (main) | Red Bull retains third in F1 standings as McLaren's right of review is rejected |
+| 0.55 | motorcycles | IN | press.autos India | TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates |
+| 0.55 | tech | IN | press.autos India | Cybersecurity gaps expose weak links across India&#039;s automotive supply chain |
+| 0.52 | trends | IN | press.autos India | Hyundai India Begins Work On New R&D Centre – Multiple New Launches Planned |
+
+By site: press.autos India 3, press.autos (main) 1
+By category: motorsport 1, motorcycles 1, tech 1, trends 1
+- skipped (same model as a story in the last 48 hours): Red Bull retains third in F1 standings as McLaren's right of review is rejected
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-12 07:46 UTC
 
 Discovered 132 recent items, 4 candidate stories above score 0.45.
@@ -547,42 +574,4 @@ By category: ev 4, trends 4, motorsport 4, suvs 2, tech 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-10 10:20 UTC
-
-Discovered 165 recent items, 17 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 4, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | ev | global | press.autos (main) | BYD Sealion 8 spotted without camo in Malaysia – EV version sighted; seven-seat SUV launching on Dec 17 |
-| 0.57 | commercial | IN | press.autos India | CV Retail Sales Nov 2026 – Tata, Mahindra, Ashok Leyland, VECV, Maruti, Daimler, Force |
-| 0.59 | ev | global | press.autos (main) | Canada’s Largest Railway Company Just Got Its First Battery-Powered Locomotive |
-| 0.46 | tech | IN | press.autos India | Mahindra’s New SixthSense Drive Can Anticipate Speed Breakers & Sharp Curves |
-| 0.59 | ev | global | press.autos (main) | KGM Rexton PHEV revealed – Chery Tiggo 9-based, up to 141 km EV range, 464 PS AWD; Korea in Jan |
-| 0.58 | trends | global | press.autos (main) | Honda names Mahito Shikama as Global CEO, succeeding Toshihiro Mibe from April 2027 |
-| 0.56 | motorsport | global | press.autos (main) | Grosjean on IndyCar exit: "Time to leave the seat to someone else" |
-| 0.55 | motorsport | global | press.autos (main) | "Quite obvious" where Ferrari must improve for F1 2027 - Vasseur |
-| 0.54 | trends | MY | press.autos (main) | Malaysia EV car sales in November 2026 – Perodua QV-E jumps to third with its best month yet |
-| 0.51 | suvs | global | press.autos (main) | New Hyundai Santa Fe Revealed With Massive Styling Changes |
-| 0.49 | motorsport | global | press.autos (main) | Audi DTM comeback: Could three R8 LMS GT3s race in 2027? |
-| 0.49 | motorsport | global | press.autos (main) | Genesis continues GT3 project but makes no firm plans for its future |
-
-By site: press.autos (main) 10, press.autos India 2
-By category: motorsport 4, ev 3, trends 2, commercial 1, tech 1, suvs 1
-- drafted for **press.autos**: BYD Sealion 8 launches in Malaysia on 17 December 2026 (WordPress ID 5478, 3 review notes)
-- drafted for **press.autos India**: India commercial vehicle sales 99,769 in November 2026 (WordPress ID 2028, 10 review notes)
-- skipped (no readable source): Canada’s Largest Railway Company Just Got Its First Battery-Powered Locomotive
-- skipped (no readable source): Honda names Mahito Shikama as Global CEO, succeeding Toshihiro Mibe from April 2027
-- drafted for **press.autos**: Romain Grosjean announces retirement from IndyCar after 2026 season (WordPress ID 5480, 4 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
