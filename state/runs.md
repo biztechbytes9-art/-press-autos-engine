@@ -1,4 +1,36 @@
 <!-- run -->
+# Run 2026-12-12 15:18 UTC
+
+Discovered 148 recent items, 13 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | commercial | global | press.autos (main) | This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR |
+| 0.54 | suvs | IN | press.autos India | Hyundai New 7-Seater SUV Spied Testing In India For The First Time |
+| 0.57 | ev | global | press.autos (main) | Maserati Tridente Concept Unveiled – Is This The Future Of Italian GTs? |
+| 0.53 | trends | IN | press.autos India | Renault, Nissan Sales Breakup Nov 2026 – Duster Double, Tekton New Low |
+| 0.51 | motorsport | global | press.autos (main) | MotoGP crash statistics: Who fell the most during the 2026 season? |
+| 0.50 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom – Launch Soon |
+| 0.48 | trends | IN | press.autos India | TVS Motor to expand India manufacturing base, double Indonesia capacity by 2030 |
+| 0.47 | tech | IN | press.autos India | Hyundai Motor Group Begins Construction Of New R&D Hub In Telangana! |
+
+By site: press.autos India 5, press.autos (main) 3
+By category: trends 2, commercial 1, suvs 1, ev 1, motorsport 1, motorcycles 1, tech 1
+- drafted for **press.autos**: Windrose E700 electric semi logs 332,749 km in 272 days (WordPress ID 5614, 5 review notes)
+- drafted for **press.autos**: Maserati Tridente Concept unveiled at Maserati Day in Modena (WordPress ID 5616, 4 review notes)
+- skipped (not enough facts): MotoGP crash statistics: Who fell the most during the 2026 season?
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-12 14:56 UTC
 
 ## press.autos social sharing
@@ -580,14 +612,4 @@ Daily limits reached; nothing to do.
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 40 stories in the last 30 h
 ### press.autos India: 30 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-10 15:57 UTC
-
-Discovered 195 recent items, 20 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 6 items (2 searches ok, 3 failed, 2 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
