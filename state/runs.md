@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-12 07:46 UTC
+
+Discovered 132 recent items, 4 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 1 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 9, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.67 | motorcycles | IN | press.autos India | TVS MotoSoul 6.0: New Ronin, Apache RTX Colours, TR 300R Rally Bike and iQube Updates Unveiled |
+| 0.57 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom – Launch Soon |
+| 0.54 | trends | IN | press.autos India | Hyundai India Begins Work On New R&D Centre – Multiple New Launches Planned |
+| 0.52 | tech | IN | press.autos India | Cybersecurity gaps expose weak links across India&#039;s automotive supply chain |
+
+By site: press.autos India 4
+By category: motorcycles 2, trends 1, tech 1
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-12 05:47 UTC
 
 Discovered 134 recent items, 3 candidate stories above score 0.45.
@@ -560,47 +583,6 @@ By category: motorsport 4, ev 3, trends 2, commercial 1, tech 1, suvs 1
 - drafted for **press.autos**: Romain Grosjean announces retirement from IndyCar after 2026 season (WordPress ID 5480, 4 review notes)
 
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-10 08:12 UTC
-
-Discovered 163 recent items, 17 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.69 | tech | global | press.autos (main) | Rivian Launches Hands-Free Driving And Unveils D2 Robotaxi For Uber |
-| 0.64 | trends | IN | press.autos India | Mahindra Nears 5 Lakh SUV Sales In FY27 In India |
-| 0.68 | trends | US | press.autos (main) | US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms |
-| 0.59 | motorcycles | IN | press.autos India | 125cc Motorcycle Sales Oct 2026 – Shine, SP, Pulsar, Raider, Glamour, Xtreme, Splendor, Hornet, Freedom |
-| 0.62 | ev | global | press.autos (main) | BMW iX Production to End After Five Years, No Direct Successor Planned |
-| 0.56 | suvs | IN | press.autos India | New Hyundai Santa Fe Revealed With Massive Styling Changes |
-| 0.59 | motorsport | global | press.autos (main) | Full 2027 Rolex 24 at Daytona entry list |
-| 0.55 | ev | IN | press.autos India | Industry leaders call for greater R&amp;D and risk capital to strengthen India&#039;s EV ecosystem |
-| 0.57 | trends | MY | press.autos (main) | Malaysia EV car sales in November 2026 – Perodua QV-E jumps to third with its best month yet |
-| 0.55 | commercial | IN | press.autos India | CV Retail Sales Nov 2026 – Tata, Mahindra, Ashok Leyland, VECV, Maruti, Daimler, Force |
-| 0.56 | trends | global | press.autos (main) | Honda names Mahito Shikama as Global CEO, succeeding Toshihiro Mibe from April 2027 |
-| 0.53 | tech | IN | press.autos India | Mahindra’s New SixthSense Drive Can Anticipate Speed Breakers & Sharp Curves |
-| 0.54 | ev | MY | press.autos (main) | Malaysia hybrid car sales in November 2026 – hybrids set a new monthly record |
-| 0.54 | trends | global | press.autos (main) | Honda’s New CEO Wants To ‘Dramatically Increase The Speed Of Decision-Making’ |
-| 0.52 | ev | MY | press.autos (main) | Malaysia EV brand sales in November 2026 – Tesla bounces back into the top three |
-
-By site: press.autos (main) 9, press.autos India 6
-By category: trends 5, ev 4, tech 2, motorcycles 1, suvs 1, motorsport 1, commercial 1
-- skipped (no readable source): Rivian Launches Hands-Free Driving And Unveils D2 Robotaxi For Uber
-- drafted for **press.autos India**: Mahindra SUV sales close to 500,000 units in FY27 (WordPress ID 2026, 3 review notes)
-- skipped (no readable source): US House Passes Chinese Car Ban Until 2042 As Senate Fight Looms
-- drafted for **press.autos**: Global 125cc motorcycle sales slip 5.19% in October 2026 (WordPress ID 5473, 4 review notes)
-- drafted for **press.autos**: BMW iX production ends on 31 December 2026, no direct replacement announced (WordPress ID 5474, 5 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
