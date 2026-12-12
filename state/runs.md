@@ -1,4 +1,39 @@
 <!-- run -->
+# Run 2026-12-12 13:31 UTC
+
+Discovered 130 recent items, 12 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Sources not working: RushLane (failed (415)).
+Room left today: press.autos 8, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.69 | used-cars | US | press.autos (main) | Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff |
+| 0.56 | tech | IN | press.autos India | Cybersecurity gaps expose weak links across India&#039;s automotive supply chain |
+| 0.68 | tech | global | press.autos (main) | Rivian Had Its Big Autonomy Day. Here's What We Learned |
+| 0.55 | trends | IN | press.autos India | TVS Motor to expand India manufacturing base, double Indonesia capacity by 2030 |
+| 0.59 | motorsport | global | press.autos (main) | McLaren questions consistency in response to rejected right of review |
+| 0.54 | tech | IN | press.autos India | Hyundai Motor Group Begins Construction Of New R&D Hub In Telangana! |
+| 0.59 | motorsport | global | press.autos (main) | MotoGP crash statistics: Who fell the most during the 2026 season? |
+| 0.54 | ev | IN | press.autos India | Maserati Tridente Concept Unveiled – Is This The Future Of Italian GTs? |
+| 0.58 | motorsport | global | press.autos (main) | How the FIA manages track-by-track energy limits to unlock GEN4’s potential |
+| 0.51 | motorcycles | IN | press.autos India | TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates |
+
+By site: press.autos (main) 5, press.autos India 5
+By category: tech 3, motorsport 3, used-cars 1, trends 1, ev 1, motorcycles 1
+- skipped (no readable source): Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff
+- skipped (no readable source): Rivian Had Its Big Autonomy Day. Here's What We Learned
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x2), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-12 11:19 UTC
 
 Discovered 130 recent items, 9 candidate stories above score 0.45.
@@ -555,14 +590,4 @@ Daily limits reached; nothing to do.
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 40 stories in the last 30 h
 ### press.autos India: 30 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-10 13:59 UTC
-
-Discovered 182 recent items, 22 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (2 searches ok, 2 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
