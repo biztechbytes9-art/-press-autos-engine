@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 20:03 UTC
+
+**press.autos**: 23 pending engine drafts
+- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
+- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
+- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
+- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+**press.autos India**: 36 pending engine drafts
+- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
+- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
+- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
+- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
+- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
+- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
+- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
+- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 18:41 UTC
 
 **press.autos**: 22 pending engine drafts
@@ -585,29 +608,6 @@ Drafts checked this run: 15.
 - BMW Alpina makes India debut on 14 January 2027: SEO 25/100
 - India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
 - KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-10 09:49 UTC
-
-**press.autos**: 10 pending engine drafts
-- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
-- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-**press.autos India**: 23 pending engine drafts
-- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
-- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
-- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
 
 Drafts checked this run: 15.
 
