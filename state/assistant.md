@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 11:51 UTC
+
+**press.autos**: 17 pending engine drafts
+- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+**press.autos India**: 36 pending engine drafts
+- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
+- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
+- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 10:02 UTC
 
 **press.autos**: 16 pending engine drafts
@@ -571,19 +594,4 @@ Drafts checked this run: 12.
 - India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
 
 Drafts checked this run: 5.
-
-<!-- run -->
-# Assistant 2026-12-09 23:45 UTC
-
-**press.autos**: 4 pending engine drafts
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-**press.autos India**: 18 pending engine drafts
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 7.
 
