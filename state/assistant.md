@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 10:02 UTC
+
+**press.autos**: 16 pending engine drafts
+**press.autos India**: 36 pending engine drafts
+- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
+- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
+- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
+- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
+- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
+- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
+- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
+- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
+- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
+- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
+- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
+- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 08:33 UTC
 
 **press.autos**: 16 pending engine drafts
@@ -563,22 +586,4 @@ Drafts checked this run: 5.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 7.
-
-<!-- run -->
-# Assistant 2026-12-09 21:52 UTC
-
-**press.autos**: 4 pending engine drafts
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-**press.autos India**: 18 pending engine drafts
-- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
-- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
-- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
-- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-
-Drafts checked this run: 10.
 
