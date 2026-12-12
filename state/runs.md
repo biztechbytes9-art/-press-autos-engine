@@ -1,4 +1,31 @@
 <!-- run -->
+# Run 2026-12-12 05:47 UTC
+
+Discovered 134 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 9, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | ev | IN | press.autos India | 2nd-Gen Mercedes GLB EV Launch In Q1 2027 – 85 kWh, 631 Km Range |
+| 0.60 | reviews | IN | press.autos India | Volkswagen Virtus Facelift Variant-Wise Features, Colours, Specs & More |
+| 0.50 | motorcycles | IN | press.autos India | TVS TR 300 R Rally Bike Breaks Cover At MotoSoul 2026 |
+
+By site: press.autos India 3
+By category: ev 1, reviews 1, motorcycles 1
+- drafted for **press.autos India**: Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery (WordPress ID 2053, 5 review notes)
+- model page update queued for **Volkswagen Virtus** (press.autos India): Volkswagen Virtus Facelift Variant-Wise Features, Colours, Specs & More
+- drafted for **press.autos India**: TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa (WordPress ID 2054, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-12 03:43 UTC
 
 Discovered 140 recent items, 7 candidate stories above score 0.45.
@@ -576,34 +603,4 @@ By category: trends 5, ev 4, tech 2, motorcycles 1, suvs 1, motorsport 1, commer
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-10 05:59 UTC
-
-Discovered 162 recent items, 6 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 7, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.61 | trends | IN | press.autos India | Top 10 Car Brands In Retail Sales Nov 2026 – Maruti, Tata, Mahindra, Hyundai, Kia |
-| 0.53 | reviews | global | press.autos (main) | Here's Maserati's New Grille-Less Gullwing Sports Car Before You're Meant To See It |
-| 0.56 | tech | IN | press.autos India | Mahindra’s New SixthSense Drive Can Anticipate Speed Breakers & Sharp Curves |
-| 0.53 | trends | MX | press.autos (main) | Proton Saga will be exported to Mexico, rebadged as a Geely – P1 profits from homegrown AMA platform’s IP |
-| 0.48 | trends | IN | press.autos India | VinFast India CEO Tapan Ghosh takes on expanded role as Director – Overseas Automotive Sales |
-
-By site: press.autos India 3, press.autos (main) 2
-By category: trends 3, reviews 1, tech 1
-- drafted for **press.autos India**: India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads (WordPress ID 2024, 5 review notes)
-- drafted for **press.autos**: Maserati unveils grille-less gullwing concept ahead of live webcast (WordPress ID 5470, 5 review notes)
-- model page update queued for **Proton Saga** (press.autos) (new page created, pending): Proton Saga will be exported to Mexico, rebadged as a Geely – P1 profits from homegrown AMA platform’s IP
-- skipped (no readable source): VinFast India CEO Tapan Ghosh takes on expanded role as Director – Overseas Automotive Sales
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
