@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 15:45 UTC
+
+**press.autos**: 19 pending engine drafts
+- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
+- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
+- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
+**press.autos India**: 36 pending engine drafts
+- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
+- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
+- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
+- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
+- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
+- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
+- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
+- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
+- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 14:09 UTC
 
 **press.autos**: 17 pending engine drafts
@@ -584,24 +607,4 @@ Drafts checked this run: 12.
 - Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-10 03:26 UTC
-
-**press.autos**: 6 pending engine drafts
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-**press.autos India**: 19 pending engine drafts
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
-- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
-- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-
-Drafts checked this run: 12.
 
