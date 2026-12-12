@@ -1,4 +1,26 @@
 <!-- run -->
+# Run 2026-12-12 23:10 UTC
+
+Discovered 122 recent items, 4 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (2 searches ok, 3 failed, 2 skipped: time limit).
+Room left today: press.autos 1, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.51 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom – Launch Soon |
+| 0.46 | trends | IN | press.autos India | Renault, Nissan Sales Breakup Nov 2026 – Duster Double, Tekton New Low |
+| 0.46 | suvs | IN | press.autos India | Hyundai New 7-Seater SUV Spied Testing In India For The First Time |
+
+By site: press.autos India 3
+By category: motorcycles 1, trends 1, suvs 1
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-12 21:19 UTC
 
 Discovered 142 recent items, 5 candidate stories above score 0.45.
@@ -657,14 +679,4 @@ By category: ev 2, reviews 1, motorsport 1, launches 1
 Source pages that couldn't be read: hyundai.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-10 23:35 UTC
-
-Discovered 192 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 6 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
