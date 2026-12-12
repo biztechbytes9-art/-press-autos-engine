@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 06:14 UTC
+
+**press.autos**: 21 pending engine drafts
+- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
+- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
+**press.autos India**: 36 pending engine drafts
+- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
+- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
+- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
+- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
+- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
+- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 04:19 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -548,19 +571,4 @@ Drafts checked this run: 10.
 - India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
 
 Drafts checked this run: 5.
-
-<!-- run -->
-# Assistant 2026-12-09 18:45 UTC
-
-**press.autos**: 4 pending engine drafts
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-**press.autos India**: 18 pending engine drafts
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 7.
 
