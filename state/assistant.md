@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 16:49 UTC
+
+**press.autos**: 19 pending engine drafts
+- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
+- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+**press.autos India**: 36 pending engine drafts
+- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
+- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
+- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 15:45 UTC
 
 **press.autos**: 19 pending engine drafts
@@ -584,27 +607,4 @@ Drafts checked this run: 15.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 12.
-
-<!-- run -->
-# Assistant 2026-12-10 05:28 UTC
-
-**press.autos**: 7 pending engine drafts
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-**press.autos India**: 21 pending engine drafts
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100; did: 1 Wikimedia Commons photo(s) added with credits
-- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
-
-Drafts checked this run: 15.
 
