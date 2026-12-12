@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-12 21:50 UTC
+
+**press.autos**: 24 pending engine drafts
+- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100
+- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
+- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
+- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+**press.autos India**: 36 pending engine drafts
+- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
+- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 20:03 UTC
 
 **press.autos**: 23 pending engine drafts
@@ -585,29 +608,6 @@ Drafts checked this run: 15.
 - Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
 - Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
 - Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-10 12:21 UTC
-
-**press.autos**: 14 pending engine drafts
-- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
-- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-**press.autos India**: 24 pending engine drafts
-- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
-- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
-- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
 
 Drafts checked this run: 15.
 
