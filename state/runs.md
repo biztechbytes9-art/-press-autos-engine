@@ -1,4 +1,38 @@
 <!-- run -->
+# Run 2026-12-12 01:55 UTC
+
+Discovered 148 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.68 | trends | CN | press.autos (main) | Fully electric cars just outsold ICE cars in China over 12 months |
+| 0.55 | motorcycles | IN | press.autos India | TVS Becomes First Indian Manufacturer to Enter Moto2 Under Its Own Name |
+| 0.58 | ev | global | press.autos (main) | BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range |
+| 0.47 | ev | IN | press.autos India | Green SM Is Giving Drivers a Bigger Role in India’s Electric Taxi Market |
+| 0.48 | motorsport | global | press.autos (main) | Nato, Wayne Taylor Racing Cadillac stand fastest overall as Daytona IMSA Test concludes |
+| 0.47 | suvs | IN | press.autos India | Baby GLS is Returning to India! New Mercedes-Benz GLB Launch Set for Q1 2027 |
+| 0.42 | trends | IN | press.autos India | BMW India Price Hike: BMW And MINI Prices To Rise By 3% In 2027 |
+| 0.41 | motorcycles | IN | press.autos India | TVS Ronin & Apache RTX Launched With New Colours & Features |
+| 0.40 | trends | IN | press.autos India | JSW MG Motor India Price Hike Up To 5% From January 2027 |
+
+By site: press.autos India 6, press.autos (main) 3
+By category: trends 3, motorcycles 2, ev 2, motorsport 1, suvs 1
+- drafted for **press.autos**: Electric car sales outpace ICE vehicles in China for 12 months (WordPress ID 5536, 3 review notes)
+- drafted for **press.autos India**: TVS Motor to race under its own name in Moto2 from 2027 (WordPress ID 2047, 4 review notes)
+- model page update failed for Cadillac: model page update 400: {"code":"pa_model","message":"A model name with brand and model is required, e.g. \"Toyota Innova Hycross\".","data":{"status":
+- drafted for **press.autos India**: BMW and MINI price hike up to 3% from 1 January 2027 (WordPress ID 2048, 4 review notes)
+
+Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-11 23:21 UTC
 
 Discovered 162 recent items, 11 candidate stories above score 0.45.
@@ -570,38 +604,6 @@ By category: trends 3, ev 2, suvs 2
 - drafted for **press.autos India**: Volkswagen Virtus facelift launches in India on 29 November 2026 (WordPress ID 2020, 6 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-10 01:56 UTC
-
-Discovered 183 recent items, 10 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 5 failed, 2 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.68 | ev | global | press.autos (main) | Electric Mercedes-AMG C 53 unveiled with 671 hp and 414-mile range |
-| 0.59 | ev | IN | press.autos India | Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes |
-| 0.67 | ev | global | press.autos (main) | Global EV sales hit a 2026 high as plug-in hybrids stumble |
-| 0.50 | suvs | IN | press.autos India | BMW’s Ultra-Luxury Brand Alpina to Make India Debut on January 14 |
-| 0.59 | ev | global | press.autos (main) | Volkswagen turned its compact electric SUV into a pint-sized minivan |
-| 0.47 | commercial | IN | press.autos India | VECV looks to nearly double M&amp;HCV capacity to 2.3 lakh units, eyes 15% share in heavy trucks |
-| 0.53 | motorsport | global | press.autos (main) | Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season |
-
-By site: press.autos (main) 4, press.autos India 3
-By category: ev 4, suvs 1, commercial 1, motorsport 1
-- drafted for **press.autos**: Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range (WordPress ID 5460, 5 review notes)
-- drafted for **press.autos India**: BMW Alpina makes India debut on 14 January 2027 (WordPress ID 2015, 4 review notes)
-- skipped (no readable source): VECV looks to nearly double M&amp;HCV capacity to 2.3 lakh units, eyes 15% share in heavy trucks
-- drafted for **press.autos**: McLaren announces Ella Häkkinen for 2027 F1 Academy season (WordPress ID 5462, 3 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
