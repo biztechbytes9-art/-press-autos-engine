@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-13 12:47 UTC
+
+**press.autos**: 26 pending engine drafts
+- F1 Authentics opens first international showroom in Las Vegas in 2027: SEO 25/100
+- FIA ratifies V8 engine return and 2030 technical framework for Formula 1: SEO 33/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+**press.autos India**: 39 pending engine drafts
+- Kia November 2026 sales hit 27,402 units in India: SEO 33/100
+- Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
+- Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
+- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-13 11:00 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -589,27 +612,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-11 02:32 UTC
-
-**press.autos**: 16 pending engine drafts
-- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
-- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
-- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
-- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-**press.autos India**: 25 pending engine drafts
-
-Drafts checked this run: 15.
 
