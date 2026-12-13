@@ -1,4 +1,35 @@
 <!-- run -->
+# Run 2026-12-13 13:40 UTC
+
+Discovered 80 recent items, 8 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | ev | US | press.autos (main) | Here's The Subaru Trailseeker EV's Actual Highway Range |
+| 0.58 | suvs | IN | press.autos India | Volkswagen Eyes Twofold Growth With New Small SUV For India |
+| 0.60 | motorsport | global | press.autos (main) | What’s new in the Aston Martin Valkyrie evo update for 2027? |
+| 0.54 | motorcycles | IN | press.autos India | TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh |
+| 0.50 | trends | IN | press.autos India | Hyundai Sales Analysis Nov 2026 – Creta, Venue, Exter, i20, Aura, Bayon |
+| 0.47 | trends | IN | press.autos India | Maruti Suzuki warns of production impact in Haryana after fire at supplier&#039;s facility |
+
+By site: press.autos India 4, press.autos (main) 2
+By category: trends 2, ev 1, suvs 1, motorsport 1, motorcycles 1
+- skipped (no readable source): Here's The Subaru Trailseeker EV's Actual Highway Range
+- drafted for **press.autos India**: Volkswagen targets sales boost with new sub‑4 metre SUV in India (WordPress ID 2069, 6 review notes)
+- drafted for **press.autos**: Aston Martin Valkyrie Evo upgrade announced for 2027 season (WordPress ID 5645, 4 review notes)
+- drafted for **press.autos India**: TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh (WordPress ID 2071, 6 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-13 11:36 UTC
 
 Discovered 73 recent items, 9 candidate stories above score 0.45.
@@ -591,41 +622,4 @@ Daily limits reached; nothing to do.
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 15 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-11 13:54 UTC
-
-Discovered 170 recent items, 13 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 1, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.62 | commercial | US | press.autos (main) | Nissan invests $1.4 billion in US factories — and not a single EV |
-| 0.57 | ev | IN | press.autos India | A Gujarat-based startup bets ₹700 crore on the emerging EV industry; collabs with a foreign OEM to take on incumbent players |
-| 0.58 | trends | global | press.autos (main) | Ex-Volkswagen Boss Warns Some Chinese Cars Could Become Worthless As Brands Disappear |
-| 0.58 | suvs | global | press.autos (main) | Shortened Defender 100 Packs 700 HP And A $419,000 Price Tag |
-| 0.57 | ev | global | press.autos (main) | Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date |
-| 0.56 | motorsport | global | press.autos (main) | Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing |
-| 0.53 | motorsport | global | press.autos (main) | New WRC team hires ERC champion as manager |
-| 0.50 | motorcycles | global | press.autos (main) | REV'IT!'s New Heated Motorcycle Gloves Can Keep Your Fingers Toasty For More Than 12 Hours |
-| 0.49 | ev | US | press.autos (main) | Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more |
-| 0.48 | suvs | global | press.autos (main) | Ferrari F40 Gets Extreme Makeover From Liberty Walk For Tokyo Auto Salon |
-
-By site: press.autos (main) 9, press.autos India 1
-By category: ev 3, suvs 2, motorsport 2, commercial 1, trends 1, motorcycles 1
-- model page update queued for **Nissan Xterra** (press.autos): Nissan invests $1.4 billion in US factories — and not a single EV
-- skipped (no readable source): Ex-Volkswagen Boss Warns Some Chinese Cars Could Become Worthless As Brands Disappear
-- skipped (no readable source): Shortened Defender 100 Packs 700 HP And A $419,000 Price Tag
-- skipped (no readable source): Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date
-- skipped (same model as a story in the last 48 hours): Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing
-- drafted for **press.autos**: Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manager (WordPress ID 5532, 2 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x2), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x2).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
