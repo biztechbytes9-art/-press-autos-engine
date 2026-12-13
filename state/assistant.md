@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-13 01:02 UTC
+
+**press.autos**: 24 pending engine drafts
+- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
+- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
+- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
+- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
+**press.autos India**: 36 pending engine drafts
+- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
+- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
+- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
+- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
+- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
+- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
+- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
+- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
+- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
+- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
+- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-12 23:45 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -587,27 +610,4 @@ Drafts checked this run: 0.
 - TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
 
 Drafts checked this run: 13.
-
-<!-- run -->
-# Assistant 2026-12-10 16:25 UTC
-
-**press.autos**: 14 pending engine drafts
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-**press.autos India**: 24 pending engine drafts
-- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
-- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-
-Drafts checked this run: 15.
 
