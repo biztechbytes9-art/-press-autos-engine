@@ -1,4 +1,32 @@
 <!-- run -->
+# Run 2026-12-13 09:57 UTC
+
+Discovered 74 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | trends | IN | press.autos India | Kia Sales Breakup Nov 2026 – Seltos Leads, Syros Sales Triple After EV Launch |
+| 0.61 | motorsport | global | press.autos (main) | What F1's V8 framework really means – and the key factor that wasn't publicly announced |
+| 0.58 | motorcycles | IN | press.autos India | TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh |
+| 0.56 | trends | IN | press.autos India | Maruti Suzuki warns of production impact in Haryana after fire at supplier&#039;s facility |
+| 0.50 | trends | IN | press.autos India | Hyundai Sales Analysis Nov 2026 – Creta, Venue, Exter, i20, Aura, Bayon |
+
+By site: press.autos India 4, press.autos (main) 1
+By category: trends 3, motorsport 1, motorcycles 1
+- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-13 08:12 UTC
 
 Discovered 76 recent items, 2 candidate stories above score 0.45.
@@ -604,40 +632,6 @@ By category: motorsport 4, suvs 2, trends 1, tech 1, motorcycles 1, ev 1, commer
 - drafted for **press.autos**: Maserati Levante second‑generation revealed for 2028 launch (WordPress ID 5530, 5 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-11 10:03 UTC
-
-Discovered 154 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 4, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.65 | suvs | US | press.autos (main) | Nissan Teases 2029 Xterra, Frontier, And Unnamed Body-On-Frame SUV As Part Of U.S. Investment |
-| 0.63 | ev | IN | press.autos India | Mahindra And Hyundai To Launch New Electric Cars Soon |
-| 0.64 | motorsport | global | press.autos (main) | McLaren "all in" on Mercedes V8 engines for F1 2030 |
-| 0.56 | motorsport | IN | press.autos India | TVS To Become First Indian Brand To Enter Moto2, Buys 50% Stake In REDS Racing |
-| 0.59 | suvs | US | press.autos (main) | Infiniti Prepping Rogue Hybrid-Based E-Power Variant Plus Two Dedicated Body-On-Frame SUVs |
-| 0.59 | motorsport | global | press.autos (main) | McLaren "all in" to stay with Mercedes for when F1 imposes customer limit |
-| 0.58 | ev | US | press.autos (main) | Audi’s $4 Billion US Factory Hits Roadblock As VW Delays Decision |
-| 0.57 | reviews | global | press.autos (main) | The Most Powerful Skoda Kodiaq Ever Is A Plug-In Hybrid That Can Fast-Charge |
-| 0.54 | ev | US | press.autos (main) | The Most Expensive Tesla Model Y Just Got Even More Expensive |
-
-By site: press.autos (main) 7, press.autos India 2
-By category: ev 3, motorsport 3, suvs 2, reviews 1
-- drafted for **press.autos**: Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs (WordPress ID 5524, 5 review notes)
-- drafted for **press.autos India**: Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut (WordPress ID 2038, 6 review notes)
-- model page update queued for **McLaren Formula 1 car** (press.autos) (new page created, pending): McLaren "all in" on Mercedes V8 engines for F1 2030
-- drafted for **press.autos**: McLaren to keep Mercedes power unit through 2030 season despite new customer limits (WordPress ID 5527, 3 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
