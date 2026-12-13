@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-13 11:36 UTC
+
+Discovered 73 recent items, 9 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.62 | trends | IN | press.autos India | Kia Sales Breakup Nov 2026 – Seltos Leads, Syros Sales Triple After EV Launch |
+| 0.59 | motorsport | global | press.autos (main) | What F1's V8 framework really means – and the key factor that wasn't publicly announced |
+| 0.56 | motorcycles | IN | press.autos India | TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh |
+| 0.48 | motorsport | global | press.autos (main) | Collectors can buy official Formula 1 show cars at new F1 Authentics Las Vegas showroom |
+| 0.54 | trends | IN | press.autos India | Maruti Suzuki warns of production impact in Haryana after fire at supplier&#039;s facility |
+| 0.53 | trends | IN | press.autos India | Hyundai Sales Analysis Nov 2026 – Creta, Venue, Exter, i20, Aura, Bayon |
+
+By site: press.autos India 4, press.autos (main) 2
+By category: trends 3, motorsport 2, motorcycles 1
+- drafted for **press.autos India**: Kia November 2026 sales hit 27,402 units in India (WordPress ID 2065, 5 review notes)
+- drafted for **press.autos**: FIA ratifies V8 engine return and 2030 technical framework for Formula 1 (WordPress ID 5641, 2 review notes)
+- drafted for **press.autos**: F1 Authentics opens first international showroom in Las Vegas in 2027 (WordPress ID 5642, 2 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), kia.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x2).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-13 09:57 UTC
 
 Discovered 74 recent items, 5 candidate stories above score 0.45.
@@ -598,40 +628,4 @@ By category: ev 3, suvs 2, motorsport 2, commercial 1, trends 1, motorcycles 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x2), motor1.com (HTTP 403 x3), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-11 11:53 UTC
-
-Discovered 163 recent items, 13 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 6.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 2, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | trends | IN | press.autos India | Car Sales Nov 2026 – Maruti, Tata, Mahindra, Hyundai, Kia, Toyota, MG, Honda, Skoda, Renault, Nissan, VW |
-| 0.66 | tech | US | press.autos (main) | Tesla Launches Driverless Cybercab Rides In Miami |
-| 0.54 | motorcycles | IN | press.autos India | TVS To Become First Indian Brand To Enter Moto2, Buys 50% Stake In REDS Racing |
-| 0.66 | suvs | global | press.autos (main) | Second-Gen Maserati Levante Revealed – Here’s everything you should know! |
-| 0.65 | ev | global | press.autos (main) | Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date |
-| 0.60 | suvs | global | press.autos (main) | Shortened Defender 100 Packs 700 HP And A $419,000 Price Tag |
-| 0.58 | motorsport | global | press.autos (main) | ORECA replaces Mecachrome as F2 and F3 engine supplier |
-| 0.58 | motorsport | global | press.autos (main) | Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren |
-| 0.56 | motorsport | global | press.autos (main) | New WRC team hires ERC champion as manager |
-| 0.55 | motorsport | global | press.autos (main) | MotoGP confirms new race start times for 2027 to avoid F1 clashes |
-| 0.53 | commercial | CA | press.autos (main) | Stellantis Changes Its Mind, Won't Sell Brampton Plant After All |
-
-By site: press.autos (main) 9, press.autos India 2
-By category: motorsport 4, suvs 2, trends 1, tech 1, motorcycles 1, ev 1, commercial 1
-- drafted for **press.autos India**: Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead (WordPress ID 2043, 15 review notes)
-- skipped (no readable source): Tesla Launches Driverless Cybercab Rides In Miami
-- drafted for **press.autos India**: TVS secures 50% stake in REDS Racing for Moto2 entry (WordPress ID 2044, 2 review notes)
-- drafted for **press.autos**: Maserati Levante second‑generation revealed for 2028 launch (WordPress ID 5530, 5 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
