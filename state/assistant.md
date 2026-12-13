@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-13 11:00 UTC
+
+**press.autos**: 24 pending engine drafts
+- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
+- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100
+- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
+- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
+- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
+- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
+- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
+- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+**press.autos India**: 38 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-13 08:49 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -587,29 +610,6 @@ Drafts checked this run: 0.
 - Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
 - Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
 **press.autos India**: 25 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-10 23:55 UTC
-
-**press.autos**: 14 pending engine drafts
-**press.autos India**: 24 pending engine drafts
-- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
-- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
-- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
-- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
-- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
-- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
 
 Drafts checked this run: 15.
 
