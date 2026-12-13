@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-13 03:27 UTC
+
+**press.autos**: 24 pending engine drafts
+- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
+- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
+- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
+- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
+- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
+- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
+- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
+**press.autos India**: 36 pending engine drafts
+- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
+- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
+- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
+- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
+- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
+- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-13 01:02 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -589,25 +612,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-10 18:15 UTC
-
-**press.autos**: 14 pending engine drafts
-**press.autos India**: 24 pending engine drafts
-- Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
-- Mahindra BE 6 SPORTEQ and XEV 9S price update with new battery options: SEO 17/100
-- Mahindra XEV 9e Stiluxe price announced, bookings start Dec 8: SEO 58/100
-- Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
-- India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
-- Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
-- Hero MotoCorp leads Indian two-wheeler sales in November 2026 with 1,194,438 uni: SEO 33/100
-- Mahindra Vision.S SUV to launch in India in early 2027: SEO 50/100
-- Pluto Mobility launches road testing of its electric 3-wheeled scooter in India: SEO 25/100
-- Auto retail sales surge 21% in November 2026, record 41.7 lakh units: SEO 17/100
-- Honda plans mid-size SUV with hybrid and CNG powertrains for India: SEO 17/100
-- Royal Enfield sales milestone: 8.65 lakh units sold in FY27: SEO 42/100
-- TVS Apache RR 450 expected at EICMA 2026: SEO 58/100
-
-Drafts checked this run: 13.
 
