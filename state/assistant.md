@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-13 08:49 UTC
+
+- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
+- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-13 05:49 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -602,29 +610,6 @@ Drafts checked this run: 15.
 - Kia sales India cross 3‑lakh units in 2026, Seltos drives growth: SEO 42/100
 - India two-wheeler sales hit record 3.38 million units in November 2026: SEO 17/100
 - Triumph Bonneville T100 price drops to Rs 9.69 lakh in India: SEO 67/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-10 22:00 UTC
-
-**press.autos**: 14 pending engine drafts
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
-- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
-- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-**press.autos India**: 24 pending engine drafts
-- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
 
 Drafts checked this run: 15.
 
