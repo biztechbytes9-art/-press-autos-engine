@@ -1,4 +1,20 @@
 <!-- run -->
+# Run 2026-12-13 01:55 UTC
+
+Discovered 99 recent items, 0 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-12 23:10 UTC
 
 Discovered 122 recent items, 4 candidate stories above score 0.45.
@@ -649,34 +665,4 @@ By category: motorcycles 1, suvs 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-11 01:57 UTC
-
-Discovered 175 recent items, 6 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.69 | ev | global | press.autos (main) | LiveWire, Harley-Davidson’s EV Company, Has Filed for Bankruptcy |
-| 0.41 | reviews | IN | press.autos India | Next-Gen Hyundai i20 Spied in Europe, India Launch Expected in 2027-28 |
-| 0.60 | ev | global | press.autos (main) | Uber Is Putting EV Charging Features Right In Its Driver App |
-| 0.53 | motorsport | global | press.autos (main) | Bryan Herta exits Andretti Global, says it has nothing to do with son Colton's Penske move |
-| 0.51 | launches | global | press.autos (main) | Next-Gen Nissan Skyline To Debut On December 14 |
-
-By site: press.autos (main) 4, press.autos India 1
-By category: ev 2, reviews 1, motorsport 1, launches 1
-- drafted for **press.autos**: Harley LiveWire bankruptcy filing shows $79.9 million debt (WordPress ID 5506, 9 review notes)
-- drafted for **press.autos India**: Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28 (WordPress ID 2030, 4 review notes)
-- skipped (no readable source): Uber Is Putting EV Charging Features Right In Its Driver App
-- drafted for **press.autos**: Bryan Herta departs Andretti Global on 21 September 2026 (WordPress ID 5507, 2 review notes)
-
-Source pages that couldn't be read: hyundai.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
