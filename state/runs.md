@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-13 03:57 UTC
+
+Discovered 92 recent items, 1 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.46 | suvs | IN | press.autos India | Updated Maruti Suzuki Fronx Expected To Launch In 2027 |
+
+By site: press.autos India 1
+By category: suvs 1
+- drafted for **press.autos India**: Maruti Suzuki Fronx update slated for 2027 launch (WordPress ID 2061, 5 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-13 01:55 UTC
 
 Discovered 99 recent items, 0 candidate stories above score 0.45.
@@ -640,29 +663,4 @@ By category: reviews 1, suvs 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-11 03:55 UTC
-
-Discovered 165 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (2 searches ok, 3 failed, 2 skipped: time limit).
-Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | motorcycles | MY | press.autos (main) | 2026 Honda NX500, CB750 and Transalp now with E-Clutch for Malaysia, priced from RM34,999 |
-| 0.57 | suvs | global | press.autos (main) | New Genesis G90 (Facelift) Revealed With Notable Changes |
-
-By site: press.autos (main) 2
-By category: motorcycles 1, suvs 1
-- drafted for **press.autos**: Honda NX500 E‑Clutch launched in Malaysia from RM34,099 (WordPress ID 5510, 4 review notes)
-- drafted for **press.autos**: Genesis G90 facelift unveiled with longer body and stronger engine (WordPress ID 5512, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
