@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-13 14:14 UTC
+
+**press.autos**: 27 pending engine drafts
+- Aston Martin Valkyrie Evo upgrade announced for 2027 season: SEO 58/100; did: 2 Wikimedia Commons photo(s) added with credits
+- FIA ratifies V8 engine return and 2030 technical framework for Formula 1: SEO 33/100
+- F1 Authentics opens first international showroom in Las Vegas in 2027: SEO 25/100
+**press.autos India**: 41 pending engine drafts
+- TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh: SEO 42/100
+- Volkswagen targets sales boost with new sub‑4 metre SUV in India: SEO 17/100
+- Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
+- Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
+- Kia November 2026 sales hit 27,402 units in India: SEO 33/100
+- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
+- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
+- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
+- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
+- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
+- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
+- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-13 12:47 UTC
 
 **press.autos**: 26 pending engine drafts
@@ -604,12 +627,4 @@ Drafts checked this run: 15.
 - Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-11 04:24 UTC
-
-- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
-- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
-
-Drafts checked this run: 0.
 
