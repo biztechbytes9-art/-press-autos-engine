@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-13 05:49 UTC
+
+**press.autos**: 24 pending engine drafts
+- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
+- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100
+- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
+- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
+- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
+- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
+- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
+- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
+- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
+- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
+- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
+- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
+**press.autos India**: 37 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-13 03:27 UTC
 
 **press.autos**: 24 pending engine drafts
@@ -604,12 +627,4 @@ Drafts checked this run: 15.
 - India commercial vehicle sales 99,769 in November 2026: SEO 17/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-10 20:15 UTC
-
-- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
-- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
-
-Drafts checked this run: 0.
 
