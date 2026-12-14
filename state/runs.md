@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-14 16:23 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 40 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-14 15:42 UTC
 
 ## press.autos social sharing
@@ -625,38 +635,6 @@ By category: ev 1, reviews 1, motorcycles 1
 - drafted for **press.autos India**: TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa (WordPress ID 2054, 4 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-12 03:43 UTC
-
-Discovered 140 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.58 | suvs | IN | press.autos India | Tata Punch Records 9 Lakh Sales In 5 Years – New Milestone |
-| 0.53 | ev | IN | press.autos India | TVS iQube ST With Segment-First Android Auto Debuts At MotoSoul |
-| 0.53 | motorcycles | IN | press.autos India | TVS TR 300 R Rally Bike Breaks Cover At MotoSoul 2026 |
-| 0.51 | trends | IN | press.autos India | TVS Motor expects 40% of sales from overseas markets by 2030 |
-| 0.46 | suvs | IN | press.autos India | Baby GLS is Returning to India! New Mercedes-Benz GLB Launch Set for Q1 2027 |
-| 0.45 | motorcycles | IN | press.autos India | TVS Ronin & Apache RTX Launched With New Colours & Features |
-| 0.41 | commercial | IN | press.autos India | Green SM Is Giving Drivers a Bigger Role in India’s Electric Taxi Market |
-
-By site: press.autos India 7
-By category: suvs 2, motorcycles 2, ev 1, trends 1, commercial 1
-- model page update queued for **Tata Punch** (press.autos India): Tata Punch Records 9 Lakh Sales In 5 Years – New Milestone
-- drafted for **press.autos India**: TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India (WordPress ID 2050, 5 review notes)
-- skipped (no readable source): TVS Motor expects 40% of sales from overseas markets by 2030
-- drafted for **press.autos India**: Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027 (WordPress ID 2051, 5 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), tvsmotor.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
