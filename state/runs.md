@@ -1,4 +1,40 @@
 <!-- run -->
+# Run 2026-12-14 09:06 UTC
+
+Discovered 78 recent items, 13 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.63 | tech | global | press.autos (main) | New Nissan Skyline Breaks Cover With GT-R Design Cues And Manual Gearbox |
+| 0.62 | suvs | IN | press.autos India | New Sub 4m SUV Launches 2027 – Maruti, Tata, Mahindra, Hyundai, Kia, VW, Renault |
+| 0.63 | suvs | global | press.autos (main) | 2027 Nissan Skyline Sedan Debuts With Twin-Turbo V6 And Manual Option |
+| 0.56 | ev | IN | press.autos India | 2027 Tata Harrier EV Spied With Triple Screen Dashboard – Launch Next Month Likely |
+| 0.61 | motorsport | global | press.autos (main) | Antonelli’s record-breaking F1 campaign in numbers |
+| 0.54 | trends | IN | press.autos India | Tata Sales Breakup Nov 2026 – Nexon, Punch, Sierra, Tiago, Aeris, Harrier, Altroz, Safari, Curvv, Tigor |
+| 0.54 | ev | BN | press.autos (main) | Proton eMas 5 and 7 launched in Brunei, priced from RM73k – EVs will be distributed by Grand Motors |
+| 0.54 | ev | IN | press.autos India | EV battery supply chains need stronger safety standards, localisation and industry collaboration, say experts at ETAuto EV Conclave |
+| 0.53 | motorcycles | IN | press.autos India | TVS ’82 Legacy Series Debuts – Custom Builds On Ronin, Apache RR, RTR, RTX |
+
+By site: press.autos India 5, press.autos (main) 4
+By category: ev 3, suvs 2, tech 1, motorsport 1, trends 1, motorcycles 1
+- skipped (no readable source): New Nissan Skyline Breaks Cover With GT-R Design Cues And Manual Gearbox
+- drafted for **press.autos India**: Sub‑4m SUV launches 2027: New models from Maruti, Tata, Mahindra, VinFast and others (WordPress ID 2076, 13 review notes)
+- model page update queued for **Nissan Skyline** (press.autos) (new page created, pending): 2027 Nissan Skyline Sedan Debuts With Twin-Turbo V6 And Manual Option
+- skipped (no readable source): Antonelli’s record-breaking F1 campaign in numbers
+- drafted for **press.autos**: Proton eMas 5 and eMas 7 launched in Brunei with prices from RM72,794 (WordPress ID 5659, 7 review notes)
+- drafted for **press.autos**: EV battery supply chain safety standards urged by ETAuto experts (WordPress ID 5661, 2 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-14 06:43 UTC
 
 ## press.autos guides
@@ -647,14 +683,4 @@ By category: trends 3, motorcycles 2, ev 2, motorsport 1, suvs 1
 Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-11 23:21 UTC
-
-Discovered 162 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 0, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-Daily limits reached; nothing to do.
 
