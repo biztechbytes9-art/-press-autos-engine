@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-14 17:20 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 40 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-14 16:23 UTC
 
 ## press.autos social sharing
@@ -610,31 +620,4 @@ By site: press.autos India 4
 By category: motorcycles 2, trends 1, tech 1
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-12 05:47 UTC
-
-Discovered 134 recent items, 3 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | ev | IN | press.autos India | 2nd-Gen Mercedes GLB EV Launch In Q1 2027 – 85 kWh, 631 Km Range |
-| 0.60 | reviews | IN | press.autos India | Volkswagen Virtus Facelift Variant-Wise Features, Colours, Specs & More |
-| 0.50 | motorcycles | IN | press.autos India | TVS TR 300 R Rally Bike Breaks Cover At MotoSoul 2026 |
-
-By site: press.autos India 3
-By category: ev 1, reviews 1, motorcycles 1
-- drafted for **press.autos India**: Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery (WordPress ID 2053, 5 review notes)
-- model page update queued for **Volkswagen Virtus** (press.autos India): Volkswagen Virtus Facelift Variant-Wise Features, Colours, Specs & More
-- drafted for **press.autos India**: TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa (WordPress ID 2054, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
