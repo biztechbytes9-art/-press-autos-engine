@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-14 15:42 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797154698&_=1797262698 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
+- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797154698&_=1797262819 (Caused by NewConne). Is Core 0.7.1+ installed?
+
+<!-- run -->
 # Run 2026-12-14 09:06 UTC
 
 Discovered 78 recent items, 13 candidate stories above score 0.45.
@@ -649,38 +659,4 @@ By category: suvs 2, motorcycles 2, ev 1, trends 1, commercial 1
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), tvsmotor.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-12 01:55 UTC
-
-Discovered 148 recent items, 10 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.68 | trends | CN | press.autos (main) | Fully electric cars just outsold ICE cars in China over 12 months |
-| 0.55 | motorcycles | IN | press.autos India | TVS Becomes First Indian Manufacturer to Enter Moto2 Under Its Own Name |
-| 0.58 | ev | global | press.autos (main) | BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range |
-| 0.47 | ev | IN | press.autos India | Green SM Is Giving Drivers a Bigger Role in India’s Electric Taxi Market |
-| 0.48 | motorsport | global | press.autos (main) | Nato, Wayne Taylor Racing Cadillac stand fastest overall as Daytona IMSA Test concludes |
-| 0.47 | suvs | IN | press.autos India | Baby GLS is Returning to India! New Mercedes-Benz GLB Launch Set for Q1 2027 |
-| 0.42 | trends | IN | press.autos India | BMW India Price Hike: BMW And MINI Prices To Rise By 3% In 2027 |
-| 0.41 | motorcycles | IN | press.autos India | TVS Ronin & Apache RTX Launched With New Colours & Features |
-| 0.40 | trends | IN | press.autos India | JSW MG Motor India Price Hike Up To 5% From January 2027 |
-
-By site: press.autos India 6, press.autos (main) 3
-By category: trends 3, motorcycles 2, ev 2, motorsport 1, suvs 1
-- drafted for **press.autos**: Electric car sales outpace ICE vehicles in China for 12 months (WordPress ID 5536, 3 review notes)
-- drafted for **press.autos India**: TVS Motor to race under its own name in Moto2 from 2027 (WordPress ID 2047, 4 review notes)
-- model page update failed for Cadillac: model page update 400: {"code":"pa_model","message":"A model name with brand and model is required, e.g. \"Toyota Innova Hycross\".","data":{"status":
-- drafted for **press.autos India**: BMW and MINI price hike up to 3% from 1 January 2027 (WordPress ID 2048, 4 review notes)
-
-Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
