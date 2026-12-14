@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-14 07:14 UTC
+
+**press.autos**: 28 pending engine drafts
+- Marc Marquez celebrates eighth MotoGP title in Cervera with Ducati: SEO 17/100
+- Aston Martin Valkyrie Evo upgrade announced for 2027 season: SEO 58/100
+- FIA ratifies V8 engine return and 2030 technical framework for Formula 1: SEO 33/100
+- F1 Authentics opens first international showroom in Las Vegas in 2027: SEO 25/100
+- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
+- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
+- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100
+- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
+- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
+- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
+- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
+- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
+- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
+- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
+- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
+**press.autos India**: 42 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-13 17:45 UTC
 
 **press.autos**: 28 pending engine drafts
@@ -589,27 +612,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-11 10:28 UTC
-
-**press.autos**: 22 pending engine drafts
-- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
-- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
-- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
-- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
-- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
-- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-**press.autos India**: 28 pending engine drafts
-- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
-- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
-- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
-- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
-
-Drafts checked this run: 15.
 
