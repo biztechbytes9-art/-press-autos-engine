@@ -1,4 +1,42 @@
 <!-- run -->
+# Run 2026-12-15 07:46 UTC
+
+Discovered 151 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | reviews | global | press.autos (main) | New Nissan Skyline Unveiled With Twin-Turbo V6, RWD And Manual Gearbox |
+| 0.57 | ev | IN | press.autos India | MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers |
+| 0.63 | trends | CN | press.autos (main) | China Summons GM And Other US Automakers Over Proposed Ban On Chinese Cars |
+| 0.54 | trends | IN | press.autos India | Mahindra Sales Analysis Nov 2026 – Scorpio, XUV 3XO, Thar, Bolero, XEV 9S |
+| 0.60 | suvs | AU | press.autos (main) | New Kia Seltos Scores 5 Stars In Australia NCAP |
+| 0.54 | trends | IN | press.autos India | Maruti Sales Breakup Nov 2026 – Dzire, Swift, WagonR, Ertiga, Brezza, Fronx, Baleno, Victoris |
+| 0.59 | ev | global | press.autos (main) | Lambretta’s just-launched electric scooter may be the best-looking e-moped yet |
+| 0.53 | commercial | IN | press.autos India | Hydrogen retrofit plan for heavy vehicles faces infrastructure realty check |
+| 0.57 | motorcycles | MY | press.autos (main) | MForce launches five new models – QJMotor and CFMoto expand Malaysian range |
+| 0.52 | suvs | IN | press.autos India | Production-Spec Mahindra Vision S Interior Spied Again Ahead Of Launch |
+| 0.53 | trends | global | press.autos (main) | Legendary Mercedes And BMW Designer Paul Bracq Passes Away At 92 |
+| 0.53 | ev | MY | press.autos (main) | Proton eMas: 2,905 units sold in Malaysia in Nov 2026; 37,535 units sold, 1,277 exports YTD – eMas 5 top EV |
+
+By site: press.autos (main) 7, press.autos India 5
+By category: trends 4, ev 3, suvs 2, reviews 1, commercial 1, motorcycles 1
+- drafted for **press.autos**: 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑turbo V6 and manual option (WordPress ID 5908, 4 review notes)
+- skipped (no readable source): MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers
+- skipped (no readable source): China Summons GM And Other US Automakers Over Proposed Ban On Chinese Cars
+- drafted for **press.autos India**: Mahindra Scorpio sales rise to 56,424 units in November 2026 (WordPress ID 2079, 8 review notes)
+- drafted for **press.autos India**: Maruti Suzuki November 2026 sales rise 10.6% to 189,123 units (WordPress ID 2081, 4 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-14 17:20 UTC
 
 ## press.autos social sharing
@@ -595,29 +633,6 @@ By category: motorsport 1, motorcycles 1, tech 1, trends 1
 - skipped (same model as a story in the last 48 hours): Red Bull retains third in F1 standings as McLaren's right of review is rejected
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-12 07:46 UTC
-
-Discovered 132 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 1 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.67 | motorcycles | IN | press.autos India | TVS MotoSoul 6.0: New Ronin, Apache RTX Colours, TR 300R Rally Bike and iQube Updates Unveiled |
-| 0.57 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom – Launch Soon |
-| 0.54 | trends | IN | press.autos India | Hyundai India Begins Work On New R&D Centre – Multiple New Launches Planned |
-| 0.52 | tech | IN | press.autos India | Cybersecurity gaps expose weak links across India&#039;s automotive supply chain |
-
-By site: press.autos India 4
-By category: motorcycles 2, trends 1, tech 1
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
