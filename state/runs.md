@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-16 06:48 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-16 03:50 UTC
 
 Discovered 162 recent items, 7 candidate stories above score 0.45.
@@ -610,35 +620,4 @@ By category: tech 3, motorsport 3, used-cars 1, trends 1, ev 1, motorcycles 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x2), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-12 11:19 UTC
-
-Discovered 130 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 9, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.59 | motorsport | global | press.autos (main) | Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations' |
-| 0.57 | tech | IN | press.autos India | Hyundai Motor Group Begins Construction Of New R&D Hub In Telangana! |
-| 0.53 | motorsport | global | press.autos (main) | Why claims about Nicolo Bulega's 850cc advantage were overblown |
-| 0.55 | tech | IN | press.autos India | Hyundai India Begins Work On New R&D Centre – Multiple New Launches Planned |
-| 0.53 | motorcycles | IN | press.autos India | TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates |
-| 0.53 | tech | IN | press.autos India | Cybersecurity gaps expose weak links across India&#039;s automotive supply chain |
-| 0.53 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom – Launch Soon |
-| 0.52 | trends | IN | press.autos India | TVS Motor to expand India manufacturing base, double Indonesia capacity by 2030 |
-
-By site: press.autos India 6, press.autos (main) 2
-By category: tech 3, motorsport 2, motorcycles 2, trends 1
-- drafted for **press.autos**: Red Bull admits team role in Isack Hadjar's post‑summer dip (WordPress ID 5601, 3 review notes)
-- skipped (same model as a story in the last 48 hours): Hyundai India Begins Work On New R&D Centre – Multiple New Launches Planned
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
