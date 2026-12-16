@@ -1,4 +1,45 @@
 <!-- run -->
+# Run 2026-12-16 15:32 UTC
+
+Discovered 181 recent items, 23 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 4 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | ev | IN | press.autos India | Quad Motors Or Quad Tailpipes? BMW's Next Gas M3 Leaks Before EV Sibling's Debut |
+| 0.61 | ev | global | press.autos (main) | The Mercedes GLC EV Is An Absolute Triumph. That's Why It's An InsideEVs Editors' Choice |
+| 0.63 | motorcycles | IN | press.autos India | 2027 Triumph Tiger 900 Launched In India, Prices Start At Rs. 16.95 Lakh |
+| 0.60 | ev | global | press.autos (main) | Yamaha Is Bringing One Of Its Most Successful Motorcycle Strategies To Electric Scooters |
+| 0.62 | ev | IN | press.autos India | Mercedes-AMG GLC 53 Electric Revealed With 680hp And Simulated Engine Sound |
+| 0.60 | suvs | US | press.autos (main) | Toyota Recalls 147,000 Tundra Hybrid And Sequoia SUVs Over Engine Stalling Risk |
+| 0.56 | ev | IN | press.autos India | Honda QC3 Electric Scooter Reach Showroom – Deliveries Soon |
+| 0.55 | motorsport | global | press.autos (main) | What Guenther Steiner learned from his first season as a MotoGP team boss |
+| 0.56 | trends | IN | press.autos India | Maruti Suzuki Cars To Get Costlier By Up To Rs 30,000 From January 2027 |
+| 0.54 | motorsport | global | press.autos (main) | M-Sport explains its plan for Virves in WRC |
+| 0.51 | trends | IN | press.autos India | Tata To Invest Rs 4,000 Crore In New Sanand Manufacturing Unit |
+| 0.54 | motorsport | global | press.autos (main) | F2 champion Alex Dunne completes Dale Coyne Racing’s 2027 IndyCar lineup |
+| 0.50 | trends | IN | press.autos India | Maruti Sales Analysis Nov 2026 – Dzire, Swift, Brezza, Baleno, Victoris, Vitara |
+| 0.54 | motorsport | global | press.autos (main) | M-Sport Ford bolsters driver line-up for WRC 2027 |
+| 0.53 | ev | global | press.autos (main) | BMW's First Electric 3 Series Wagon Revealed In Patent Filing Ahead Of 2027 Debut |
+
+By site: press.autos (main) 8, press.autos India 7
+By category: ev 6, motorsport 4, trends 3, motorcycles 1, suvs 1
+- drafted for **press.autos**: BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3 (WordPress ID 5917, 7 review notes)
+- skipped (no readable source): The Mercedes GLC EV Is An Absolute Triumph. That's Why It's An InsideEVs Editors' Choice
+- drafted for **press.autos India**: Triumph Tiger 900 price in India starts at Rs 16.95 lakh (WordPress ID 2086, 5 review notes)
+- skipped (no readable source): Yamaha Is Bringing One Of Its Most Successful Motorcycle Strategies To Electric Scooters
+- drafted for **press.autos**: Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound (WordPress ID 5918, 4 review notes)
+
+Source pages that couldn't be read: insideevs.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-16 07:36 UTC
 
 ## press.autos social sharing
@@ -563,36 +604,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 9 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-12 15:18 UTC
-
-Discovered 148 recent items, 13 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | commercial | global | press.autos (main) | This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR |
-| 0.54 | suvs | IN | press.autos India | Hyundai New 7-Seater SUV Spied Testing In India For The First Time |
-| 0.57 | ev | global | press.autos (main) | Maserati Tridente Concept Unveiled – Is This The Future Of Italian GTs? |
-| 0.53 | trends | IN | press.autos India | Renault, Nissan Sales Breakup Nov 2026 – Duster Double, Tekton New Low |
-| 0.51 | motorsport | global | press.autos (main) | MotoGP crash statistics: Who fell the most during the 2026 season? |
-| 0.50 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom – Launch Soon |
-| 0.48 | trends | IN | press.autos India | TVS Motor to expand India manufacturing base, double Indonesia capacity by 2030 |
-| 0.47 | tech | IN | press.autos India | Hyundai Motor Group Begins Construction Of New R&D Hub In Telangana! |
-
-By site: press.autos India 5, press.autos (main) 3
-By category: trends 2, commercial 1, suvs 1, ev 1, motorsport 1, motorcycles 1, tech 1
-- drafted for **press.autos**: Windrose E700 electric semi logs 332,749 km in 272 days (WordPress ID 5614, 5 review notes)
-- drafted for **press.autos**: Maserati Tridente Concept unveiled at Maserati Day in Modena (WordPress ID 5616, 4 review notes)
-- skipped (not enough facts): MotoGP crash statistics: Who fell the most during the 2026 season?
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
