@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-16 22:02 UTC
+
+**press.autos**: 5 pending engine drafts
+- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
+**press.autos India**: 47 pending engine drafts
+- Triumph Tiger 900 price in India starts at Rs 16.95 lakh: SEO 58/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Mahindra Scorpio sales rise to 56,424 units in November 2026: SEO 17/100
+- Maruti Suzuki November 2026 sales rise 10.6% to 189,123 units: SEO 50/100
+- Maruti Suzuki leads November 2026 Indian car sales with 1.80 lakh units: SEO 8/100
+- Hyundai ships 51,850 vehicles in India in November 2026, up 3% YoY: SEO 8/100
+- Sub‑4m SUV launches 2027: New models from Maruti, Tata, Mahindra, VinFast and ot: SEO 17/100
+- Volkswagen targets sales boost with new sub‑4 metre SUV in India: SEO 17/100
+- TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh: SEO 42/100
+- Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
+- Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-16 12:55 UTC
 
 **press.autos**: 3 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 **press.autos India**: 30 pending engine drafts
 - Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
 - TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-11 18:11 UTC
-
-**press.autos**: 24 pending engine drafts
-- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
-- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
-- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
-- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
-- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-**press.autos India**: 30 pending engine drafts
-- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
 
 Drafts checked this run: 15.
 
