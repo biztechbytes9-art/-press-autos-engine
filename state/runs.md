@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-16 22:48 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-16 22:23 UTC
 
 ## press.autos social sharing
@@ -571,37 +581,4 @@ By category: commercial 1, trends 1, motorcycles 1, suvs 1
 - drafted for **press.autos**: Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks (WordPress ID 5627, 9 review notes)
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-12 17:21 UTC
-
-Discovered 154 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.59 | motorsport | global | press.autos (main) | Early race debut made for upside-down rear wing prototype on Haas F1 car |
-| 0.48 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom – Launch Soon |
-| 0.59 | ev | global | press.autos (main) | Zeekr celebrates 1 MILLION deliveries as it plans South American expansion |
-| 0.46 | suvs | IN | press.autos India | Hyundai New 7-Seater SUV Spied Testing In India For The First Time |
-| 0.54 | motorsport | global | press.autos (main) | FIA grants NASCAR and IndyCar ten-year permit for international events |
-| 0.45 | trends | IN | press.autos India | Renault, Nissan Sales Breakup Nov 2026 – Duster Double, Tekton New Low |
-| 0.53 | reviews | global | press.autos (main) | 2028 Genesis G90 Is All Glamour And No Grille |
-| 0.41 | trends | IN | press.autos India | TVS Motor to expand India manufacturing base, double Indonesia capacity by 2030 |
-| 0.41 | tech | IN | press.autos India | Hyundai Motor Group Begins Construction Of New R&D Hub In Telangana! |
-
-By site: press.autos India 5, press.autos (main) 4
-By category: motorsport 2, trends 2, motorcycles 1, ev 1, suvs 1, reviews 1, tech 1
-- drafted for **press.autos**: Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi (WordPress ID 5620, 4 review notes)
-- drafted for **press.autos**: Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership (WordPress ID 5622, 4 review notes)
-- drafted for **press.autos**: FIA issues ten‑year international permit for NASCAR and IndyCar (WordPress ID 5623, 2 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x2).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
