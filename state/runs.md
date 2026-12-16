@@ -1,4 +1,37 @@
 <!-- run -->
+# Run 2026-12-16 03:50 UTC
+
+Discovered 162 recent items, 7 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Sources not working: RushLane (failed (415)).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.73 | ev | global | press.autos (main) | BMW M3 EV to debut January 6, 2027 – 850 PS quad-motor ZA0 sedan to be shown at CES 2027 in Las Vegas |
+| 0.62 | trends | IN | press.autos India | Top 10 Most Sold Cars Nov 2026 – Dzire, Swift, Nexon, Punch, Scorpio |
+| 0.63 | motorsport | global | press.autos (main) | Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit |
+| 0.50 | trends | IN | press.autos India | Maruti Suzuki to hike prices by up to ₹30,000 from January 2027 |
+| 0.61 | ev | MY | press.autos (main) | Perodua’s national EV project has involved 62 vendors, over 300 local engineers – MITI |
+| 0.48 | ev | IN | press.autos India | 2027 MG Comet Facelift Could Offer More Range With 24kWh Battery |
+
+By site: press.autos (main) 3, press.autos India 3
+By category: ev 3, trends 2, motorsport 1
+- model page update queued for **BMW M3** (press.autos) (new page created, pending): BMW M3 EV to debut January 6, 2027 – 850 PS quad-motor ZA0 sedan to be shown at CES 2027 in Las Vegas
+- drafted for **press.autos India**: Maruti Suzuki leads November 2026 Indian car sales with 1.80 lakh units (WordPress ID 2082, 5 review notes)
+- drafted for **press.autos**: Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation (WordPress ID 5910, 5 review notes)
+- skipped (no readable source): Maruti Suzuki to hike prices by up to ₹30,000 from January 2027
+- drafted for **press.autos**: Perodua QV‑E EV project hits 62 vendors and 300 engineers (WordPress ID 5911, 5 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-15 07:46 UTC
 
 Discovered 151 recent items, 14 candidate stories above score 0.45.
@@ -608,31 +641,4 @@ By category: tech 3, motorsport 2, motorcycles 2, trends 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-12 09:35 UTC
-
-Discovered 119 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Sources not working: RushLane (failed (415)), MotorBeam (failed).
-Room left today: press.autos 9, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | motorsport | global | press.autos (main) | Red Bull retains third in F1 standings as McLaren's right of review is rejected |
-| 0.55 | motorcycles | IN | press.autos India | TVS MotoSoul 6.0: From New Ronin Colours to TR 300R Rally Bike and iQube Updates |
-| 0.55 | tech | IN | press.autos India | Cybersecurity gaps expose weak links across India&#039;s automotive supply chain |
-| 0.52 | trends | IN | press.autos India | Hyundai India Begins Work On New R&D Centre – Multiple New Launches Planned |
-
-By site: press.autos India 3, press.autos (main) 1
-By category: motorsport 1, motorcycles 1, tech 1, trends 1
-- skipped (same model as a story in the last 48 hours): Red Bull retains third in F1 standings as McLaren's right of review is rejected
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
