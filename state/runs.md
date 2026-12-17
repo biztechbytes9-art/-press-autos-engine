@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-17 23:42 UTC
+
+Discovered 229 recent items, 8 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.68 | suvs | US | press.autos (main) | Scout's Factory Will Also Build A Rugged Audi SUV |
+| 0.60 | ev | IN | press.autos India | Honda QC3 Electric Scooter Reaches Showrooms Ahead Of Deliveries |
+| 0.61 | tech | US | press.autos (main) | 6 Gas Station Chains Accused Of Price Fixing Thanks To Everyone's Favorite New Technology, 'AI' |
+| 0.53 | motorcycles | IN | press.autos India | 2027 Yamaha MT-15 Facelift Showcased To Dealers – Launch Soon |
+| 0.58 | ev | US | press.autos (main) | Wawa now offers EV charging at 1 in 4 stores |
+| 0.54 | ev | global | press.autos (main) | Volvo wants to make charging your EV at home cheaper, with cash back |
+
+By site: press.autos (main) 4, press.autos India 2
+By category: ev 3, suvs 1, tech 1, motorcycles 1
+- drafted for **press.autos**: Audi to build rugged US off‑road SUV on Scout platform by 2030 (WordPress ID 5942, 3 review notes)
+- drafted for **press.autos India**: Honda QC3 electric scooter now in Indian showrooms at Rs 1.35 lakh (WordPress ID 2105, 4 review notes)
+- drafted for **press.autos**: US gas station chains and software firm sued over AI price fixing (WordPress ID 5943, 3 review notes)
+
+Source pages that couldn't be read: insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-17 20:03 UTC
 
 ## press.autos social sharing
@@ -565,32 +595,4 @@ By category: trends 3, motorsport 2, motorcycles 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), kia.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-13 09:57 UTC
-
-Discovered 74 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.65 | trends | IN | press.autos India | Kia Sales Breakup Nov 2026 – Seltos Leads, Syros Sales Triple After EV Launch |
-| 0.61 | motorsport | global | press.autos (main) | What F1's V8 framework really means – and the key factor that wasn't publicly announced |
-| 0.58 | motorcycles | IN | press.autos India | TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh |
-| 0.56 | trends | IN | press.autos India | Maruti Suzuki warns of production impact in Haryana after fire at supplier&#039;s facility |
-| 0.50 | trends | IN | press.autos India | Hyundai Sales Analysis Nov 2026 – Creta, Venue, Exter, i20, Aura, Bayon |
-
-By site: press.autos India 4, press.autos (main) 1
-By category: trends 3, motorsport 1, motorcycles 1
-- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
-- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
