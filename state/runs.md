@@ -1,4 +1,41 @@
 <!-- run -->
+# Run 2026-12-17 19:03 UTC
+
+Discovered 223 recent items, 17 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | ev | US | press.autos (main) | Nissan Leaf Base Model Canceled: Another Affordable EV Bites The Dust |
+| 0.64 | ev | IN | press.autos India | Honda QC3 Electric Scooter Reaches Showrooms Ahead Of Deliveries |
+| 0.63 | ev | global | press.autos (main) | BYD takes Nürburgring production EV record back from Porsche in 6:50 |
+| 0.51 | motorcycles | IN | press.autos India | 2027 Yamaha MT-15 Facelift Showcased To Dealers – Launch Soon |
+| 0.60 | suvs | US | press.autos (main) | Audi’s next SUV will have Scout DNA |
+| 0.46 | commercial | IN | press.autos India | Baaz plans major fleet expansion, targets over ₹230 crore revenue by next fiscal |
+| 0.59 | suvs | MY | press.autos (main) | Proton X30 AMA02 teased – base petrol, i-HEV hybrid; Saga MC3 screens, auto AC, blue seats; Jan launch |
+| 0.58 | suvs | US | press.autos (main) | Audi Confirms A 'Rugged SUV' For America |
+| 0.58 | suvs | global | press.autos (main) | Peugeot Might Build An 805-HP, Street-Legal Rally Car |
+| 0.54 | motorsport | global | press.autos (main) | Mercedes highlighted F1 2026 as "our year" during ground-effect struggles |
+| 0.54 | motorsport | global | press.autos (main) | Project Rally One unveils line-up for Monte Carlo |
+| 0.54 | motorsport | global | press.autos (main) | New WRC constructor unveils Monte Carlo driver line-up |
+| 0.54 | motorsport | US | press.autos (main) | Alex Bowman to drive No. 55 in 2027 Daytona 500 for Hendrick Motorsports |
+
+By site: press.autos (main) 10, press.autos India 3
+By category: suvs 4, motorsport 4, ev 3, motorcycles 1, commercial 1
+- skipped (no readable source): Nissan Leaf Base Model Canceled: Another Affordable EV Bites The Dust
+- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+
+Source pages that couldn't be read: insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-17 18:44 UTC
 
 ## press.autos social sharing
@@ -571,29 +608,6 @@ AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 By site: press.autos India 1
 By category: trends 1
 - drafted for **press.autos India**: Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY (WordPress ID 2063, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-13 03:57 UTC
-
-Discovered 92 recent items, 1 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.46 | suvs | IN | press.autos India | Updated Maruti Suzuki Fronx Expected To Launch In 2027 |
-
-By site: press.autos India 1
-By category: suvs 1
-- drafted for **press.autos India**: Maruti Suzuki Fronx update slated for 2027 launch (WordPress ID 2061, 5 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
