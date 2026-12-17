@@ -1,4 +1,32 @@
 <!-- run -->
+# Run 2026-12-17 05:56 UTC
+
+Discovered 153 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | tech | global | press.autos (main) | Tesla renames Full Self Driving to Tesla Assisted Driving in Europe, gains hands-free driving approval in EU |
+| 0.60 | ev | IN | press.autos India | Ultraviolette X-47 Electric Motorcycles Complete 50,000km Himalayan Expedition With Indian Army |
+| 0.53 | motorcycles | MY | press.autos (main) | 2026 Honda Vario 160 price drop for Malaysia, RM9,398 |
+| 0.57 | motorcycles | IN | press.autos India | Updated Yamaha MT-15 To Launch In India Soon, Could Get Major Design Changes |
+| 0.53 | suvs | IN | press.autos India | Nissan Patrol To Be Launched In Early 2027 In India – Report |
+| 0.47 | ev | IN | press.autos India | Honda QC3 Electric Scooter Reach Showroom – Deliveries Soon |
+
+By site: press.autos India 4, press.autos (main) 2
+By category: ev 2, motorcycles 2, tech 1, suvs 1
+- drafted for **press.autos**: Tesla Assisted Driving wins EU‑wide hands‑free approval (WordPress ID 5934, 3 review notes)
+- drafted for **press.autos India**: Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army (WordPress ID 2093, 3 review notes)
+- drafted for **press.autos India**: Yamaha MT-15 update to debut in India early 2027 (WordPress ID 2095, 5 review notes)
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-16 23:12 UTC
 
 Discovered 194 recent items, 14 candidate stories above score 0.45.
@@ -563,32 +591,4 @@ By site: press.autos India 3
 By category: motorcycles 1, trends 1, suvs 1
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-12 21:19 UTC
-
-Discovered 142 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 2, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.55 | used-cars | US | press.autos (main) | Get Almost 500 HP On The Cheap With A Used Chevy Blazer EV Police Car |
-| 0.51 | reviews | IN | press.autos India | Volkswagen Virtus Facelift Variant-Wise Features, Colours, Specs & More |
-| 0.46 | motorcycles | IN | press.autos India | 2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom – Launch Soon |
-| 0.42 | trends | IN | press.autos India | Renault, Nissan Sales Breakup Nov 2026 – Duster Double, Tekton New Low |
-| 0.37 | suvs | IN | press.autos India | Hyundai New 7-Seater SUV Spied Testing In India For The First Time |
-
-By site: press.autos India 4, press.autos (main) 1
-By category: used-cars 1, reviews 1, motorcycles 1, trends 1, suvs 1
-- drafted for **press.autos**: Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage (WordPress ID 5632, 4 review notes)
-- model page update queued for **Volkswagen Virtus** (press.autos) (new page created, pending): Volkswagen Virtus Facelift Variant-Wise Features, Colours, Specs & More
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
