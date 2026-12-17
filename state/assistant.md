@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-17 10:37 UTC
+
+**press.autos**: 8 pending engine drafts
+- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
+- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
+- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
+- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
+- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Yamaha MT-15 update to debut in India early 2027: SEO 42/100
+- Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army: SEO 33/100; did: 1 Wikimedia Commons photo(s) added with credits
+- Maruti Suzuki Y43 SUV spied, slated for H2 2027 launch: SEO 58/100
+- Triumph Tiger 900 price in India starts at Rs 16.95 lakh: SEO 58/100
+- Mahindra Scorpio sales rise to 56,424 units in November 2026: SEO 17/100
+- Maruti Suzuki November 2026 sales rise 10.6% to 189,123 units: SEO 50/100
+- Maruti Suzuki leads November 2026 Indian car sales with 1.80 lakh units: SEO 8/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-17 02:54 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -587,29 +610,6 @@ Drafts checked this run: 15.
 - Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
 - India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
 - KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-11 21:49 UTC
-
-**press.autos**: 24 pending engine drafts
-**press.autos India**: 30 pending engine drafts
-- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
-- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
-- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
-- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
-- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
-- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
-- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
-- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
-- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
 
 Drafts checked this run: 15.
 
