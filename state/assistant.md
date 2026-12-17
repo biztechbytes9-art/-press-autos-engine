@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-17 02:54 UTC
+
+- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
+- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-16 22:02 UTC
 
 **press.autos**: 5 pending engine drafts
@@ -602,29 +610,6 @@ Drafts checked this run: 15.
 - Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
 - Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
 - Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-11 20:10 UTC
-
-**press.autos**: 24 pending engine drafts
-- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
-- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
-- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
-- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
-- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
-- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
-- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
-- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
-- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
-**press.autos India**: 30 pending engine drafts
-- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
-- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
 
 Drafts checked this run: 15.
 
