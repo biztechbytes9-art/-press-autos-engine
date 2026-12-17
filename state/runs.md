@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-17 18:44 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797424837&_=1797532837 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
+- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797424837&_=1797532957 (Caused by NewConne). Is Core 0.7.1+ installed?
+
+<!-- run -->
 # Run 2026-12-17 13:06 UTC
 
 Discovered 196 recent items, 24 candidate stories above score 0.45.
@@ -588,20 +598,4 @@ By category: suvs 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-13 01:55 UTC
-
-Discovered 99 recent items, 0 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
