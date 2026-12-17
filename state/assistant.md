@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-17 16:58 UTC
+
+**press.autos**: 9 pending engine drafts
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
+- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
+- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
+- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
+- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Maruti Suzuki price hike up to Rs 30,000 from January 2027: SEO 33/100
+- Tata Motors to invest Rs 4,000 crore in new Sanand unit, operations by 2028: SEO 33/100
+- Maruti Suzuki Y43 SUV spied, slated for H2 2027 launch: SEO 58/100
+- Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army: SEO 33/100
+- Yamaha MT-15 update to debut in India early 2027: SEO 42/100
+- Triumph Tiger 900 price in India starts at Rs 16.95 lakh: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-17 10:37 UTC
 
 **press.autos**: 8 pending engine drafts
@@ -587,29 +610,6 @@ Drafts checked this run: 0.
 - Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
 **press.autos India**: 32 pending engine drafts
 - BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-11 23:48 UTC
-
-**press.autos**: 24 pending engine drafts
-- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
-- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
-- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Mercedes-AMG C 53 electric unveiled with 671 hp and up to 414 mi WLTP range: SEO 33/100
-- McLaren announces Ella Häkkinen for 2027 F1 Academy season: SEO 25/100
-- Bomba records four EV charging fires in Malaysia from 2023 to September 2026: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-- 2027 Mercedes-AMG C53 EV unveiled with 680 PS and up to 666 km range: SEO 25/100
-**press.autos India**: 30 pending engine drafts
-- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
-- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
 
 Drafts checked this run: 15.
 
