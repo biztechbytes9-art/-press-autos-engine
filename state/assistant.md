@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-17 21:32 UTC
+
+**press.autos**: 9 pending engine drafts
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
+- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
+- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
+- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Tata Motors to invest Rs 4,000 crore in new Sanand unit, operations by 2028: SEO 33/100
+- Maruti Suzuki price hike up to Rs 30,000 from January 2027: SEO 33/100
+- Maruti Suzuki Y43 SUV spied, slated for H2 2027 launch: SEO 58/100
+- Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army: SEO 33/100
+- Yamaha MT-15 update to debut in India early 2027: SEO 42/100
+- Triumph Tiger 900 price in India starts at Rs 16.95 lakh: SEO 58/100
+- Mahindra Scorpio sales rise to 56,424 units in November 2026: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-17 16:58 UTC
 
 **press.autos**: 9 pending engine drafts
@@ -589,27 +612,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-12 02:37 UTC
-
-**press.autos**: 25 pending engine drafts
-- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
-- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
-- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
-- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
-- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
-- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
-- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
-- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-- Verstappen Racing Mercedes-AMG GT3 skips IMSA test, heads to Rolex 24 debut: SEO 33/100
-- Global 125cc motorcycle sales slip 5.19% in October 2026: SEO 67/100
-**press.autos India**: 32 pending engine drafts
-- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
-
-Drafts checked this run: 15.
 
