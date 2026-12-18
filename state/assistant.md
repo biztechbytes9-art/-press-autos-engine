@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-18 01:02 UTC
+
+**press.autos**: 11 pending engine drafts
+- US gas station chains and software firm sued over AI price fixing: SEO 42/100
+- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Honda QC3 electric scooter now in Indian showrooms at Rs 1.35 lakh: SEO 42/100
+- Tata Motors to invest Rs 4,000 crore in new Sanand unit, operations by 2028: SEO 33/100
+- Maruti Suzuki price hike up to Rs 30,000 from January 2027: SEO 33/100
+- Maruti Suzuki November 2026 sales rise 10.6% to 189,123 units: SEO 50/100
+- Maruti Suzuki leads November 2026 Indian car sales with 1.80 lakh units: SEO 8/100
+- Hyundai ships 51,850 vehicles in India in November 2026, up 3% YoY: SEO 8/100
+- Sub‑4m SUV launches 2027: New models from Maruti, Tata, Mahindra, VinFast and ot: SEO 17/100
+- Volkswagen targets sales boost with new sub‑4 metre SUV in India: SEO 17/100
+- TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh: SEO 42/100
+- Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
+- Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-17 21:32 UTC
 
 **press.autos**: 9 pending engine drafts
@@ -604,12 +627,4 @@ Drafts checked this run: 15.
 - Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-12 04:19 UTC
-
-- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
-- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
-
-Drafts checked this run: 0.
 
