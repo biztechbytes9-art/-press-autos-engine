@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-18 23:47 UTC
+
+Discovered 187 recent items, 9 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 7, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.58 | ev | global | press.autos (main) | EVs could cost $2,900 less than gas cars – without tax credits |
+| 0.55 | trends | IN | press.autos India | Sub 4m SUV Sales Nov 2026 – Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG |
+| 0.54 | ev | US | press.autos (main) | Connecticut just turned its lampposts into EV chargers |
+| 0.52 | motorcycles | IN | press.autos India | Harley-Davidson X350T India Launch On January 12, 2027: What to expect? |
+| 0.46 | motorcycles | IN | press.autos India | KTM 490 Duke With Twin-Cyl Engine Spied – Launch 2027? |
+| 0.45 | ev | IN | press.autos India | Maruti Y43 Spied Charging – Sub 4m Punch EV Rival? |
+
+By site: press.autos India 4, press.autos (main) 2
+By category: ev 3, motorcycles 2, trends 1
+- drafted for **press.autos**: Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38 (WordPress ID 5955, 2 review notes)
+- skipped (same model as a story in the last 48 hours): Sub 4m SUV Sales Nov 2026 – Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG
+- drafted for **press.autos India**: Harley‑Davidson X350T to launch in Bengaluru on 12 January 2027 (WordPress ID 2120, 4 review notes)
+- drafted for **press.autos**: KTM 490 Duke set for 2027 debut with parallel‑twin engine (WordPress ID 5956, 3 review notes)
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-18 19:19 UTC
 
 ## press.autos social sharing
@@ -607,14 +636,4 @@ By category: motorsport 1, ev 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-13 16:49 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 9 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
