@@ -1,4 +1,39 @@
 <!-- run -->
+# Run 2026-12-18 05:22 UTC
+
+Discovered 204 recent items, 15 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (2 searches ok, 1 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.71 | ev | global | press.autos (main) | Denza Z sets Nürburgring Nordschleife production EV lap record, beats Porsche, Yangwang – 6:50.964 mins |
+| 0.57 | motorcycles | IN | press.autos India | Harley X350T Launch 13th Jan 2027 – New 350cc Engine |
+| 0.58 | tech | GB | press.autos (main) | Renault Twingo gets 2-star Euro NCAP rating; Renault defends base variant ADAS omission on cost, usage |
+| 0.56 | tech | IN | press.autos India | Gadkari flags five key technologies to improve vehicle safety; V2V communication to reduce crashes by 80% |
+| 0.55 | motorsport | global | press.autos (main) | Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up |
+| 0.56 | motorcycles | IN | press.autos India | Harley-Davidson X350T To Be Launched In India Next Month |
+| 0.53 | motorsport | global | press.autos (main) | Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT |
+| 0.53 | trends | IN | press.autos India | Skoda Cars To Get Costlier By Up To Rs 30,000 From January 2027 |
+| 0.53 | ev | global | press.autos (main) | ASEAN, China work towards common EV standards |
+| 0.51 | motorcycles | IN | press.autos India | New Bajaj ADV Close To Production – Spied In Brazil Before Launch |
+| 0.53 | ev | US | press.autos (main) | Wawa now offers EV charging at 1 in 4 stores |
+| 0.46 | motorcycles | IN | press.autos India | 2027 Yamaha MT-15 Facelift Showcased To Dealers – Launch Soon |
+
+By site: press.autos (main) 6, press.autos India 6
+By category: motorcycles 4, ev 3, tech 2, motorsport 2, trends 1
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+
+Source pages that couldn't be read: motor1.com (HTTP 403 x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-17 23:42 UTC
 
 Discovered 229 recent items, 8 candidate stories above score 0.45.
@@ -563,36 +598,6 @@ By category: trends 2, ev 1, suvs 1, motorsport 1, motorcycles 1
 - drafted for **press.autos India**: TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh (WordPress ID 2071, 6 review notes)
 
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-13 11:36 UTC
-
-Discovered 73 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.62 | trends | IN | press.autos India | Kia Sales Breakup Nov 2026 – Seltos Leads, Syros Sales Triple After EV Launch |
-| 0.59 | motorsport | global | press.autos (main) | What F1's V8 framework really means – and the key factor that wasn't publicly announced |
-| 0.56 | motorcycles | IN | press.autos India | TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh |
-| 0.48 | motorsport | global | press.autos (main) | Collectors can buy official Formula 1 show cars at new F1 Authentics Las Vegas showroom |
-| 0.54 | trends | IN | press.autos India | Maruti Suzuki warns of production impact in Haryana after fire at supplier&#039;s facility |
-| 0.53 | trends | IN | press.autos India | Hyundai Sales Analysis Nov 2026 – Creta, Venue, Exter, i20, Aura, Bayon |
-
-By site: press.autos India 4, press.autos (main) 2
-By category: trends 3, motorsport 2, motorcycles 1
-- drafted for **press.autos India**: Kia November 2026 sales hit 27,402 units in India (WordPress ID 2065, 5 review notes)
-- drafted for **press.autos**: FIA ratifies V8 engine return and 2030 technical framework for Formula 1 (WordPress ID 5641, 2 review notes)
-- drafted for **press.autos**: F1 Authentics opens first international showroom in Las Vegas in 2027 (WordPress ID 5642, 2 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), kia.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x2).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
