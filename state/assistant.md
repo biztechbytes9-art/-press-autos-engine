@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-18 19:19 UTC
+
+**press.autos**: 14 pending engine drafts
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
+- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
+- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
+- US gas station chains and software firm sued over AI price fixing: SEO 42/100
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
+- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
+- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
+- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Mercedes‑Benz price cut up to Rs 65 lakh in India: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Mahindra Beacon electric SUV to debut on 11 January 2027 in Udaipur: SEO 50/100; did: official video embedded (Mahindra Electric Origin SUVs)
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-18 14:27 UTC
 
 **press.autos**: 13 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 - Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
 - India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
 - KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-12 10:02 UTC
-
-**press.autos**: 16 pending engine drafts
-**press.autos India**: 36 pending engine drafts
-- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
-- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
-- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
-- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
-- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
-- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
-- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
-- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
-- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
-- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
-- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
-- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
-- India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
-- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
 
 Drafts checked this run: 15.
 
