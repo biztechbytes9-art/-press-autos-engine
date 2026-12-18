@@ -1,4 +1,40 @@
 <!-- run -->
+# Run 2026-12-18 19:00 UTC
+
+Discovered 230 recent items, 13 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.71 | ev | IN | press.autos India | Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027 |
+| 0.58 | ev | global | press.autos (main) | Subaru’s next electric SUV looks ready to get dirty |
+| 0.60 | trends | IN | press.autos India | Mercedes-Benz Slashes Car Prices By Up To Rs 65 Lakh After India-EU FTA |
+| 0.58 | trends | DE | press.autos (main) | Volvo's European Factory Will Soon Build Cars From Other Brands |
+| 0.56 | ev | IN | press.autos India | New Mahindra Beacon Electric SUV Teased – Premium Flagship Over 4.7m, Launch 11 Jan 2027 |
+| 0.58 | ev | US | press.autos (main) | Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky |
+| 0.56 | motorcycles | IN | press.autos India | Harley-Davidson X350T India Launch On January 12, 2027: What to expect? |
+| 0.49 | ev | global | press.autos (main) | Hyundai’s new Santa Fe Hybrid paves the way for something even more electric |
+| 0.55 | trends | IN | press.autos India | Sub 4m SUV Sales Nov 2026 – Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG |
+| 0.49 | motorcycles | IN | press.autos India | KTM 490 Duke With Twin-Cyl Engine Spied – Launch 2027? |
+| 0.48 | ev | IN | press.autos India | Maruti Y43 Spied Charging – Sub 4m Punch EV Rival? |
+| 0.41 | trends | IN | press.autos India | VW & Skoda Sales Analysis Nov 2026 – Kylaq, Slavia, Taigun, Virtus, Kushaq |
+
+By site: press.autos India 8, press.autos (main) 4
+By category: ev 6, trends 4, motorcycles 2
+- drafted for **press.autos India**: Mahindra Beacon electric SUV to debut on 11 January 2027 in Udaipur (WordPress ID 2113, 4 review notes)
+- drafted for **press.autos**: Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches (WordPress ID 5952, 6 review notes)
+- drafted for **press.autos India**: Mercedes‑Benz price cut up to Rs 65 lakh in India (WordPress ID 2115, 6 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-18 18:25 UTC
 
 ## press.autos social sharing
@@ -581,31 +617,4 @@ Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 - press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797068887&_=1797176887 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
 - press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797068887&_=1797177007 (Caused by NewConne). Is Core 0.7.1+ installed?
-
-<!-- run -->
-# Run 2026-12-13 15:23 UTC
-
-Discovered 84 recent items, 6 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 7, press.autos India 1. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.58 | motorsport | global | press.autos (main) | Marc Marquez finally celebrates his 10th title in Cervera with Ducati |
-| 0.51 | trends | IN | press.autos India | Maruti Suzuki warns of production impact in Haryana after fire at supplier&#039;s facility |
-| 0.49 | trends | IN | press.autos India | Hyundai Sales Analysis Nov 2026 – Creta, Venue, Exter, i20, Aura, Bayon |
-
-By site: press.autos India 2, press.autos (main) 1
-By category: trends 2, motorsport 1
-- drafted for **press.autos**: Marc Marquez celebrates eighth MotoGP title in Cervera with Ducati (WordPress ID 5650, 4 review notes)
-- skipped (no readable source): Maruti Suzuki warns of production impact in Haryana after fire at supplier&#039;s facility
-- drafted for **press.autos India**: Hyundai ships 51,850 vehicles in India in November 2026, up 3% YoY (WordPress ID 2075, 2 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
