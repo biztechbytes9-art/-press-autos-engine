@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-18 23:08 UTC
+
+**press.autos**: 14 pending engine drafts
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
+- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
+- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Mahindra Beacon electric SUV to debut on 11 January 2027 in Udaipur: SEO 50/100
+- Mercedes‑Benz price cut up to Rs 65 lakh in India: SEO 25/100
+- Mercedes-Benz price cut in India up to Rs 65 lakh from 18 December: SEO 33/100
+- Honda QC3 electric scooter now in Indian showrooms at Rs 1.35 lakh: SEO 42/100
+- Tata Motors to invest Rs 4,000 crore in new Sanand unit, operations by 2028: SEO 33/100
+- Maruti Suzuki price hike up to Rs 30,000 from January 2027: SEO 33/100
+- Maruti Suzuki Y43 SUV spied, slated for H2 2027 launch: SEO 58/100
+- Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army: SEO 33/100
+- Yamaha MT-15 update to debut in India early 2027: SEO 42/100
+- Triumph Tiger 900 price in India starts at Rs 16.95 lakh: SEO 58/100
+- Mahindra Scorpio sales rise to 56,424 units in November 2026: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-18 19:19 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 **press.autos India**: 36 pending engine drafts
 - TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
 - TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-12 11:51 UTC
-
-**press.autos**: 17 pending engine drafts
-- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
-- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-**press.autos India**: 36 pending engine drafts
-- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
-- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
-- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
-- KTM 160 Duke gets quickshifter and traction control, now in Indian showrooms: SEO 33/100
 
 Drafts checked this run: 15.
 
