@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-18 19:19 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-18 19:00 UTC
 
 Discovered 230 recent items, 13 candidate stories above score 0.45.
@@ -607,14 +617,4 @@ Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 9 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-13 15:52 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797068887&_=1797176887 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
-- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797068887&_=1797177007 (Caused by NewConne). Is Core 0.7.1+ installed?
 
