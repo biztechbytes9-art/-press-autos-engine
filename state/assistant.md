@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-18 07:18 UTC
+
+**press.autos**: 11 pending engine drafts
+- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
+- US gas station chains and software firm sued over AI price fixing: SEO 42/100
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
+- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
+- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
+- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
+- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Honda QC3 electric scooter now in Indian showrooms at Rs 1.35 lakh: SEO 42/100
+- Tata Motors to invest Rs 4,000 crore in new Sanand unit, operations by 2028: SEO 33/100
+- Maruti Suzuki price hike up to Rs 30,000 from January 2027: SEO 33/100
+- Maruti Suzuki Y43 SUV spied, slated for H2 2027 launch: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-18 01:02 UTC
 
 **press.autos**: 11 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 - TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
 - TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
 - Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-12 06:14 UTC
-
-**press.autos**: 21 pending engine drafts
-- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
-- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
-- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
-- BMW iX production ends on 31 December 2026, no direct replacement announced: SEO 42/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-- Colton Herta joins Team Penske's fourth entry for the 111th Indianapolis 500: SEO 8/100
-- Mercedes-Benz secures German plant agreement, adds 2.5 hours work week: SEO 25/100
-**press.autos India**: 36 pending engine drafts
-- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
-- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
-- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
-- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
-- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
-- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
-- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
 
 Drafts checked this run: 15.
 
