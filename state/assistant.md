@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-19 02:43 UTC
+
+**press.autos**: 16 pending engine drafts
+- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
+- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
+- US gas station chains and software firm sued over AI price fixing: SEO 42/100
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
+- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
+- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
+- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Harley‑Davidson X350T to launch in Bengaluru on 12 January 2027: SEO 25/100
+- Mahindra Beacon electric SUV to debut on 11 January 2027 in Udaipur: SEO 50/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-18 23:08 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 - India car retail sales rise 10.74% in November 2026, Maruti Suzuki leads: SEO 25/100
 - Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
 - Indian EV registrations surge 97% to 34,746 units in November 2026: SEO 8/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-12 14:09 UTC
-
-**press.autos**: 17 pending engine drafts
-- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
-- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
-- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
-- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
-- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
-- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
-- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
-- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
-- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
-- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-**press.autos India**: 36 pending engine drafts
-- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
-- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
 
 Drafts checked this run: 15.
 
