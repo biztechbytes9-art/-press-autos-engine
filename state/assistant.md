@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-19 22:36 UTC
+
+**press.autos**: 23 pending engine drafts
+- Cincinnati deploys two Gillig Low Floor electric buses: SEO 58/100
+- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
+- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
+- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
+- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
+- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
+- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
+- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
+- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
+- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+- Tata Motors to expand service network to 3,000 outlets in two years: SEO 25/100
+- Honda Avancier Hybrid SUV could debut at 2027 Auto Expo in India: SEO 58/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-19 18:55 UTC
 
 **press.autos**: 21 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 - Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
 - India commercial vehicle sales 99,769 in November 2026: SEO 17/100
 - Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-12 20:03 UTC
-
-**press.autos**: 23 pending engine drafts
-- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
-- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
-- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
-- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-**press.autos India**: 36 pending engine drafts
-- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
-- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
-- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
-- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
-- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
-- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
-- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
 
 Drafts checked this run: 15.
 
