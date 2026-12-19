@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-19 05:11 UTC
+
+Discovered 153 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.61 | motorsport | global | press.autos (main) | Hyundai Teases Project N GT, Its First RWD Entry-Level Customer Racer |
+| 0.52 | suvs | IN | press.autos India | Mahindra Scorpio Lifestyler Spied Near Pune Plant – Massive Road Presence |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: motorsport 1, suvs 1
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+- model page update failed for Mahindra Scorpio Lifestyler: HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionE
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-18 23:47 UTC
 
 Discovered 187 recent items, 9 candidate stories above score 0.45.
@@ -609,31 +632,6 @@ AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 
 | Score | Category | Country | Would go to | Story |
 | --- | --- | --- | --- | --- |
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-13 17:21 UTC
-
-Discovered 89 recent items, 3 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 2 items (3 searches ok, 1 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.55 | motorsport | global | press.autos (main) | The story behind F1's world championship trophy |
-| 0.48 | ev | global | press.autos (main) | Mansory Is Trying To Sell Its Green Carbon Bugatti Mistral For $15 Million |
-
-By site: press.autos (main) 2
-By category: motorsport 1, ev 1
-- skipped (not enough facts): The story behind F1's world championship trophy
-- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
