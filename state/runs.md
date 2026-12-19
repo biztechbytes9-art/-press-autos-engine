@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-19 21:21 UTC
+
+Discovered 139 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 5, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.55 | used-cars | global | press.autos (main) | How Much You Should Expect To Spend On Toyota RAV4 Hybrid Battery Replacement |
+| 0.42 | trends | IN | press.autos India | Tata Targets Major After-Sales Service Overhaul In 2 Years – Here’s The Plan |
+| 0.55 | commercial | US | press.autos (main) | Cincinnati, Ohio deploys its first ever battery electric transit bus |
+| 0.41 | motorcycles | IN | press.autos India | Yamaha Sales Breakup Nov 2026 – RayZR, XSR, Fascino, RZ, R15, MT15, Aerox, EC06 |
+| 0.52 | ev | global | press.autos (main) | Denza Z Racing Sets New Nurburgring Record, Beats Porsche Taycan Turbo GT |
+| 0.40 | motorcycles | IN | press.autos India | Royal Enfield Sales Nov 2026 – Classic, Hunter, Bullet, Himalayan, 650s |
+
+By site: press.autos (main) 3, press.autos India 3
+By category: motorcycles 2, used-cars 1, trends 1, commercial 1, ev 1
+- drafted for **press.autos**: Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty (WordPress ID 5976, 3 review notes)
+- drafted for **press.autos India**: Tata Motors to expand service network to 3,000 outlets in two years (WordPress ID 2124, 5 review notes)
+- drafted for **press.autos**: Cincinnati deploys two Gillig Low Floor electric buses (WordPress ID 5978, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), pressroom.toyota.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-19 19:26 UTC
 
 ## press.autos social sharing
@@ -645,14 +675,4 @@ By category: trends 4, ev 3, suvs 2, reviews 1, commercial 1, motorcycles 1
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-14 17:20 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 40 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
