@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-19 18:55 UTC
+
+**press.autos**: 21 pending engine drafts
+- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
+- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
+- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
+- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
+- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
+- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
+- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
+- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
+- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
+- US gas station chains and software firm sued over AI price fixing: SEO 42/100
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
+- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-19 14:44 UTC
 
 **press.autos**: 18 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 - TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
 - Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
 - Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-12 18:41 UTC
-
-**press.autos**: 22 pending engine drafts
-- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
-- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
-- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
-- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
-- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
-- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
-- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
-- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
-- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
-- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
-- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
-- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
-- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
-- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-**press.autos India**: 36 pending engine drafts
 
 Drafts checked this run: 15.
 
