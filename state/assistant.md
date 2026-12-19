@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-19 14:44 UTC
+
+**press.autos**: 18 pending engine drafts
+- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
+- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
+- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
+- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
+- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
+- US gas station chains and software firm sued over AI price fixing: SEO 42/100
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
+- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
+- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
+- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
+- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-19 08:41 UTC
 
 **press.autos**: 16 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 - Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
 - BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
 **press.autos India**: 36 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-12 16:49 UTC
-
-**press.autos**: 19 pending engine drafts
-- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
-- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
-- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
-- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-**press.autos India**: 36 pending engine drafts
-- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
-- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
-- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-- Kia Sorento gets five‑star Bharat NCAP rating in India: SEO 33/100
-- India electric two-wheeler sales hit 223,858 units in November 2026: SEO 25/100
 
 Drafts checked this run: 15.
 
