@@ -1,4 +1,39 @@
 <!-- run -->
+# Run 2026-12-19 12:07 UTC
+
+Discovered 138 recent items, 14 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.63 | ev | IN | press.autos India | Delhi records more than 51% rise in EV registrations this year |
+| 0.61 | ev | MY | press.autos (main) | Zeekr 9X pre-bookings open at Zeekr Carro – flagship PHEV SUV with up to 1,400 PS, est from RM800k |
+| 0.57 | suvs | IN | press.autos India | Honda Avancier SUV (Fortuner Rival) To Debut At 2027 Auto Expo |
+| 0.59 | tech | VN | press.autos (main) | Kim Long opens BYD Blade battery plant in Vietnam |
+| 0.56 | trends | IN | press.autos India | India-EU FTA – What It Means For Maruti Suzuki, Tata, Mahindra & Hyundai |
+| 0.53 | motorsport | global | press.autos (main) | Hyundai Teases Project N GT, Its First RWD Entry-Level Customer Racer |
+| 0.55 | motorcycles | IN | press.autos India | Royal Enfield Sales Nov 2026 – Classic, Hunter, Bullet, Himalayan, 650s |
+| 0.52 | motorcycles | IN | press.autos India | KTM 490 Duke Spied: New Twin-Cylinder Streetfighter To Take On BMW And Aprilia |
+| 0.48 | motorcycles | IN | press.autos India | Yamaha Sales Breakup Nov 2026 – RayZR, XSR, Fascino, RZ, R15, MT15, Aerox, EC06 |
+| 0.48 | suvs | IN | press.autos India | Honda Avancier And Prelude To Be Showcased At Bharat Mobility Expo 2027 |
+
+By site: press.autos India 7, press.autos (main) 3
+By category: motorcycles 3, ev 2, suvs 2, tech 1, trends 1, motorsport 1
+- skipped (no readable source): Delhi records more than 51% rise in EV registrations this year
+- drafted for **press.autos**: Zeekr 9X price and pre‑booking start in Malaysia from RM800,000 (WordPress ID 5960, 4 review notes)
+- drafted for **press.autos India**: Honda Avancier Hybrid SUV could debut at 2027 Auto Expo in India (WordPress ID 2123, 4 review notes)
+- drafted for **press.autos**: Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer racer (WordPress ID 5962, 3 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-19 05:11 UTC
 
 Discovered 153 recent items, 5 candidate stories above score 0.45.
@@ -618,20 +653,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 ## press.autos guides
 
 - skipped 'BH series registration: eligibility, road tax and how to apply': official sources could not be read (morth.gov.in, pib.gov.in). Check the URLs in config.yaml.
-
-<!-- run -->
-# Run 2026-12-13 19:23 UTC
-
-Discovered 89 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 2 items (2 searches ok, 2 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
