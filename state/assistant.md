@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-20 18:54 UTC
+
+**press.autos**: 24 pending engine drafts
+- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
+- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
+- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
+- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
+- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
+- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
+- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
+- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
+- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
+- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
+- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
+- US gas station chains and software firm sued over AI price fixing: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-20 13:50 UTC
 
 **press.autos**: 23 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 0.
 - Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
 - BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
 **press.autos India**: 37 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-13 03:27 UTC
-
-**press.autos**: 24 pending engine drafts
-- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
-- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
-- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
-- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
-- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-**press.autos India**: 36 pending engine drafts
-- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
-- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
-- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
-- Hyundai Ni1i three‑row SUV begins testing in India: SEO 42/100
-- India commercial vehicle sales 99,769 in November 2026: SEO 17/100
-- Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
-- Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
-- Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
 
 Drafts checked this run: 15.
 
