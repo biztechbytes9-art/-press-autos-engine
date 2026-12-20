@@ -1,4 +1,21 @@
 <!-- run -->
+# Run 2026-12-20 00:57 UTC
+
+Discovered 96 recent items, 0 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (3 searches ok, 1 failed, 3 skipped: time limit).
+Sources not working: RushLane (failed (415)), GaadiWaadi (failed (415)).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-19 21:21 UTC
 
 Discovered 139 recent items, 6 candidate stories above score 0.45.
@@ -635,44 +652,6 @@ By category: ev 3, trends 2, motorsport 1
 - drafted for **press.autos**: Perodua QV‑E EV project hits 62 vendors and 300 engineers (WordPress ID 5911, 5 review notes)
 
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-15 07:46 UTC
-
-Discovered 151 recent items, 14 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | reviews | global | press.autos (main) | New Nissan Skyline Unveiled With Twin-Turbo V6, RWD And Manual Gearbox |
-| 0.57 | ev | IN | press.autos India | MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers |
-| 0.63 | trends | CN | press.autos (main) | China Summons GM And Other US Automakers Over Proposed Ban On Chinese Cars |
-| 0.54 | trends | IN | press.autos India | Mahindra Sales Analysis Nov 2026 – Scorpio, XUV 3XO, Thar, Bolero, XEV 9S |
-| 0.60 | suvs | AU | press.autos (main) | New Kia Seltos Scores 5 Stars In Australia NCAP |
-| 0.54 | trends | IN | press.autos India | Maruti Sales Breakup Nov 2026 – Dzire, Swift, WagonR, Ertiga, Brezza, Fronx, Baleno, Victoris |
-| 0.59 | ev | global | press.autos (main) | Lambretta’s just-launched electric scooter may be the best-looking e-moped yet |
-| 0.53 | commercial | IN | press.autos India | Hydrogen retrofit plan for heavy vehicles faces infrastructure realty check |
-| 0.57 | motorcycles | MY | press.autos (main) | MForce launches five new models – QJMotor and CFMoto expand Malaysian range |
-| 0.52 | suvs | IN | press.autos India | Production-Spec Mahindra Vision S Interior Spied Again Ahead Of Launch |
-| 0.53 | trends | global | press.autos (main) | Legendary Mercedes And BMW Designer Paul Bracq Passes Away At 92 |
-| 0.53 | ev | MY | press.autos (main) | Proton eMas: 2,905 units sold in Malaysia in Nov 2026; 37,535 units sold, 1,277 exports YTD – eMas 5 top EV |
-
-By site: press.autos (main) 7, press.autos India 5
-By category: trends 4, ev 3, suvs 2, reviews 1, commercial 1, motorcycles 1
-- drafted for **press.autos**: 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑turbo V6 and manual option (WordPress ID 5908, 4 review notes)
-- skipped (no readable source): MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers
-- skipped (no readable source): China Summons GM And Other US Automakers Over Proposed Ban On Chinese Cars
-- drafted for **press.autos India**: Mahindra Scorpio sales rise to 56,424 units in November 2026 (WordPress ID 2079, 8 review notes)
-- drafted for **press.autos India**: Maruti Suzuki November 2026 sales rise 10.6% to 189,123 units (WordPress ID 2081, 4 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
