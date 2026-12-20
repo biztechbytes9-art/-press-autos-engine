@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-20 18:54 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-20 17:57 UTC
 
 ## press.autos social sharing
@@ -657,14 +667,4 @@ By category: ev 6, motorsport 4, trends 3, motorcycles 1, suvs 1
 Source pages that couldn't be read: insideevs.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-16 07:36 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797298322&_=1797406322 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
-- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797298322&_=1797406443 (Caused by NewConne). Is Core 0.7.1+ installed?
 
