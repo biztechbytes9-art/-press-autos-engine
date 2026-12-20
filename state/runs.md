@@ -1,4 +1,35 @@
 <!-- run -->
+# Run 2026-12-20 14:39 UTC
+
+Discovered 79 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | motorsport | global | press.autos (main) | 2027 Formula 1 pre-season testing: All dates, details and key information |
+| 0.56 | motorcycles | IN | press.autos India | TVS Sales Breakup Nov 2026 – Jupiter, Apache, XL, iQube, Raider, Ntorq, Radeon, Ronin |
+| 0.54 | ev | global | press.autos (main) | Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality |
+| 0.55 | ev | IN | press.autos India | CEER Exobot SUV Patented In India – 850 bhp, 0-100 In 2.9s |
+| 0.53 | trends | IN | press.autos India | JSW To Introduce A Line-Up Of Six Cars In India |
+| 0.53 | suvs | IN | press.autos India | Mahindra’s Big Launches In 2027 You Should Know About |
+
+By site: press.autos India 4, press.autos (main) 2
+By category: ev 2, motorsport 1, motorcycles 1, trends 1, suvs 1
+- skipped (not enough facts): 2027 Formula 1 pre-season testing: All dates, details and key information
+- drafted for **press.autos India**: TVS two-wheeler sales November 2026 rise 9.62% to 400,526 units (WordPress ID 2129, 3 review notes)
+- drafted for **press.autos**: Peugeot e‑T16 hyper hatch rumored to enter production (WordPress ID 5988, 6 review notes)
+- drafted for **press.autos India**: JSU Motors to launch six models in India, starting with Combat SUV (WordPress ID 2131, 5 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-20 08:10 UTC
 
 Discovered 72 recent items, 4 candidate stories above score 0.45.
@@ -629,16 +660,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-16 07:12 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-16 06:48 UTC
 
 ## press.autos social sharing
 
