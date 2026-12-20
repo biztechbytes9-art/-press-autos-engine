@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-12-20 20:05 UTC
+
+Discovered 84 recent items, 2 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 9, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | motorsport | global | press.autos (main) | RMC Motorsport unveils WRC 2027 car |
+| 0.51 | ev | IN | press.autos India | CEER Exobot SUV Patented In India – 850 bhp, 0-100 In 2.9s |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: motorsport 1, ev 1
+- skipped (no readable source): RMC Motorsport unveils WRC 2027 car
+- drafted for **press.autos India**: CEER Exobot SUV design patent filed in India with 850 bhp and 2.9 s 0‑100 (WordPress ID 2132, 4 review notes)
+
+Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-20 19:39 UTC
 
 ## press.autos social sharing
@@ -626,14 +651,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 0 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-16 22:00 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797350197&_=1797458197 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
-- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797350197&_=1797458318 (Caused by NewConne). Is Core 0.7.1+ installed?
 
