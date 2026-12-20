@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-20 23:34 UTC
+
+Discovered 76 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 1 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 9, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.57 | ev | US | press.autos (main) | How Expensive Is It To Replace A Honda CR-V Hybrid Battery? |
+| 0.53 | used-cars | global | press.autos (main) | Jaguar Introduces Special Handling Kit For The Iconic E-Type |
+
+By site: press.autos (main) 2
+By category: ev 1, used-cars 1
+- skipped (not enough facts): How Expensive Is It To Replace A Honda CR-V Hybrid Battery?
+- drafted for **press.autos**: Jaguar launches special handling kit for classic E‑Type from £4,996 (WordPress ID 5993, 4 review notes)
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-20 20:05 UTC
 
 Discovered 84 recent items, 2 candidate stories above score 0.45.
@@ -634,16 +657,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-16 22:48 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-16 22:23 UTC
 
 ## press.autos social sharing
 
