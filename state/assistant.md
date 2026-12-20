@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-20 13:50 UTC
+
+**press.autos**: 23 pending engine drafts
+- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
+- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
+- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
+- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
+- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
+- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
+- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
+- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
+- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
+- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
+- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
+- US gas station chains and software firm sued over AI price fixing: SEO 42/100
+- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-20 07:08 UTC
 
 **press.autos**: 23 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 - Mahindra SUV sales close to 500,000 units in FY27: SEO 50/100
 - Tata EV sales jump 101% in November 2026 to 15,892 units: SEO 33/100
 - Toyota India sales 2026 cross 324,000 units, hybrid pricing revealed: SEO 42/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-13 01:02 UTC
-
-**press.autos**: 24 pending engine drafts
-- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
-- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-**press.autos India**: 36 pending engine drafts
-- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
-- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
-- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
-- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
-- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-- TROMOX MC10 electric dirt bike launches in India at Rs 2.49 lakh: SEO 50/100
-- Hyundai Ioniq P launch set for 16 January 2027 as Mahindra eyes BE 07 debut: SEO 33/100
-- Next‑gen Hyundai i20 spied in Europe, India launch set for 2027‑28: SEO 8/100
-- Tata Motors targets 100,000 cars per month, 28,000 Tata Punch units: SEO 25/100
-- Volkswagen Virtus facelift launches in India on 29 November 2026: SEO 58/100
-- BMW Alpina makes India debut on 14 January 2027: SEO 25/100
 
 Drafts checked this run: 15.
 
