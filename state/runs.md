@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-12-20 08:10 UTC
+
+Discovered 72 recent items, 4 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.54 | suvs | IN | press.autos India | 3 New Tata SUVs Likely To Be Launched In H1 2027 |
+| 0.54 | suvs | IN | press.autos India | Mahindra’s Big Launches In 2027 You Should Know About |
+| 0.42 | trends | IN | press.autos India | Why Plug-In Hybrid Cars Could Be The Next Big Thing In India |
+
+By site: press.autos India 3
+By category: suvs 2, trends 1
+- drafted for **press.autos India**: Tata Motors to launch Tata Safari.ev and two more SUVs in early 2027 (WordPress ID 2127, 7 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-20 00:57 UTC
 
 Discovered 96 recent items, 0 candidate stories above score 0.45.
@@ -621,37 +646,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 0 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-16 03:50 UTC
-
-Discovered 162 recent items, 7 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Sources not working: RushLane (failed (415)).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.73 | ev | global | press.autos (main) | BMW M3 EV to debut January 6, 2027 – 850 PS quad-motor ZA0 sedan to be shown at CES 2027 in Las Vegas |
-| 0.62 | trends | IN | press.autos India | Top 10 Most Sold Cars Nov 2026 – Dzire, Swift, Nexon, Punch, Scorpio |
-| 0.63 | motorsport | global | press.autos (main) | Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit |
-| 0.50 | trends | IN | press.autos India | Maruti Suzuki to hike prices by up to ₹30,000 from January 2027 |
-| 0.61 | ev | MY | press.autos (main) | Perodua’s national EV project has involved 62 vendors, over 300 local engineers – MITI |
-| 0.48 | ev | IN | press.autos India | 2027 MG Comet Facelift Could Offer More Range With 24kWh Battery |
-
-By site: press.autos (main) 3, press.autos India 3
-By category: ev 3, trends 2, motorsport 1
-- model page update queued for **BMW M3** (press.autos) (new page created, pending): BMW M3 EV to debut January 6, 2027 – 850 PS quad-motor ZA0 sedan to be shown at CES 2027 in Las Vegas
-- drafted for **press.autos India**: Maruti Suzuki leads November 2026 Indian car sales with 1.80 lakh units (WordPress ID 2082, 5 review notes)
-- drafted for **press.autos**: Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation (WordPress ID 5910, 5 review notes)
-- skipped (no readable source): Maruti Suzuki to hike prices by up to ₹30,000 from January 2027
-- drafted for **press.autos**: Perodua QV‑E EV project hits 62 vendors and 300 engineers (WordPress ID 5911, 5 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
