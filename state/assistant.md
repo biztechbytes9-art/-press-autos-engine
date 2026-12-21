@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-21 09:47 UTC
+
+**press.autos**: 27 pending engine drafts
+- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
+- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
+- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
+- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
+- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
+- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
+- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
+- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
+- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
+- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
+- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
+- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
+- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-21 02:45 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -602,29 +625,6 @@ Drafts checked this run: 15.
 - Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
 - Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
 - TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-13 11:00 UTC
-
-**press.autos**: 24 pending engine drafts
-- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
-- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100
-- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
-- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
-- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
-- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
-- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
-- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
-- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
-- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
-- Nissan announces $1.4 billion US investment for Xterra, Frontier and new SUVs: SEO 17/100
-- McLaren to keep Mercedes power unit through 2030 season despite new customer lim: SEO 17/100
-- LiveWire bankruptcy filing and Harley‑Davidson stalking‑horse bid: SEO 42/100
-- Fukuzumi sets fastest lap at Suzuka Super Formula test: SEO 17/100
-**press.autos India**: 38 pending engine drafts
 
 Drafts checked this run: 15.
 
