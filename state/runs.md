@@ -1,4 +1,11 @@
 <!-- run -->
+# Run 2026-12-21 12:18 UTC
+
+## press.autos guides
+
+- skipped 'BH series registration: eligibility, road tax and how to apply': official sources could not be read (morth.gov.in, pib.gov.in). Check the URLs in config.yaml.
+
+<!-- run -->
 # Run 2026-12-21 05:42 UTC
 
 Discovered 68 recent items, 10 candidate stories above score 0.45.
@@ -649,40 +656,6 @@ By category: ev 2, motorcycles 2, tech 1, suvs 1
 - drafted for **press.autos**: Tesla Assisted Driving wins EU‑wide hands‑free approval (WordPress ID 5934, 3 review notes)
 - drafted for **press.autos India**: Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army (WordPress ID 2093, 3 review notes)
 - drafted for **press.autos India**: Yamaha MT-15 update to debut in India early 2027 (WordPress ID 2095, 5 review notes)
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-16 23:12 UTC
-
-Discovered 194 recent items, 14 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 4 items (3 searches ok, 1 failed, 3 skipped: time limit).
-Room left today: press.autos 6, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | ev | global | press.autos (main) | BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000 |
-| 0.51 | suvs | IN | press.autos India | New Maruti Y43 SUV Spied Before Launch In 2027 – Tata Punch Rival |
-| 0.63 | ev | global | press.autos (main) | GM and Hyundai end EV partnership before it bears fruit |
-| 0.51 | suvs | IN | press.autos India | Skoda Epiq Scores 5 Stars In Euro NCAP Crash Tests |
-| 0.63 | ev | global | press.autos (main) | Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV |
-| 0.50 | commercial | IN | press.autos India | Tata To Invest Rs 4,000 Crore In New Sanand Manufacturing Unit |
-| 0.63 | suvs | US | press.autos (main) | Toyota Recalls 147,000 Tundra Hybrid And Sequoia SUVs Over Engine Stalling Risk |
-| 0.50 | ev | IN | press.autos India | Honda QC3 Electric Scooter Reach Showroom – Deliveries Soon |
-| 0.58 | motorsport | global | press.autos (main) | Ferrari reveals name and launch date for 2027 F1 car |
-| 0.47 | trends | IN | press.autos India | Maruti Suzuki Cars To Get Costlier By Up To Rs 30,000 From January 2027 |
-| 0.54 | suvs | JP | press.autos (main) | Japan's Honda HR-V Twin Gains RS Hybrid With Fake Gears |
-| 0.45 | ev | IN | press.autos India | 2027 MG Comet Facelift Could Offer More Range With 24kWh Battery |
-
-By site: press.autos (main) 6, press.autos India 6
-By category: ev 5, suvs 4, commercial 1, motorsport 1, trends 1
-- drafted for **press.autos**: BYD Qin Plus EV price launch in China starts at $15,000 (WordPress ID 5927, 6 review notes)
-- drafted for **press.autos India**: Maruti Suzuki Y43 SUV spied, slated for H2 2027 launch (WordPress ID 2091, 7 review notes)
-- drafted for **press.autos**: Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack (WordPress ID 5930, 3 review notes)
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
