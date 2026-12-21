@@ -1,4 +1,44 @@
 <!-- run -->
+# Run 2026-12-21 15:17 UTC
+
+Discovered 128 recent items, 20 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.61 | ev | US | press.autos (main) | Subaru Teases Its Next Wilderness Model (And Its First Electric Off-Roader) |
+| 0.60 | ev | IN | press.autos India | Maruti Y2V Electric SUV Launch In H2 2027 – First Arena EV, Tour Version Likely |
+| 0.59 | motorsport | global | press.autos (main) | Aston Martin reveals contender for Fernando Alonso’s Dakar Rally return |
+| 0.58 | suvs | IN | press.autos India | Nissan Patrol India Bookings Open In Jan 2027 – 3.5L V6, 425 HP |
+| 0.58 | ev | DE | press.autos (main) | Volvo Is Selling Most Of Its Newly Upgraded European EV Plant To Geely |
+| 0.53 | suvs | IN | press.autos India | Hyundai Ni1i 7-Seater SUV Interior Spied For The First Time, Gets A Glimpse Of New Cabin |
+| 0.58 | motorsport | global | press.autos (main) | Skoda set for WRC top class comeback in 2027 |
+| 0.51 | ev | IN | press.autos India | CEER Exobot SUV Patented in India, 850hp Electric SUV Gets 560km Range |
+| 0.58 | commercial | US | press.autos (main) | Stellantis Supplier Claims Former CEO Carlos Tavares 'Killed The Golden Goose' In America |
+| 0.50 | motorcycles | IN | press.autos India | New Hero Mopeds Patented In India – Bajaj Yulu, TVS XL Rivals |
+| 0.56 | tech | US | press.autos (main) | These Youth ATVs Are Reportedly Deadly. They Haven't Been Recalled Because The Manufacturer Doesn't Agree |
+| 0.55 | motorsport | global | press.autos (main) | How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar |
+| 0.55 | motorsport | global | press.autos (main) | Cowell leaves Aston Martin as former Honda engineer joins |
+| 0.53 | motorsport | global | press.autos (main) | McLaren adopting "humble" approach to first WEC Hypercar season: We don't want to be "arrogant" |
+
+By site: press.autos (main) 9, press.autos India 5
+By category: motorsport 5, ev 4, suvs 2, commercial 1, motorcycles 1, tech 1
+- skipped (no readable source): Subaru Teases Its Next Wilderness Model (And Its First Electric Off-Roader)
+- drafted for **press.autos India**: Maruti Suzuki Y2V electric SUV slated for H2 2027 launch (WordPress ID 2139, 5 review notes)
+- drafted for **press.autos**: Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry (WordPress ID 6000, 3 review notes)
+- skipped (no readable source): Volvo Is Selling Most Of Its Newly Upgraded European EV Plant To Geely
+- drafted for **press.autos India**: Hyundai Ni1i interior revealed with black fabric seats and brushed‑metal door panels (WordPress ID 2141, 5 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-21 12:18 UTC
 
 ## press.autos guides
@@ -628,34 +668,6 @@ By category: ev 3, tech 3, trends 2, motorcycles 1, commercial 1
 - drafted for **press.autos India**: Maruti Suzuki price hike up to Rs 30,000 from January 2027 (WordPress ID 2102, 3 review notes)
 
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-17 05:56 UTC
-
-Discovered 153 recent items, 6 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.65 | tech | global | press.autos (main) | Tesla renames Full Self Driving to Tesla Assisted Driving in Europe, gains hands-free driving approval in EU |
-| 0.60 | ev | IN | press.autos India | Ultraviolette X-47 Electric Motorcycles Complete 50,000km Himalayan Expedition With Indian Army |
-| 0.53 | motorcycles | MY | press.autos (main) | 2026 Honda Vario 160 price drop for Malaysia, RM9,398 |
-| 0.57 | motorcycles | IN | press.autos India | Updated Yamaha MT-15 To Launch In India Soon, Could Get Major Design Changes |
-| 0.53 | suvs | IN | press.autos India | Nissan Patrol To Be Launched In Early 2027 In India – Report |
-| 0.47 | ev | IN | press.autos India | Honda QC3 Electric Scooter Reach Showroom – Deliveries Soon |
-
-By site: press.autos India 4, press.autos (main) 2
-By category: ev 2, motorcycles 2, tech 1, suvs 1
-- drafted for **press.autos**: Tesla Assisted Driving wins EU‑wide hands‑free approval (WordPress ID 5934, 3 review notes)
-- drafted for **press.autos India**: Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army (WordPress ID 2093, 3 review notes)
-- drafted for **press.autos India**: Yamaha MT-15 update to debut in India early 2027 (WordPress ID 2095, 5 review notes)
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
