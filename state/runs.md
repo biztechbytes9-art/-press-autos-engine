@@ -1,4 +1,39 @@
 <!-- run -->
+# Run 2026-12-21 23:08 UTC
+
+Discovered 149 recent items, 9 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 7, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | ev | US | press.autos (main) | The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range |
+| 0.52 | ev | IN | press.autos India | CEER Exobot SUV Patented in India, 850hp Electric SUV Gets 560km Range |
+| 0.63 | commercial | US | press.autos (main) | It's Official: Slate's $25,000 Electric Truck Just Went Into Production |
+| 0.51 | suvs | IN | press.autos India | Nissan Patrol India Bookings Open In Jan 2027 – 3.5L V6, 425 HP |
+| 0.59 | ev | global | press.autos (main) | BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior |
+| 0.45 | trends | IN | press.autos India | SUV Sales (4.5m-5m) Nov 2026 – Scorpio, XUV 7XO, XEV 9S, Harrier, Fortuner, Safari, Sorento, Sealion 7 |
+| 0.55 | ev | global | press.autos (main) | Kia takes its electric hatch to the dark side with the new Black Edition |
+| 0.53 | ev | CN | press.autos (main) | Nio's All-New ET5T Is A Truly Sexy Estate For China |
+| 0.53 | commercial | US | press.autos (main) | Slate Wants To Sell EVs To The U.S. Military: Report |
+
+By site: press.autos (main) 6, press.autos India 3
+By category: ev 5, commercial 2, suvs 1, trends 1
+- drafted for **press.autos**: Chevrolet Silverado EV price and range details for 2027 models (WordPress ID 6006, 4 review notes)
+- model page update queued for **CEER Exobot SUV** (press.autos India): CEER Exobot SUV Patented in India, 850hp Electric SUV Gets 560km Range
+- skipped (no readable source): It's Official: Slate's $25,000 Electric Truck Just Went Into Production
+- drafted for **press.autos India**: Nissan Patrol India bookings open in January 2027 with 425 hp V6 (WordPress ID 2142, 7 review notes)
+- drafted for **press.autos**: Nio ET5 Touring unveiled in China with prices from 278,800 yuan (WordPress ID 6008, 4 review notes)
+
+Source pages that couldn't be read: insideevs.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-21 22:45 UTC
 
 ## press.autos social sharing
@@ -601,16 +636,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-17 20:03 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-17 19:23 UTC
 
 ## press.autos social sharing
 
