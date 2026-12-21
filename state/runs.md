@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-21 21:51 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-21 15:17 UTC
 
 Discovered 128 recent items, 20 candidate stories above score 0.45.
@@ -635,39 +645,4 @@ Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 - press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797424837&_=1797532837 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
 - press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797424837&_=1797532957 (Caused by NewConne). Is Core 0.7.1+ installed?
-
-<!-- run -->
-# Run 2026-12-17 13:06 UTC
-
-Discovered 196 recent items, 24 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.67 | ev | global | press.autos (main) | Zeekr 8X EV gets 115 kWh battery, up to 765 km CLTC range – 925 PS, 260 km/h, five or six seats |
-| 0.57 | trends | IN | press.autos India | Tata Motors To Invest Rs 4,000 Crore In New Sanand Manufacturing Plant |
-| 0.66 | tech | global | press.autos (main) | Mazda Reopens Takata Recall For 142,024 Cars With Risky Replacement Airbags |
-| 0.55 | trends | IN | press.autos India | Maruti Suzuki Announces A Price Hike Of Up To Rs. 30,000 |
-| 0.60 | ev | MY | press.autos (main) | BYD Sealion 8 EV launched – Malaysia’s first Flash Charging-compatible BYD, RM238,800-RM258,800 |
-| 0.51 | motorcycles | IN | press.autos India | 2027 Yamaha MT-15 Facelift Showcased To Dealers – Launch Soon |
-| 0.59 | tech | global | press.autos (main) | This Compact All-In-One Powertrain Can Turn An EV Into A Hybrid Cheaply And Quickly |
-| 0.41 | commercial | IN | press.autos India | Baaz plans major fleet expansion, targets over ₹230 crore revenue by next fiscal |
-| 0.59 | tech | global | press.autos (main) | Renault And Geely Launch New Powertrain That Turns EVs Into Hybrids |
-| 0.56 | ev | MY | press.autos (main) | One EV Pass joint app, membership by chargEV and DC Handal launched – RM0.99/kWh flat rate across networks |
-
-By site: press.autos (main) 6, press.autos India 4
-By category: ev 3, tech 3, trends 2, motorcycles 1, commercial 1
-- drafted for **press.autos**: Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China (WordPress ID 5940, 3 review notes)
-- drafted for **press.autos India**: Tata Motors to invest Rs 4,000 crore in new Sanand unit, operations by 2028 (WordPress ID 2101, 3 review notes)
-- skipped (no readable source): Mazda Reopens Takata Recall For 142,024 Cars With Risky Replacement Airbags
-- drafted for **press.autos India**: Maruti Suzuki price hike up to Rs 30,000 from January 2027 (WordPress ID 2102, 3 review notes)
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
