@@ -1,4 +1,35 @@
 <!-- run -->
+# Run 2026-12-21 05:42 UTC
+
+Discovered 68 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 1 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.63 | trends | IN | press.autos India | Maruti Suzuki Crosses 20 Lakh Domestic Sales In Just 11 Months |
+| 0.60 | trends | CA | press.autos (main) | EV sales are SURGING in Canada, up nearly 50% through Q3 |
+| 0.54 | ev | IN | press.autos India | 6 Upcoming Electric SUVs Arriving Within The Next 3-4 Months In India |
+| 0.59 | suvs | US | press.autos (main) | Audi planning “rugged” SUV for North American market – new model to be based on Scout Motors platform |
+| 0.52 | ev | IN | press.autos India | Ownership concerns remain key hurdle to faster EV adoption: Honda Cars India |
+| 0.53 | motorcycles | MY | press.autos (main) | 2026 Cyclone RT3E retro scooter in Malaysia – RM12,888 |
+| 0.52 | ev | IN | press.autos India | Foxconn’s India EV plans run into a Tata vehicle |
+
+By site: press.autos India 4, press.autos (main) 3
+By category: ev 3, trends 2, suvs 1, motorcycles 1
+- drafted for **press.autos India**: Maruti Suzuki posts 20.2 lakh domestic sales Jan‑Nov 2026 (WordPress ID 2138, 5 review notes)
+- drafted for **press.autos**: EV registrations in Canada rise 46.5% in Q3 2026 (WordPress ID 5995, 2 review notes)
+- drafted for **press.autos**: Audi plans rugged SUV for North America on Scout Motors platform (WordPress ID 5996, 3 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-20 23:34 UTC
 
 Discovered 76 recent items, 3 candidate stories above score 0.45.
@@ -654,14 +685,4 @@ By category: ev 5, suvs 4, commercial 1, motorsport 1, trends 1
 - drafted for **press.autos**: Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack (WordPress ID 5930, 3 review notes)
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-16 22:48 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
