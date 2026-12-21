@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-21 19:33 UTC
+
+**press.autos**: 28 pending engine drafts
+- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
+- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
+- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
+- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
+- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
+- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
+- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
+- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
+- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
+- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
+- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
+- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
+- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
+- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-21 09:47 UTC
 
 **press.autos**: 27 pending engine drafts
@@ -602,29 +625,6 @@ Drafts checked this run: 0.
 - BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
 - Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
 - TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-13 12:47 UTC
-
-**press.autos**: 26 pending engine drafts
-- F1 Authentics opens first international showroom in Las Vegas in 2027: SEO 25/100
-- FIA ratifies V8 engine return and 2030 technical framework for Formula 1: SEO 33/100
-- Honda NX500 E‑Clutch launched in Malaysia from RM34,099: SEO 25/100
-- Genesis G90 facelift unveiled with longer body and stronger engine: SEO 50/100
-- Harley LiveWire bankruptcy filing shows $79.9 million debt: SEO 58/100
-- Bryan Herta departs Andretti Global on 21 September 2026: SEO 25/100
-- BYD Sealion 8 launches in Malaysia on 17 December 2026: SEO 42/100
-- Romain Grosjean announces retirement from IndyCar after 2026 season: SEO 17/100
-- KGM Rexton PHEV unveiled with 141 km electric range, 464 PS AWD: SEO 50/100
-- Maserati unveils grille-less gullwing concept ahead of live webcast: SEO 25/100
-- Global EV sales hit 2.26 million in November 2026, highest month of the year: SEO 17/100
-**press.autos India**: 39 pending engine drafts
-- Kia November 2026 sales hit 27,402 units in India: SEO 33/100
-- Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
-- Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
-- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
 
 Drafts checked this run: 15.
 
