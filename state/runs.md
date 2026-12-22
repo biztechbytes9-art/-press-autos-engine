@@ -1,4 +1,35 @@
 <!-- run -->
+# Run 2026-12-22 06:49 UTC
+
+Discovered 140 recent items, 9 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 4 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.68 | ev | global | press.autos (main) | 2027 Zeekr 009 Grand launched in China – 900V, 925 PS, 720 km CLTC; new Dunhuang variant limited to 99 units |
+| 0.61 | ev | IN | press.autos India | Madras High Court Temporarily Halts Foxconn’s Model A+ EV in India Over Tata Sierra Design Suit |
+| 0.61 | ev | global | press.autos (main) | Thailand approves RM2,080 electric motorcycle subsidy, targets 400,000 units |
+| 0.57 | tech | IN | press.autos India | India Made VW Virtus For Africa Scores 2 Star Safety – Global NCAP |
+| 0.59 | ev | global | press.autos (main) | Toyota Turns To China To Build Electric Cars Faster And At Lower Costs |
+| 0.57 | suvs | IN | press.autos India | Hyundai Fortuner Rival Interior, Exterior Spied Before Launch |
+| 0.47 | suvs | IN | press.autos India | Honda To Launch 2 New Premium Cars In India In 2027 |
+
+By site: press.autos India 4, press.autos (main) 3
+By category: ev 4, suvs 2, tech 1
+- drafted for **press.autos**: Zeekr 009 Grand launched in China with 925 PS and 720 km range (WordPress ID 6010, 4 review notes)
+- drafted for **press.autos India**: Foxconn Model A+ EV halted by Madras High Court over Tata Sierra design claim (WordPress ID 2144, 6 review notes)
+- drafted for **press.autos**: Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating (WordPress ID 6013, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-21 23:08 UTC
 
 Discovered 149 recent items, 9 candidate stories above score 0.45.
@@ -633,14 +664,4 @@ By category: ev 3, suvs 1, tech 1, motorcycles 1
 Source pages that couldn't be read: insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-17 20:03 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
