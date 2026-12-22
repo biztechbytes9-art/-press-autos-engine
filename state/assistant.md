@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-22 17:16 UTC
+
+**press.autos**: 33 pending engine drafts
+- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
+- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
+- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
+- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
+- Chevrolet Silverado EV price and range details for 2027 models: SEO 33/100
+- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
+- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
+- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
+- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
+- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
+- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
+- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
+- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
+- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
+- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-22 09:39 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -569,29 +592,6 @@ Drafts checked this run: 15.
 
 <!-- run -->
 # Assistant 2026-12-14 07:14 UTC
-
-**press.autos**: 28 pending engine drafts
-- Marc Marquez celebrates eighth MotoGP title in Cervera with Ducati: SEO 17/100
-- Aston Martin Valkyrie Evo upgrade announced for 2027 season: SEO 58/100
-- FIA ratifies V8 engine return and 2030 technical framework for Formula 1: SEO 33/100
-- F1 Authentics opens first international showroom in Las Vegas in 2027: SEO 25/100
-- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
-- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
-- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100
-- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
-- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
-- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
-- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
-- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
-- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
-- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
-- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
-**press.autos India**: 42 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-13 17:45 UTC
 
 **press.autos**: 28 pending engine drafts
 - Marc Marquez celebrates eighth MotoGP title in Cervera with Ducati: SEO 17/100
