@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-22 20:35 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-22 20:02 UTC
 
 ## press.autos social sharing
@@ -610,43 +620,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 0 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-18 12:47 UTC
-
-Discovered 204 recent items, 23 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.65 | suvs | global | press.autos (main) | Audi Confirms New Defender Rival, Rugged 4×4 SUV To Debut By 2029 |
-| 0.61 | trends | IN | press.autos India | Mercedes-Benz Cars To Get Cheaper By Up To Rs. 65 Lakh – Here’s Why |
-| 0.59 | tech | global | press.autos (main) | Mazda Recalls RX-8 And Speed6 Over Takata Airbags |
-| 0.61 | trends | IN | press.autos India | Mercedes-Benz Slashes Car Prices By Up To Rs 65 Lakh After India-EU FTA |
-| 0.59 | ev | global | press.autos (main) | Scout's Electric Trucks Could Have A Backup Plan For A Dead Battery |
-| 0.55 | motorcycles | IN | press.autos India | KTM 490 Duke With Twin-Cyl Engine Spied – Launch 2027? |
-| 0.58 | reviews | global | press.autos (main) | Renault Turns The New Clio Into A Rally-Bred Pocket Rocket |
-| 0.52 | ev | IN | press.autos India | Maruti Y43 Spied Charging – Sub 4m Punch EV Rival? |
-| 0.58 | ev | MY | press.autos (main) | Xpeng G9L spied in Malaysia – 6-seat flagship EV SUV, up to 585 PS, 591 km WLTP range, launching early 2027 |
-| 0.46 | trends | IN | press.autos India | VW & Skoda Sales Analysis Nov 2026 – Kylaq, Slavia, Taigun, Virtus, Kushaq |
-| 0.57 | suvs | global | press.autos (main) | Nissan Boss Explains Why The New Skyline Matters More Than Its Sales Figures |
-| 0.54 | tech | global | press.autos (main) | The Rivian R2 Is Getting A Native YouTube App |
-| 0.53 | suvs | global | press.autos (main) | Here's What The Next Audi RS6 Sedan Could Look Like Without The Camo |
-| 0.53 | motorsport | global | press.autos (main) | Key Ferrari F1 engineer Togninalli departs Maranello |
-| 0.50 | motorsport | global | press.autos (main) | How erratic Acosta became one of the most reliable riders in MotoGP |
-
-By site: press.autos (main) 10, press.autos India 5
-By category: suvs 3, trends 3, ev 3, tech 2, motorsport 2, motorcycles 1, reviews 1
-- drafted for **press.autos**: Audi confirms new rugged SUV for North America, debut by 2029 (WordPress ID 5946, 6 review notes)
-- drafted for **press.autos India**: Mercedes-Benz price cut in India up to Rs 65 lakh from 18 December (WordPress ID 2108, 5 review notes)
-- drafted for **press.autos**: Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments (WordPress ID 5948, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
