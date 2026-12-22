@@ -1,4 +1,12 @@
 <!-- run -->
+# Assistant 2026-12-22 22:32 UTC
+
+- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
+- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
+
+Drafts checked this run: 0.
+
+<!-- run -->
 # Assistant 2026-12-22 17:16 UTC
 
 **press.autos**: 33 pending engine drafts
@@ -587,29 +595,6 @@ Drafts checked this run: 0.
 - BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
 - Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
 - TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-14 07:14 UTC
-
-**press.autos**: 28 pending engine drafts
-- Marc Marquez celebrates eighth MotoGP title in Cervera with Ducati: SEO 17/100
-- Aston Martin Valkyrie Evo upgrade announced for 2027 season: SEO 58/100
-- FIA ratifies V8 engine return and 2030 technical framework for Formula 1: SEO 33/100
-- F1 Authentics opens first international showroom in Las Vegas in 2027: SEO 25/100
-- Maserati Tridente Concept unveiled at Maserati Day in Modena: SEO 67/100
-- Used 2024 Chevrolet Blazer EV Police Vehicles Offer Near‑500 hp at Low Mileage: SEO 58/100
-- Ferquiastur adds 30 IVECO S‑eWay electric semi‑trucks: SEO 33/100
-- Haas upside-down rear wing earns 10th place for Bearman in Abu Dhabi: SEO 50/100
-- Zeekr hits 1 million deliveries and eyes Brazil via Renault partnership: SEO 42/100
-- FIA issues ten‑year international permit for NASCAR and IndyCar: SEO 42/100
-- Windrose E700 electric semi logs 332,749 km in 272 days: SEO 17/100
-- Red Bull admits team role in Isack Hadjar's post‑summer dip: SEO 25/100
-- Electric car sales outpace ICE vehicles in China for 12 months: SEO 25/100
-- Maserati Levante second‑generation revealed for 2028 launch: SEO 25/100
-- Project Rally One appoints two‑time ERC champion Simon Jean‑Joseph as team manag: SEO 17/100
-**press.autos India**: 42 pending engine drafts
 
 Drafts checked this run: 15.
 
