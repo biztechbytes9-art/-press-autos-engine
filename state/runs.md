@@ -1,4 +1,37 @@
 <!-- run -->
+# Run 2026-12-22 21:34 UTC
+
+Discovered 131 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, Carscoops 20, Paul Tan Malaysia 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 1 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Sources not working: InsideEVs (failed (404)), Motor1 (failed (404)), RideApart (failed (404)).
+Room left today: press.autos 7, press.autos India 3. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.60 | ev | CA | press.autos (main) | Geely is shipping 1,000 E5 electric SUVs to Canada without a price |
+| 0.50 | ev | IN | press.autos India | Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design |
+| 0.59 | ev | KR | press.autos (main) | Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version |
+| 0.50 | ev | IN | press.autos India | Maruti Samurai Name Likely For Upcoming YMC Electric Car – Spied During TVC Shoot |
+| 0.48 | ev | IN | press.autos India | New VinFast Electric Cruiser Bike Patented In India |
+| 0.47 | trends | IN | press.autos India | 350cc To 500cc Motorcycle Sales Nov 2026 – RE, Honda, Triumph, KTM, Bajaj, Aprilia, Hero, Kawasaki |
+| 0.47 | ev | IN | press.autos India | Maruti Suzuki’s Tata Punch EV Rival Caught Testing, Launch Next Year? |
+
+By site: press.autos India 5, press.autos (main) 2
+By category: ev 6, trends 1
+- drafted for **press.autos**: Geely E5 Canada shipment tops 1,000 units without price announcement (WordPress ID 6027, 3 review notes)
+- model page update queued for **Mahindra Beacon** (press.autos India): Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design
+- drafted for **press.autos India**: Maruti Suzuki Samurai expected at Bharat Auto Expo in February 2027 (WordPress ID 2148, 6 review notes)
+- drafted for **press.autos India**: Maruti Suzuki Y2V electric SUV spotted in test, launch set for late 2027 (WordPress ID 2150, 5 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-22 21:05 UTC
 
 ## press.autos social sharing
@@ -584,40 +617,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 0 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-18 19:00 UTC
-
-Discovered 230 recent items, 13 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.71 | ev | IN | press.autos India | Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027 |
-| 0.58 | ev | global | press.autos (main) | Subaru’s next electric SUV looks ready to get dirty |
-| 0.60 | trends | IN | press.autos India | Mercedes-Benz Slashes Car Prices By Up To Rs 65 Lakh After India-EU FTA |
-| 0.58 | trends | DE | press.autos (main) | Volvo's European Factory Will Soon Build Cars From Other Brands |
-| 0.56 | ev | IN | press.autos India | New Mahindra Beacon Electric SUV Teased – Premium Flagship Over 4.7m, Launch 11 Jan 2027 |
-| 0.58 | ev | US | press.autos (main) | Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky |
-| 0.56 | motorcycles | IN | press.autos India | Harley-Davidson X350T India Launch On January 12, 2027: What to expect? |
-| 0.49 | ev | global | press.autos (main) | Hyundai’s new Santa Fe Hybrid paves the way for something even more electric |
-| 0.55 | trends | IN | press.autos India | Sub 4m SUV Sales Nov 2026 – Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG |
-| 0.49 | motorcycles | IN | press.autos India | KTM 490 Duke With Twin-Cyl Engine Spied – Launch 2027? |
-| 0.48 | ev | IN | press.autos India | Maruti Y43 Spied Charging – Sub 4m Punch EV Rival? |
-| 0.41 | trends | IN | press.autos India | VW & Skoda Sales Analysis Nov 2026 – Kylaq, Slavia, Taigun, Virtus, Kushaq |
-
-By site: press.autos India 8, press.autos (main) 4
-By category: ev 6, trends 4, motorcycles 2
-- drafted for **press.autos India**: Mahindra Beacon electric SUV to debut on 11 January 2027 in Udaipur (WordPress ID 2113, 4 review notes)
-- drafted for **press.autos**: Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches (WordPress ID 5952, 6 review notes)
-- drafted for **press.autos India**: Mercedes‑Benz price cut up to Rs 65 lakh in India (WordPress ID 2115, 6 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
