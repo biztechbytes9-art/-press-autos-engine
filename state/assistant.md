@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-23 02:58 UTC
+
+**press.autos**: 34 pending engine drafts
+- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
+- Chevrolet Silverado EV price and range details for 2027 models: SEO 33/100
+- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
+- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
+- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
+- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
+- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
+- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
+- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
+- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
+- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
+- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
+- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
+- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
+- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-22 22:32 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -574,27 +597,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-15 04:07 UTC
-
-**press.autos**: 0 pending engine drafts
-**press.autos India**: 43 pending engine drafts
-- Sub‑4m SUV launches 2027: New models from Maruti, Tata, Mahindra, VinFast and ot: SEO 17/100
-- Hyundai ships 51,850 vehicles in India in November 2026, up 3% YoY: SEO 8/100
-- Volkswagen targets sales boost with new sub‑4 metre SUV in India: SEO 17/100
-- TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh: SEO 42/100
-- Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
-- Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
-- Kia November 2026 sales hit 27,402 units in India: SEO 33/100
-- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
-- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
-- Mercedes‑Benz GLB electric SUV to launch in India in Q1 2027: SEO 25/100
-- Mercedes GLB EV to debut in India Q1 2027 with 85 kWh battery: SEO 50/100
-- TVS unveils TR 300 R rally bike at MotoSoul 2026 in Goa: SEO 42/100
-- BMW and MINI price hike up to 3% from 1 January 2027: SEO 25/100
-- Maruti Suzuki sells 189,123 cars in India in November 2026, retains lead: SEO 8/100
-- TVS secures 50% stake in REDS Racing for Moto2 entry: SEO 33/100
-
-Drafts checked this run: 15.
 
