@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-23 23:00 UTC
+
+Discovered 158 recent items, 7 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 6, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | ev | US | press.autos (main) | America’s most affordable new EV is finally rolling off the assembly line [video] |
+| 0.47 | ev | IN | press.autos India | Five years on, govt&#039;s battery PLI awaits first payout, electric car scheme finds no takers |
+| 0.58 | tech | global | press.autos (main) | Why Do BMW's Neue Klasse EVs Use Round Battery Cells? |
+| 0.46 | motorcycles | IN | press.autos India | 200-350cc Motorcycle Sales Nov 2026 – Ronin, Pulsar, KTM, Apache, Rebel, V Strom, Avenger, Xtreme |
+
+By site: press.autos (main) 2, press.autos India 2
+By category: ev 2, tech 1, motorcycles 1
+- drafted for **press.autos**: Slate Auto electric pickup starts production in Indiana with $24,950 price (WordPress ID 6058, 5 review notes)
+- skipped (no readable source): Five years on, govt&#039;s battery PLI awaits first payout, electric car scheme finds no takers
+- drafted for **press.autos**: BMW i3 battery architecture cuts weight with foam‑bonded round cells (WordPress ID 6060, 4 review notes)
+- drafted for **press.autos**: TVS Ronin dominates 205‑340cc motorcycle segment with 39.89% share in November 2026 (WordPress ID 6062, 8 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-23 21:00 UTC
 
 ## press.autos social sharing
@@ -589,14 +618,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 - press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797600151&_=1797708151 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
 - press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797600151&_=1797708271 (Caused by NewConne). Is Core 0.7.1+ installed?
-
-<!-- run -->
-# Run 2026-12-19 18:53 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
