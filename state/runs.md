@@ -1,4 +1,26 @@
 <!-- run -->
+# Run 2026-12-23 02:20 UTC
+
+Discovered 107 recent items, 1 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, Carscoops 20, Paul Tan Malaysia 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Sources not working: InsideEVs (failed (404)), Motor1 (failed (404)), RideApart (failed (404)), RushLane (failed (415)).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.56 | suvs | JP | press.autos (main) | Toyota TRD Super Street Concept to debut at TAS 2027 – based on first-gen 86; celebrates TRD’s 50th anniversary |
+
+By site: press.autos (main) 1
+By category: suvs 1
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-22 21:34 UTC
 
 Discovered 131 recent items, 11 candidate stories above score 0.45.
@@ -607,14 +629,4 @@ By category: ev 3, motorcycles 2, trends 1
 - drafted for **press.autos**: KTM 490 Duke set for 2027 debut with parallel‑twin engine (WordPress ID 5956, 3 review notes)
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-18 19:19 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
