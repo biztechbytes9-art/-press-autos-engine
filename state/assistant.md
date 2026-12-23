@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-23 18:15 UTC
+
+**press.autos**: 38 pending engine drafts
+- KTM November 2026 sales fall 11.26% to 9,761 units: SEO 58/100
+- VinFast VF 8 SUV gets free DrgnFly e‑bike and charger from $40,400: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
+- Chevrolet Silverado EV price and range details for 2027 models: SEO 42/100
+- Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh): SEO 25/100
+- Porsche 718 Boxster EV reveal set for 23 February 2027: SEO 50/100
+- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
+- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
+- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
+- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
+- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
+- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
+- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-23 10:59 UTC
 
 **press.autos**: 36 pending engine drafts
@@ -587,29 +610,6 @@ Drafts checked this run: 0.
 - TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh: SEO 42/100
 - Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
 - Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-16 12:55 UTC
-
-**press.autos**: 3 pending engine drafts
-- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 25/100
-- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
-**press.autos India**: 46 pending engine drafts
-- Maruti Suzuki leads November 2026 Indian car sales with 1.80 lakh units: SEO 8/100
-- Maruti Suzuki November 2026 sales rise 10.6% to 189,123 units: SEO 50/100
-- Mahindra Scorpio sales rise to 56,424 units in November 2026: SEO 17/100
-- Hyundai ships 51,850 vehicles in India in November 2026, up 3% YoY: SEO 8/100
-- Sub‑4m SUV launches 2027: New models from Maruti, Tata, Mahindra, VinFast and ot: SEO 17/100
-- Volkswagen targets sales boost with new sub‑4 metre SUV in India: SEO 17/100
-- TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh: SEO 42/100
-- Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
-- Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
-- Kia November 2026 sales hit 27,402 units in India: SEO 33/100
-- TVS Motor to race under its own name in Moto2 from 2027: SEO 8/100
-- TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
 
 Drafts checked this run: 15.
 
