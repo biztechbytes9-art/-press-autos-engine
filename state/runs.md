@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-23 20:15 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-23 19:43 UTC
 
 ## press.autos social sharing
@@ -589,39 +599,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 - press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797594977&_=1797702977 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
 - press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797594977&_=1797703097 (Caused by NewConne). Is Core 0.7.1+ installed?
-
-<!-- run -->
-# Run 2026-12-19 17:10 UTC
-
-Discovered 149 recent items, 13 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.68 | ev | global | press.autos (main) | Rimac Nevera Production Ends After 71 Units; No Successor Planned |
-| 0.54 | suvs | IN | press.autos India | 4.2m to 4.5m SUV Sales Nov 2026 – Creta, Victoris, Seltos, Vitara, Sierra, Hyryder, ROXX, Elevate, Bayon |
-| 0.57 | ev | global | press.autos (main) | Denza Z Racing Sets New Nurburgring Record, Beats Porsche Taycan Turbo GT |
-| 0.51 | motorcycles | IN | press.autos India | KTM 490 Duke Spied: New Twin-Cylinder Streetfighter To Take On BMW And Aprilia |
-| 0.54 | motorsport | global | press.autos (main) | Why Aston Martin believes BoP will remain essential in WEC's 2030 Hypercar rules |
-| 0.49 | motorcycles | IN | press.autos India | Yamaha Sales Breakup Nov 2026 – RayZR, XSR, Fascino, RZ, R15, MT15, Aerox, EC06 |
-| 0.50 | motorsport | global | press.autos (main) | Rossi names his favourites for the 2027 MotoGP title |
-| 0.48 | motorcycles | IN | press.autos India | Royal Enfield Sales Nov 2026 – Classic, Hunter, Bullet, Himalayan, 650s |
-| 0.46 | trends | IN | press.autos India | Tata Targets Major After-Sales Service Overhaul In 2 Years – Here’s The Plan |
-
-By site: press.autos India 5, press.autos (main) 4
-By category: motorcycles 3, ev 2, motorsport 2, suvs 1, trends 1
-- drafted for **press.autos**: Rimac Nevera production ends at 71 units, no successor planned (WordPress ID 5968, 5 review notes)
-- drafted for **press.autos**: Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY (WordPress ID 5970, 17 review notes)
-- model page update queued for **KTM 490 Duke** (press.autos): KTM 490 Duke Spied: New Twin-Cylinder Streetfighter To Take On BMW And Aprilia
-- skipped (no readable source): Why Aston Martin believes BoP will remain essential in WEC's 2030 Hypercar rules
-- drafted for **press.autos**: Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 850 cc rules (WordPress ID 5972, 4 review notes)
-
-Source pages that couldn't be read: autosport.com (HTTP 403 x1), motor1.com (HTTP 403 x1), motorsport.com (HTTP 403 x2).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
