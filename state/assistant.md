@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-23 10:59 UTC
+
+**press.autos**: 36 pending engine drafts
+- Porsche 718 Boxster EV reveal set for 23 February 2027: SEO 50/100; did: 2 Wikimedia Commons photo(s) added with credits, official video embedded (Porsche)
+- Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh): SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
+- Chevrolet Silverado EV price and range details for 2027 models: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
+- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
+- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
+- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
+- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
+- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
+- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
+- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
+- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
+- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-23 02:58 UTC
 
 **press.autos**: 34 pending engine drafts
@@ -589,12 +612,4 @@ Drafts checked this run: 15.
 - TVS iQube ST with Android Auto launches at Rs 1.90 lakh in India: SEO 42/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-16 00:50 UTC
-
-- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
-- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
-
-Drafts checked this run: 0.
 
