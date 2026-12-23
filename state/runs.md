@@ -1,4 +1,41 @@
 <!-- run -->
+# Run 2026-12-23 17:22 UTC
+
+Discovered 150 recent items, 15 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.63 | motorcycles | IN | press.autos India | Updated Bajaj Pulsar NS125 Launched At Rs. 1 Lakh – TFT, Google Maps & Ride Modes |
+| 0.63 | ev | global | press.autos (main) | This EV maker is throwing in a free e-bike and home charger with its $40K SUV |
+| 0.55 | ev | IN | press.autos India | Mahindra Beacon Electric SUV Teased Again Revealing Multiple Details |
+| 0.59 | commercial | global | press.autos (main) | Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow |
+| 0.53 | trends | IN | press.autos India | KTM Sales Breakup Nov 2026 – 125, 160, 200, 250, 350, 390 |
+| 0.56 | motorsport | global | press.autos (main) | Toyota says move to single Hypercar platform won’t solve all WEC’s problems |
+| 0.50 | trends | IN | press.autos India | Five years on, govt&#039;s battery PLI awaits first payout, electric car scheme finds no takers |
+| 0.54 | motorsport | global | press.autos (main) | F1 power units 2027: All engine suppliers and contract durations |
+| 0.49 | trends | IN | press.autos India | 200-350cc Motorcycle Sales Nov 2026 – Ronin, Pulsar, KTM, Apache, Rebel, V Strom, Avenger, Xtreme |
+| 0.54 | motorsport | global | press.autos (main) | Trackhouse signs Moto2 champion Gonzalez to complete 2027 MotoGP grid |
+| 0.52 | trends | global | press.autos (main) | Toyota, Nissan explore engine procurement partnership, potential capital alliance: Report |
+| 0.51 | ev | global | press.autos (main) | Toyota Reveals New 660cc Hybrid Tech – Up To 1000 Km Range |
+
+By site: press.autos (main) 7, press.autos India 5
+By category: trends 4, ev 3, motorsport 3, motorcycles 1, commercial 1
+- drafted for **press.autos India**: Bajaj Pulsar NS125 price announced: starts at Rs 1,00,271 (WordPress ID 2153, 4 review notes)
+- drafted for **press.autos**: VinFast VF 8 SUV gets free DrgnFly e‑bike and charger from $40,400 (WordPress ID 6045, 3 review notes)
+- model page update queued for **Mahindra Beacon** (press.autos India): Mahindra Beacon Electric SUV Teased Again Revealing Multiple Details
+- drafted for **press.autos**: KTM November 2026 sales fall 11.26% to 9,761 units (WordPress ID 6047, 2 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-23 08:59 UTC
 
 Discovered 98 recent items, 12 candidate stories above score 0.45.
@@ -612,27 +649,4 @@ By category: motorcycles 3, ev 2, suvs 2, tech 1, trends 1, motorsport 1
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-19 05:11 UTC
-
-Discovered 153 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.61 | motorsport | global | press.autos (main) | Hyundai Teases Project N GT, Its First RWD Entry-Level Customer Racer |
-| 0.52 | suvs | IN | press.autos India | Mahindra Scorpio Lifestyler Spied Near Pune Plant – Massive Road Presence |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: motorsport 1, suvs 1
-- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
-- model page update failed for Mahindra Scorpio Lifestyler: HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionE
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
