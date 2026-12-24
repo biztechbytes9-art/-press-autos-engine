@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-24 23:17 UTC
+
+**press.autos**: 43 pending engine drafts
+- Manuel Gonzalez joins Trackhouse Racing on Aprilia RS‑GP27 for 2027 MotoGP: SEO 17/100
+- Honda HRC Civic Type R confirmed for production, Tokyo showcase Jan 2027: SEO 42/100
+- Slate Auto electric pickup starts production in Indiana with $24,950 price: SEO 50/100
+- BMW i3 battery architecture cuts weight with foam‑bonded round cells: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
+- TVS Ronin dominates 205‑340cc motorcycle segment with 39.89% share in November 2: SEO 8/100
+- VinFast VF 8 SUV gets free DrgnFly e‑bike and charger from $40,400: SEO 17/100
+- KTM November 2026 sales fall 11.26% to 9,761 units: SEO 58/100
+- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
+- Chevrolet Silverado EV price and range details for 2027 models: SEO 42/100
+- Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh): SEO 25/100
+- Porsche 718 Boxster EV reveal set for 23 February 2027: SEO 50/100
+- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
+- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
+- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
+- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-24 17:57 UTC
 
 **press.autos**: 43 pending engine drafts
@@ -587,29 +610,6 @@ Drafts checked this run: 15.
 - TVS Ronin price revealed at Rs 1.65 lakh, Apache RTX at Rs 2.21 lakh: SEO 42/100
 - Maruti Suzuki Fronx update slated for 2027 launch: SEO 67/100
 - Kia India dispatches 27,402 vehicles in November 2026, up 8% YoY: SEO 17/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-17 21:32 UTC
-
-**press.autos**: 9 pending engine drafts
-- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
-- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
-- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
-- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
-- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
-- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
-- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
-- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
-**press.autos India**: 50 pending engine drafts
-- Tata Motors to invest Rs 4,000 crore in new Sanand unit, operations by 2028: SEO 33/100
-- Maruti Suzuki price hike up to Rs 30,000 from January 2027: SEO 33/100
-- Maruti Suzuki Y43 SUV spied, slated for H2 2027 launch: SEO 58/100
-- Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army: SEO 33/100
-- Yamaha MT-15 update to debut in India early 2027: SEO 42/100
-- Triumph Tiger 900 price in India starts at Rs 16.95 lakh: SEO 58/100
-- Mahindra Scorpio sales rise to 56,424 units in November 2026: SEO 17/100
 
 Drafts checked this run: 15.
 
