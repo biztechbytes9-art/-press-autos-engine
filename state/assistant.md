@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-24 03:44 UTC
+
+**press.autos**: 41 pending engine drafts
+- TVS Ronin dominates 205‑340cc motorcycle segment with 39.89% share in November 2: SEO 8/100
+- BMW i3 battery architecture cuts weight with foam‑bonded round cells: SEO 33/100
+- Slate Auto electric pickup starts production in Indiana with $24,950 price: SEO 50/100
+- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
+- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
+- VinFast VF 8 SUV gets free DrgnFly e‑bike and charger from $40,400: SEO 17/100
+- KTM November 2026 sales fall 11.26% to 9,761 units: SEO 58/100
+- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
+- Chevrolet Silverado EV price and range details for 2027 models: SEO 42/100
+- Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh): SEO 25/100
+- Porsche 718 Boxster EV reveal set for 23 February 2027: SEO 50/100
+- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
+- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
+- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
+- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-23 23:35 UTC
 
 - press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
@@ -589,12 +612,4 @@ Drafts checked this run: 15.
 - Maruti Suzuki leads November 2026 Indian car sales with 1.80 lakh units: SEO 8/100
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-17 02:54 UTC
-
-- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
-- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
-
-Drafts checked this run: 0.
 
