@@ -1,4 +1,38 @@
 <!-- run -->
+# Run 2026-12-24 06:09 UTC
+
+Discovered 127 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | motorsport | global | press.autos (main) | Manuel Gonzalez with Trackhouse Aprilia for 2027 MotoGP |
+| 0.66 | suvs | IN | press.autos India | Facelifted Mercedes-Benz GLE & GLS To Launch In India On Jan 7 |
+| 0.63 | reviews | global | press.autos (main) | Honda's HRC Civic Type R Is Headed For Production, And It Debuts In January |
+| 0.63 | ev | IN | press.autos India | Maruti Electric MPV Spied During TVC Shoot, Could Be Named ‘Samurai’; Launch in February 2027 |
+| 0.62 | motorcycles | global | press.autos (main) | Yamaha R1 & R1M Final Editions Revealed – End Of An Era For Iconic Superbike |
+| 0.54 | motorcycles | IN | press.autos India | Bajaj Freedom CNG Price Hiked Up To Rs 2K – Base, Mid Variants Axed |
+| 0.58 | ev | MY | press.autos (main) | Lytron LE-70 Pro, Pro-GT electric motorcycles launched in Malaysia – up to 105 km range, from RM4,888 |
+| 0.49 | suvs | IN | press.autos India | Kia Seltos Hybrid To Likely Arrive In India In 2027 – All Key Details |
+| 0.56 | ev | MY | press.autos (main) | Jetour T2 i-DM PHEV Malaysian gallery – closer look at 2WD hybrid with 360 PS, 610 Nm, over 100 km EV range |
+
+By site: press.autos (main) 5, press.autos India 4
+By category: ev 3, suvs 2, motorcycles 2, motorsport 1, reviews 1
+- drafted for **press.autos**: Manuel Gonzalez joins Trackhouse Racing on Aprilia RS‑GP27 for 2027 MotoGP (WordPress ID 6067, 5 review notes)
+- model page update queued for **Mercedes-Benz GLE** (press.autos India): Facelifted Mercedes-Benz GLE & GLS To Launch In India On Jan 7
+- drafted for **press.autos**: Honda HRC Civic Type R confirmed for production, Tokyo showcase Jan 2027 (WordPress ID 6069, 5 review notes)
+- drafted for **press.autos India**: Maruti Suzuki Samurai electric MPV spied ahead of India debut in Feb 2027 (WordPress ID 2155, 5 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-23 23:00 UTC
 
 Discovered 158 recent items, 7 candidate stories above score 0.45.
@@ -608,14 +642,4 @@ By category: motorcycles 2, used-cars 1, trends 1, commercial 1, ev 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), pressroom.toyota.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-19 19:26 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797600151&_=1797708151 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
-- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797600151&_=1797708271 (Caused by NewConne). Is Core 0.7.1+ installed?
 
