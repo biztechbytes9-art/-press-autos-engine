@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-24 20:04 UTC
+
+Discovered 139 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 6.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 8, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.55 | ev | global | press.autos (main) | Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video] |
+| 0.54 | ev | IN | press.autos India | Skoda Peaq Spied In India For The First Time: 647km Range, 7 Seats And Premium Features |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: ev 2
+- drafted for **press.autos India**: Hyundai IONIQ P electric SUV to debut in India on 16 January 2027 (WordPress ID 2158, 3 review notes)
+- drafted for **press.autos India**: Skoda Peaq electric SUV spied in India with 647 km range (WordPress ID 2159, 6 review notes)
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-24 19:41 UTC
 
 ## press.autos social sharing
@@ -609,29 +632,4 @@ By category: ev 2, motorsport 1, motorcycles 1, trends 1, suvs 1
 Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1), tvsmotor.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-20 08:10 UTC
-
-Discovered 72 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.54 | suvs | IN | press.autos India | 3 New Tata SUVs Likely To Be Launched In H1 2027 |
-| 0.54 | suvs | IN | press.autos India | Mahindra’s Big Launches In 2027 You Should Know About |
-| 0.42 | trends | IN | press.autos India | Why Plug-In Hybrid Cars Could Be The Next Big Thing In India |
-
-By site: press.autos India 3
-By category: suvs 2, trends 1
-- drafted for **press.autos India**: Tata Motors to launch Tata Safari.ev and two more SUVs in early 2027 (WordPress ID 2127, 7 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
