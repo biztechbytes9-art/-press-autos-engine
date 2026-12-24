@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-24 13:56 UTC
+
+Discovered 128 recent items, 12 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 6.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | motorcycles | IN | press.autos India | Bajaj Pulsar NS125 Updated With TFT Display and Google Maps, Prices Start at Rs 1 Lakh |
+| 0.58 | motorsport | global | press.autos (main) | Toyota GR Celica Rally1 To Make World Debut Next Month |
+| 0.50 | motorcycles | IN | press.autos India | TVS Apache RTE Race Bike Sets Two New Performance Records – Details |
+| 0.47 | motorcycles | IN | press.autos India | TVS Apache RTE Clocks 288 Kmph, Claims New Quarter Mile Drag Record |
+
+By site: press.autos India 3, press.autos (main) 1
+By category: motorcycles 3, motorsport 1
+- model page update queued for **Bajaj Pulsar NS125** (press.autos India): Bajaj Pulsar NS125 Updated With TFT Display and Google Maps, Prices Start at Rs 1 Lakh
+- skipped (no readable source): Toyota GR Celica Rally1 To Make World Debut Next Month
+- drafted for **press.autos India**: TVS Apache RTE sets 9.962‑second quarter‑mile record in India (WordPress ID 2156, 5 review notes)
+- model page update queued for **TVS Apache RTE** (press.autos India): TVS Apache RTE Clocks 288 Kmph, Claims New Quarter Mile Drag Record
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-24 06:09 UTC
 
 Discovered 127 recent items, 11 candidate stories above score 0.45.
@@ -612,34 +641,4 @@ AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
 | --- | --- | --- | --- | --- |
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-19 21:21 UTC
-
-Discovered 139 recent items, 6 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 5, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.55 | used-cars | global | press.autos (main) | How Much You Should Expect To Spend On Toyota RAV4 Hybrid Battery Replacement |
-| 0.42 | trends | IN | press.autos India | Tata Targets Major After-Sales Service Overhaul In 2 Years – Here’s The Plan |
-| 0.55 | commercial | US | press.autos (main) | Cincinnati, Ohio deploys its first ever battery electric transit bus |
-| 0.41 | motorcycles | IN | press.autos India | Yamaha Sales Breakup Nov 2026 – RayZR, XSR, Fascino, RZ, R15, MT15, Aerox, EC06 |
-| 0.52 | ev | global | press.autos (main) | Denza Z Racing Sets New Nurburgring Record, Beats Porsche Taycan Turbo GT |
-| 0.40 | motorcycles | IN | press.autos India | Royal Enfield Sales Nov 2026 – Classic, Hunter, Bullet, Himalayan, 650s |
-
-By site: press.autos (main) 3, press.autos India 3
-By category: motorcycles 2, used-cars 1, trends 1, commercial 1, ev 1
-- drafted for **press.autos**: Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty (WordPress ID 5976, 3 review notes)
-- drafted for **press.autos India**: Tata Motors to expand service network to 3,000 outlets in two years (WordPress ID 2124, 5 review notes)
-- drafted for **press.autos**: Cincinnati deploys two Gillig Low Floor electric buses (WordPress ID 5978, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), pressroom.toyota.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
