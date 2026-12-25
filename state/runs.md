@@ -1,4 +1,36 @@
 <!-- run -->
+# Run 2026-12-25 19:57 UTC
+
+Discovered 85 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 9, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.52 | suvs | global | press.autos (main) | BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV |
+| 0.50 | motorcycles | IN | press.autos India | Next Gen Bajaj Pulsar 220F Launch In Early 2027 – TFT, Maps, USD |
+| 0.43 | reviews | global | press.autos (main) | A London Streetwear Brand Just Put Its Stamp On A One-Off Bentley Continental GT Speed |
+| 0.47 | commercial | IN | press.autos India | Isuzu maps India growth strategy, localisation push to open up opportunities for component makers |
+| 0.46 | suvs | IN | press.autos India | Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch |
+| 0.44 | suvs | IN | press.autos India | Mahindra Vision S Spotted Testing Again Ahead Of Launch |
+
+By site: press.autos India 4, press.autos (main) 2
+By category: suvs 3, motorcycles 1, reviews 1, commercial 1
+- drafted for **press.autos**: Rotterdam court upholds EU ban on BYD Ti 7 after JLR relief request denied (WordPress ID 6082, 8 review notes)
+- model page update queued for **Bajaj Pulsar 220F** (press.autos India) (new page created, pending): Next Gen Bajaj Pulsar 220F Launch In Early 2027 – TFT, Maps, USD
+- drafted for **press.autos**: Bentley Continental GT Speed gets exclusive Picante streetwear branding (WordPress ID 6084, 6 review notes)
+- skipped (no readable source): Isuzu maps India growth strategy, localisation push to open up opportunities for component makers
+- model page update queued for **Mahindra Beacon** (press.autos India): Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-25 19:28 UTC
 
 ## press.autos social sharing
@@ -604,35 +636,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 ## press.autos guides
 
 - skipped 'BH series registration: eligibility, road tax and how to apply': official sources could not be read (morth.gov.in, pib.gov.in). Check the URLs in config.yaml.
-
-<!-- run -->
-# Run 2026-12-21 05:42 UTC
-
-Discovered 68 recent items, 10 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 1 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.63 | trends | IN | press.autos India | Maruti Suzuki Crosses 20 Lakh Domestic Sales In Just 11 Months |
-| 0.60 | trends | CA | press.autos (main) | EV sales are SURGING in Canada, up nearly 50% through Q3 |
-| 0.54 | ev | IN | press.autos India | 6 Upcoming Electric SUVs Arriving Within The Next 3-4 Months In India |
-| 0.59 | suvs | US | press.autos (main) | Audi planning “rugged” SUV for North American market – new model to be based on Scout Motors platform |
-| 0.52 | ev | IN | press.autos India | Ownership concerns remain key hurdle to faster EV adoption: Honda Cars India |
-| 0.53 | motorcycles | MY | press.autos (main) | 2026 Cyclone RT3E retro scooter in Malaysia – RM12,888 |
-| 0.52 | ev | IN | press.autos India | Foxconn’s India EV plans run into a Tata vehicle |
-
-By site: press.autos India 4, press.autos (main) 3
-By category: ev 3, trends 2, suvs 1, motorcycles 1
-- drafted for **press.autos India**: Maruti Suzuki posts 20.2 lakh domestic sales Jan‑Nov 2026 (WordPress ID 2138, 5 review notes)
-- drafted for **press.autos**: EV registrations in Canada rise 46.5% in Q3 2026 (WordPress ID 5995, 2 review notes)
-- drafted for **press.autos**: Audi plans rugged SUV for North America on Scout Motors platform (WordPress ID 5996, 3 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
