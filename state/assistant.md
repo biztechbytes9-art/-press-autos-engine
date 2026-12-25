@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-25 17:58 UTC
+
+**press.autos**: 44 pending engine drafts
+- Mahindra Beacon EV to debut on 11 January 2027 with five screens: SEO 58/100; did: official video embedded (Mahindra Electric Origin SUVs)
+- BMW i3 battery architecture cuts weight with foam‑bonded round cells: SEO 33/100
+- Manuel Gonzalez joins Trackhouse Racing on Aprilia RS‑GP27 for 2027 MotoGP: SEO 17/100
+- Honda HRC Civic Type R confirmed for production, Tokyo showcase Jan 2027: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Slate Auto electric pickup starts production in Indiana with $24,950 price: SEO 50/100
+- TVS Ronin dominates 205‑340cc motorcycle segment with 39.89% share in November 2: SEO 8/100
+- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
+- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
+- VinFast VF 8 SUV gets free DrgnFly e‑bike and charger from $40,400: SEO 17/100
+- KTM November 2026 sales fall 11.26% to 9,761 units: SEO 58/100
+- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
+- Chevrolet Silverado EV price and range details for 2027 models: SEO 42/100
+- Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh): SEO 25/100
+- Porsche 718 Boxster EV reveal set for 23 February 2027: SEO 50/100
+- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-25 11:09 UTC
 
 **press.autos**: 43 pending engine drafts
@@ -587,29 +610,6 @@ Drafts checked this run: 15.
 **press.autos India**: 50 pending engine drafts
 - Mercedes‑Benz price cut up to Rs 65 lakh in India: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
 - Mahindra Beacon electric SUV to debut on 11 January 2027 in Udaipur: SEO 50/100; did: official video embedded (Mahindra Electric Origin SUVs)
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-18 14:27 UTC
-
-**press.autos**: 13 pending engine drafts
-- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
-- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
-- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
-- US gas station chains and software firm sued over AI price fixing: SEO 42/100
-- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
-- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
-- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
-- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
-- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
-- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
-- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
-- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
-- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
-**press.autos India**: 50 pending engine drafts
-- Mercedes-Benz price cut in India up to Rs 65 lakh from 18 December: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Honda QC3 electric scooter now in Indian showrooms at Rs 1.35 lakh: SEO 42/100
 
 Drafts checked this run: 15.
 
