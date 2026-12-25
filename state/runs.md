@@ -1,4 +1,26 @@
 <!-- run -->
+# Run 2026-12-25 06:02 UTC
+
+Discovered 102 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 6.
+GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.59 | suvs | IN | press.autos India | Kia Sonet Achieves 6 Lakh Sales Milestone Before New-Gen Launch |
+| 0.46 | trends | IN | press.autos India | Tata Mulling Arena-Nexa Style Showrooms – Focus On Retail, Service |
+
+By site: press.autos India 2
+By category: suvs 1, trends 1
+- drafted for **press.autos India**: Kia Sonet sales top 600,000 units in India ahead of new‑gen launch (WordPress ID 2161, 4 review notes)
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-25 00:17 UTC
 
 Discovered 118 recent items, 3 candidate stories above score 0.45.
@@ -616,14 +638,4 @@ By category: motorsport 1, ev 1
 Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-20 19:39 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
