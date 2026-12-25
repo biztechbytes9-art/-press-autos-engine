@@ -1,4 +1,39 @@
 <!-- run -->
+# Run 2026-12-25 13:46 UTC
+
+Discovered 84 recent items, 12 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Sources not working: RushLane (failed (415)).
+Room left today: press.autos 10, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.59 | trends | US | press.autos (main) | GM And Toyota Head For A Tight Sales Race As 2026 Comes To A Close |
+| 0.52 | ev | IN | press.autos India | Mahindra Beacon 7-Seater EV To Get 5 Screens, Will Be Loaded With Tech |
+| 0.57 | suvs | global | press.autos (main) | BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV |
+| 0.46 | suvs | IN | press.autos India | Mahindra Vision S Spotted Testing Again Ahead Of Launch |
+| 0.53 | motorcycles | US | press.autos (main) | Polaris Is Trying To Get CFMoto Banned In The U.S. For Patent Infringement |
+| 0.53 | motorsport | US | press.autos (main) | Full 2027 Rolex 24 at Daytona entry list |
+| 0.51 | trends | global | press.autos (main) | Toyota Could Supply Hybrid Engines To Nissan Under New Partnership |
+| 0.48 | ev | global | press.autos (main) | Toyota’s Iconic Egg-Shaped Minivan Could Return As An Electric Vehicle |
+
+By site: press.autos (main) 6, press.autos India 2
+By category: trends 2, ev 2, suvs 2, motorcycles 1, motorsport 1
+- skipped (no readable source): GM And Toyota Head For A Tight Sales Race As 2026 Comes To A Close
+- drafted for **press.autos**: Mahindra Beacon EV to debut on 11 January 2027 with five screens (WordPress ID 6076, 6 review notes)
+- skipped (no readable source): Polaris Is Trying To Get CFMoto Banned In The U.S. For Patent Infringement
+- skipped (no readable source): Full 2027 Rolex 24 at Daytona entry list
+- skipped (no readable source): Toyota’s Iconic Egg-Shaped Minivan Could Return As An Electric Vehicle
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x2), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-25 06:02 UTC
 
 Discovered 102 recent items, 6 candidate stories above score 0.45.
@@ -611,31 +646,6 @@ By site: press.autos (main) 2
 By category: ev 1, used-cars 1
 - skipped (not enough facts): How Expensive Is It To Replace A Honda CR-V Hybrid Battery?
 - drafted for **press.autos**: Jaguar launches special handling kit for classic E‑Type from £4,996 (WordPress ID 5993, 4 review notes)
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-20 20:05 UTC
-
-Discovered 84 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | motorsport | global | press.autos (main) | RMC Motorsport unveils WRC 2027 car |
-| 0.51 | ev | IN | press.autos India | CEER Exobot SUV Patented In India – 850 bhp, 0-100 In 2.9s |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: motorsport 1, ev 1
-- skipped (no readable source): RMC Motorsport unveils WRC 2027 car
-- drafted for **press.autos India**: CEER Exobot SUV design patent filed in India with 850 bhp and 2.9 s 0‑100 (WordPress ID 2132, 4 review notes)
-
-Source pages that couldn't be read: motorsport.com (HTTP 403 x1).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
