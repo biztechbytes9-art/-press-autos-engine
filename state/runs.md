@@ -1,4 +1,29 @@
 <!-- run -->
+# Run 2026-12-25 00:17 UTC
+
+Discovered 118 recent items, 3 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 6.
+GDELT: 1 items (1 searches ok, 4 failed, 2 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.50 | suvs | IN | press.autos India | Facelifted Mercedes-Benz GLE & GLS To Launch In India On Jan 7 |
+| 0.46 | motorcycles | IN | press.autos India | Bajaj Pulsar NS125 Updated With TFT Display and Google Maps, Prices Start at Rs 1 Lakh |
+
+By site: press.autos India 2
+By category: suvs 1, motorcycles 1
+- model page update queued for **Mercedes-Benz GLE** (press.autos India): Facelifted Mercedes-Benz GLE & GLS To Launch In India On Jan 7
+- model page update queued for **Bajaj Pulsar NS125** (press.autos India): Bajaj Pulsar NS125 Updated With TFT Display and Google Maps, Prices Start at Rs 1 Lakh
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-24 20:54 UTC
 
 ## press.autos social sharing
@@ -594,16 +619,6 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-20 19:39 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-20 18:54 UTC
 
 ## press.autos social sharing
 
