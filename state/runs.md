@@ -1,4 +1,36 @@
 <!-- run -->
+# Run 2026-12-26 13:07 UTC
+
+Discovered 59 recent items, 9 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.58 | suvs | IN | press.autos India | Kia Sonet Crosses 6 Lakh Sales Milestone in India: Automatic Variants Account for 23% of Total Sales! |
+| 0.58 | motorsport | global | press.autos (main) | F1 2026 recap: Williams fails to deliver |
+| 0.56 | tech | IN | press.autos India | Mahindra EV Can Slow Down For Potholes – Says Anand Mahindra In New Year Address |
+| 0.55 | trends | IN | press.autos India | CNG Car Sales November 2026: Volumes Surge 21% To 1.14 Lakh Units |
+| 0.53 | motorcycles | IN | press.autos India | TVS’ Norton Bikes To Officially Launch In India Next Month – 3 Models Incoming? |
+| 0.50 | ev | IN | press.autos India | Hyundai Ioniq P Interior Spied Ahead of January 2027 Launch, Gets New Pleos Infotainment System |
+| 0.47 | suvs | IN | press.autos India | New Chery SUV Patented In India – Likely To Be Based On Tivoli |
+
+By site: press.autos India 6, press.autos (main) 1
+By category: suvs 2, motorsport 1, tech 1, trends 1, motorcycles 1, ev 1
+- model page update queued for **Kia Sonet** (press.autos India): Kia Sonet Crosses 6 Lakh Sales Milestone in India: Automatic Variants Account for 23% of Total Sales!
+- drafted for **press.autos**: Williams finishes ninth in 2026 Formula One drivers' championship with 16 points (WordPress ID 6384, 4 review notes)
+- drafted for **press.autos India**: Mahindra XEV 9e STILUXE gets SixthSense Drive to slow for potholes (WordPress ID 2167, 9 review notes)
+- drafted for **press.autos India**: CNG car sales in India rise 21.4% to 114,467 units in November 2026 (WordPress ID 2168, 7 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-26 05:56 UTC
 
 Discovered 56 recent items, 6 candidate stories above score 0.45.
@@ -634,14 +666,4 @@ By category: ev 5, commercial 2, suvs 1, trends 1
 Source pages that couldn't be read: insideevs.com (HTTP 403 x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-21 22:45 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
