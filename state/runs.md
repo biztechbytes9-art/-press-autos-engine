@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-26 19:07 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 15 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-26 18:59 UTC
 
 Discovered 79 recent items, 8 candidate stories above score 0.45.
@@ -598,44 +608,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 0 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-22 16:02 UTC
-
-Discovered 160 recent items, 18 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.73 | commercial | IN | press.autos India | Toyota Innova Hycross Limo Launched At Rs. 19.99 Lakhs |
-| 0.65 | tech | global | press.autos (main) | Toyota Still Wants To Launch An EV With Solid-State Batteries As Early As Next Year |
-| 0.60 | ev | IN | press.autos India | Mahindra Beacon Electric SUV Teased Again: New LED Lights, Digital Mirrors and Flush Door Handles Revealed |
-| 0.63 | tech | US | press.autos (main) | Ford Is Recalling 343,000 Mustangs Over A Dangerous Airbag Defect |
-| 0.58 | motorcycles | IN | press.autos India | 2027 Triumph Tiger 1200 Range Launched In India At Rs. 20.99 Lakh |
-| 0.62 | ev | global | press.autos (main) | VW is already upgrading its ID.4 replacement, with more range and faster charging |
-| 0.55 | ev | IN | press.autos India | Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design |
-| 0.54 | ev | US | press.autos (main) | Rivian R2 becomes a police SUV, with first US department lined up |
-| 0.51 | trends | IN | press.autos India | 350cc To 500cc Motorcycle Sales Nov 2026 – RE, Honda, Triumph, KTM, Bajaj, Aprilia, Hero, Kawasaki |
-| 0.54 | motorsport | global | press.autos (main) | Alpine sets date to reveal new 2027 F1 Gucci livery |
-| 0.50 | ev | IN | press.autos India | Maruti Suzuki’s Tata Punch EV Rival Caught Testing, Launch Next Year? |
-| 0.48 | motorsport | global | press.autos (main) | Nolan Siegel joins Hollinger Motorsport for 2027 IndyCar season |
-| 0.48 | ev | IN | press.autos India | New VinFast Electric Cruiser Bike Patented In India |
-
-By site: press.autos India 7, press.autos (main) 6
-By category: ev 6, tech 2, motorsport 2, commercial 1, motorcycles 1, trends 1
-- drafted for **press.autos India**: Toyota Innova Hycross Limo price announced at Rs 19.99 lakh ex‑showroom (WordPress ID 2145, 4 review notes)
-- skipped (no readable source): Toyota Still Wants To Launch An EV With Solid-State Batteries As Early As Next Year
-- model page update queued for **Mahindra Beacon** (press.autos India): Mahindra Beacon Electric SUV Teased Again: New LED Lights, Digital Mirrors and Flush Door Handles Revealed
-- skipped (no readable source): Ford Is Recalling 343,000 Mustangs Over A Dangerous Airbag Defect
-- drafted for **press.autos India**: Triumph Tiger 1200 GT Pro launched in India at Rs 20.99 lakh (WordPress ID 2146, 3 review notes)
-- drafted for **press.autos**: Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range (WordPress ID 6018, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x2).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
