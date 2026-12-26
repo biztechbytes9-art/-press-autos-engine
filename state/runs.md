@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-26 19:46 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 15 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-26 19:07 UTC
 
 ## press.autos social sharing
@@ -591,16 +601,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-22 20:35 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-22 20:02 UTC
 
 ## press.autos social sharing
 
