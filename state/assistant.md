@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-26 03:26 UTC
+
+**press.autos**: 46 pending engine drafts
+- Rotterdam court upholds EU ban on BYD Ti 7 after JLR relief request denied: SEO 58/100
+- Bentley Continental GT Speed gets exclusive Picante streetwear branding: SEO 33/100
+- Honda HRC Civic Type R confirmed for production, Tokyo showcase Jan 2027: SEO 42/100
+- Mahindra Beacon EV to debut on 11 January 2027 with five screens: SEO 58/100
+- BMW i3 battery architecture cuts weight with foam‑bonded round cells: SEO 33/100
+- Manuel Gonzalez joins Trackhouse Racing on Aprilia RS‑GP27 for 2027 MotoGP: SEO 17/100
+- Slate Auto electric pickup starts production in Indiana with $24,950 price: SEO 50/100
+- TVS Ronin dominates 205‑340cc motorcycle segment with 39.89% share in November 2: SEO 8/100
+- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
+- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
+- VinFast VF 8 SUV gets free DrgnFly e‑bike and charger from $40,400: SEO 17/100
+- KTM November 2026 sales fall 11.26% to 9,761 units: SEO 58/100
+- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
+- Chevrolet Silverado EV price and range details for 2027 models: SEO 42/100
+- Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh): SEO 25/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-25 23:14 UTC
 
 **press.autos**: 46 pending engine drafts
@@ -587,29 +610,6 @@ Drafts checked this run: 15.
 **press.autos India**: 50 pending engine drafts
 - Harley‑Davidson X350T to launch in Bengaluru on 12 January 2027: SEO 25/100
 - Mahindra Beacon electric SUV to debut on 11 January 2027 in Udaipur: SEO 50/100
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-18 23:08 UTC
-
-**press.autos**: 14 pending engine drafts
-- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
-- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
-- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
-- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
-**press.autos India**: 50 pending engine drafts
-- Mahindra Beacon electric SUV to debut on 11 January 2027 in Udaipur: SEO 50/100
-- Mercedes‑Benz price cut up to Rs 65 lakh in India: SEO 25/100
-- Mercedes-Benz price cut in India up to Rs 65 lakh from 18 December: SEO 33/100
-- Honda QC3 electric scooter now in Indian showrooms at Rs 1.35 lakh: SEO 42/100
-- Tata Motors to invest Rs 4,000 crore in new Sanand unit, operations by 2028: SEO 33/100
-- Maruti Suzuki price hike up to Rs 30,000 from January 2027: SEO 33/100
-- Maruti Suzuki Y43 SUV spied, slated for H2 2027 launch: SEO 58/100
-- Ultraviolette X-47 completes 50,000 km Himalayan expedition with Indian Army: SEO 33/100
-- Yamaha MT-15 update to debut in India early 2027: SEO 42/100
-- Triumph Tiger 900 price in India starts at Rs 16.95 lakh: SEO 58/100
-- Mahindra Scorpio sales rise to 56,424 units in November 2026: SEO 17/100
 
 Drafts checked this run: 15.
 
