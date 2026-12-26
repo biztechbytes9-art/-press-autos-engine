@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2026-12-26 05:56 UTC
+
+Discovered 56 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.69 | motorcycles | IN | press.autos India | 2027 Kawasaki Ninja H2 Launched In India At Rs. 40.80 Lakh |
+| 0.62 | ev | VN | press.autos (main) | Volkswagen ID. Era 9X launched in Vietnam – China-made EREV SUV, 420 km EV range, from RM479k |
+| 0.51 | motorcycles | IN | press.autos India | Updated 2027 RE Classic, Meteor, Bullet & Hunter 350s To Get 6th Gear |
+| 0.50 | ev | IN | press.autos India | Hyundai Ioniq P Testing Continues Ahead Of Launch – New Details |
+| 0.44 | ev | IN | press.autos India | Hyundai Ioniq P Interior Caught On Test Revealing New Details |
+
+By site: press.autos India 4, press.autos (main) 1
+By category: ev 3, motorcycles 2
+- drafted for **press.autos India**: Kawasaki Ninja H2 price announced for India with base Rs 40.80 lakh (WordPress ID 2165, 5 review notes)
+- model page update queued for **Volkswagen ID. Era 9X** (press.autos) (new page created, pending): Volkswagen ID. Era 9X launched in Vietnam – China-made EREV SUV, 420 km EV range, from RM479k
+- model page update queued for **Hyundai Ioniq P** (press.autos India): Hyundai Ioniq P Testing Continues Ahead Of Launch – New Details
+- model page update queued for **Hyundai Ioniq P** (press.autos India): Hyundai Ioniq P Interior Caught On Test Revealing New Details
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-26 00:00 UTC
 
 Discovered 67 recent items, 2 candidate stories above score 0.45.
@@ -607,16 +637,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-21 22:45 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-21 22:16 UTC
 
 ## press.autos social sharing
 
