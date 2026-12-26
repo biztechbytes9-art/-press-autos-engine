@@ -1,4 +1,26 @@
 <!-- run -->
+# Run 2026-12-26 23:41 UTC
+
+Discovered 76 recent items, 2 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 0. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | ev | US | press.autos (main) | Nissan Just Killed Its Cheapest And Longest-Range Leaf |
+| 0.50 | motorcycles | IN | press.autos India | TVS’ Norton Bikes To Officially Launch In India Next Month – 3 Models Incoming? |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: ev 1, motorcycles 1
+- drafted for **press.autos**: 2027 Nissan Leaf price rises as S+ trim is dropped (WordPress ID 6413, 5 review notes)
+
+Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-26 19:46 UTC
 
 ## press.autos social sharing
@@ -591,16 +613,6 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-22 21:05 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-22 20:35 UTC
 
 ## press.autos social sharing
 
