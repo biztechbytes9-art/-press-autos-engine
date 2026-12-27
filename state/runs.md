@@ -1,4 +1,28 @@
 <!-- run -->
+# Run 2026-12-27 18:55 UTC
+
+Discovered 68 recent items, 5 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Sources not working: RushLane (failed (415)).
+Room left today: press.autos 9, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.63 | ev | CN | press.autos (main) | BYD is bringing 1,500 kW flash charging to China’s coldest highways |
+| 0.50 | suvs | IN | press.autos India | Toyota Planning 3 New SUVs For India Including Next-Gen Fortuner |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: ev 1, suvs 1
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-27 18:37 UTC
 
 ## press.autos social sharing
@@ -581,41 +605,6 @@ By category: trends 4, ev 3, motorsport 3, motorcycles 1, commercial 1
 - drafted for **press.autos**: KTM November 2026 sales fall 11.26% to 9,761 units (WordPress ID 6047, 2 review notes)
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-23 08:59 UTC
-
-Discovered 98 recent items, 12 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, Carscoops 20, Paul Tan Malaysia 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (1 searches ok, 2 failed, 4 skipped: time limit).
-Sources not working: InsideEVs (failed (404)), Motor1 (failed (404)), RideApart (failed (404)).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.66 | motorcycles | GB | press.autos (main) | TVS Norton Manx R First Edition Launch Price GBP 50K (Rs 59 Lakh) |
-| 0.62 | suvs | IN | press.autos India | Mercedes-Benz To Launch New GLE And GLS In India On January 7 |
-| 0.63 | ev | global | press.autos (main) | Porsche 718 Boxster EV teased ahead of Feb 23 reveal |
-| 0.61 | ev | IN | press.autos India | Mahindra Beacon Electric SUV Teased Again Revealing Multiple Details |
-| 0.63 | motorcycles | GB | press.autos (main) | TVS-Owned Norton Manx R First Edition Deliveries Begin, Gets 206 Hp V4 Engine |
-| 0.56 | trends | IN | press.autos India | 200-350cc Motorcycle Sales Nov 2026 – Ronin, Pulsar, KTM, Apache, Rebel, V Strom, Avenger, Xtreme |
-| 0.59 | ev | JP | press.autos (main) | Toyota Reveals New 660cc Hybrid Tech – Up To 1000 Km Range |
-| 0.56 | motorcycles | MY | press.autos (main) | 2027 Honda CT125 Hunter Cub launched in Malaysia, priced at RM12,888 |
-| 0.53 | trends | global | press.autos (main) | Voyah targets over 100 countries by 2030, six new RHD models – SUVs in the works, Malaysia next |
-| 0.53 | ev | MY | press.autos (main) | BYD Flash Charging station in Ara Damansara opens |
-
-By site: press.autos (main) 7, press.autos India 3
-By category: ev 4, motorcycles 3, trends 2, suvs 1
-- drafted for **press.autos**: Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh) (WordPress ID 6030, 5 review notes)
-- drafted for **press.autos India**: Mercedes-Benz launches refreshed GLE and GLS SUVs in India on 7 January 2027 (WordPress ID 2151, 4 review notes)
-- drafted for **press.autos**: Porsche 718 Boxster EV reveal set for 23 February 2027 (WordPress ID 6032, 5 review notes)
-
-Source pages that couldn't be read: tvsmotor.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
