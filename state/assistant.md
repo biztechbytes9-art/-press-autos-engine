@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-27 23:19 UTC
+
+**press.autos**: 3 pending engine drafts
+- Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads: SEO 33/100
+- 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027: SEO 42/100
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 50/100
+**press.autos India**: 50 pending engine drafts
+- Maruti Suzuki and Tata Motors to launch four compact SUVs under Rs 10 lakh: SEO 25/100
+- Hyundai IONIQ P electric SUV to debut in India on 16 January 2027: SEO 42/100
+- Triumph Tiger 1200 GT Pro launched in India at Rs 20.99 lakh: SEO 25/100
+- Maruti Suzuki announces 2027 model updates and new SUVs: SEO 17/100
+- Tata Motors plans separate showrooms for Avinya premium range: SEO 25/100
+- Toyota Innova Hycross Limo price announced at Rs 19.99 lakh ex‑showroom: SEO 50/100
+- Maruti Suzuki Samurai expected at Bharat Auto Expo in February 2027: SEO 50/100
+- Maruti Suzuki Y2V electric SUV spotted in test, launch set for late 2027: SEO 42/100
+- Mercedes-Benz launches refreshed GLE and GLS SUVs in India on 7 January 2027: SEO 8/100
+- Bajaj Pulsar NS125 price announced: starts at Rs 1,00,271: SEO 42/100
+- Maruti Suzuki Samurai electric MPV spied ahead of India debut in Feb 2027: SEO 42/100
+- TVS Apache RTE sets 9.962‑second quarter‑mile record in India: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-27 19:13 UTC
 
 **press.autos**: 3 pending engine drafts
@@ -586,29 +609,6 @@ Drafts checked this run: 15.
 - Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
 - Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
 - US gas station chains and software firm sued over AI price fixing: SEO 42/100
-**press.autos India**: 50 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-20 13:50 UTC
-
-**press.autos**: 23 pending engine drafts
-- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
-- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
-- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
-- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
-- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
-- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
-- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
-- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
-- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
-- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
-- Audi confirms new rugged SUV for North America, debut by 2029: SEO 33/100
-- Mazda Takata recall hits 141,024 US vehicles over airbag metal fragments: SEO 50/100
-- Audi to build rugged US off‑road SUV on Scout platform by 2030: SEO 42/100
-- US gas station chains and software firm sued over AI price fixing: SEO 42/100
-- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
 **press.autos India**: 50 pending engine drafts
 
 Drafts checked this run: 15.
