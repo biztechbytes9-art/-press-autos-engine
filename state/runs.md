@@ -1,4 +1,27 @@
 <!-- run -->
+# Run 2026-12-27 23:55 UTC
+
+Discovered 70 recent items, 4 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 9, press.autos India 5. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | ev | global | press.autos (main) | New electric BMW M3 proves to be quicker than BMW M4 GT4 [video] |
+| 0.46 | ev | IN | press.autos India | JSW Motors Hints At Second Car Launch – Will It Be Jaecoo J5 Or iCAUR V23? |
+
+By site: press.autos (main) 1, press.autos India 1
+By category: ev 2
+- drafted for **press.autos**: Electric BMW M3 prototype beats M4 GT4 EVO in Paul Ricard test (WordPress ID 6425, 5 review notes)
+- drafted for **press.autos India**: JSU Motors hints at iCAUR V23 or Jaecoo J5 for early 2027 launch (WordPress ID 2197, 5 review notes)
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-27 20:12 UTC
 
 ## press.autos social sharing
@@ -570,14 +593,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 - press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797951383&_=1798059383 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
 - press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797951383&_=1798059503 (Caused by NewConne). Is Core 0.7.1+ installed?
-
-<!-- run -->
-# Run 2026-12-23 20:15 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
