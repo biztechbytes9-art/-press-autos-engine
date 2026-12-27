@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-27 06:40 UTC
+
+**press.autos**: 2 pending engine drafts
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 50/100
+- 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+- Triumph Tiger 1200 GT Pro launched in India at Rs 20.99 lakh: SEO 25/100
+- Maruti Suzuki announces 2027 model updates and new SUVs: SEO 17/100
+- Tata Motors plans separate showrooms for Avinya premium range: SEO 25/100
+- Toyota Innova Hycross Limo price announced at Rs 19.99 lakh ex‑showroom: SEO 50/100
+- Maruti Suzuki Samurai expected at Bharat Auto Expo in February 2027: SEO 50/100
+- Maruti Suzuki Y2V electric SUV spotted in test, launch set for late 2027: SEO 42/100
+- Mercedes-Benz launches refreshed GLE and GLS SUVs in India on 7 January 2027: SEO 8/100
+- Bajaj Pulsar NS125 price announced: starts at Rs 1,00,271: SEO 42/100
+- Maruti Suzuki Samurai electric MPV spied ahead of India debut in Feb 2027: SEO 42/100
+- TVS Apache RTE sets 9.962‑second quarter‑mile record in India: SEO 25/100
+- Hyundai IONIQ P electric SUV to debut in India on 16 January 2027: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Skoda Peaq electric SUV spied in India with 647 km range: SEO 17/100
+- Kia Sonet sales top 600,000 units in India ahead of new‑gen launch: SEO 50/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-27 00:09 UTC
 
 **press.autos**: 2 pending engine drafts
@@ -587,29 +610,6 @@ Drafts checked this run: 15.
 - BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
 - Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
 **press.autos India**: 50 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-19 22:36 UTC
-
-**press.autos**: 23 pending engine drafts
-- Cincinnati deploys two Gillig Low Floor electric buses: SEO 58/100
-- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
-- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
-- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
-- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
-- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
-- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
-- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
-- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
-- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
-- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
-- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
-- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
-**press.autos India**: 50 pending engine drafts
-- Tata Motors to expand service network to 3,000 outlets in two years: SEO 25/100
-- Honda Avancier Hybrid SUV could debut at 2027 Auto Expo in India: SEO 58/100
 
 Drafts checked this run: 15.
 
