@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-27 13:19 UTC
+
+Discovered 65 recent items, 9 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.59 | suvs | IN | press.autos India | Maruti And Tata To Launch 4 New Compact SUVs Under Rs. 10 Lakh |
+| 0.53 | trends | IN | press.autos India | Toyota Sales Breakup Nov 2026 – Hyryder Leads, Innova Crysta Overtakes Hycross |
+| 0.51 | suvs | IN | press.autos India | Toyota Planning 3 New SUVs For India Including Next-Gen Fortuner |
+| 0.50 | suvs | IN | press.autos India | Hyundai Creta And Kia Seltos To Get Strong-Hybrid Engines In 2027 |
+| 0.50 | suvs | IN | press.autos India | JSW Motors Hints At Second Car Launch – Will It Be Jaecoo J5 Or iCAUR V23? |
+| 0.48 | suvs | IN | press.autos India | 5+ New 6- & 7-Seaters Likely Arriving In 2027 In India |
+
+By site: press.autos India 6
+By category: suvs 5, trends 1
+- drafted for **press.autos India**: Maruti Suzuki and Tata Motors to launch four compact SUVs under Rs 10 lakh (WordPress ID 2195, 5 review notes)
+- drafted for **press.autos**: Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads (WordPress ID 6416, 5 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-27 05:43 UTC
 
 Discovered 48 recent items, 1 candidate stories above score 0.45.
@@ -601,37 +630,4 @@ By category: suvs 1
 - waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-22 21:34 UTC
-
-Discovered 131 recent items, 11 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, Carscoops 20, Paul Tan Malaysia 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 1 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Sources not working: InsideEVs (failed (404)), Motor1 (failed (404)), RideApart (failed (404)).
-Room left today: press.autos 7, press.autos India 3. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.60 | ev | CA | press.autos (main) | Geely is shipping 1,000 E5 electric SUVs to Canada without a price |
-| 0.50 | ev | IN | press.autos India | Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design |
-| 0.59 | ev | KR | press.autos (main) | Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version |
-| 0.50 | ev | IN | press.autos India | Maruti Samurai Name Likely For Upcoming YMC Electric Car – Spied During TVC Shoot |
-| 0.48 | ev | IN | press.autos India | New VinFast Electric Cruiser Bike Patented In India |
-| 0.47 | trends | IN | press.autos India | 350cc To 500cc Motorcycle Sales Nov 2026 – RE, Honda, Triumph, KTM, Bajaj, Aprilia, Hero, Kawasaki |
-| 0.47 | ev | IN | press.autos India | Maruti Suzuki’s Tata Punch EV Rival Caught Testing, Launch Next Year? |
-
-By site: press.autos India 5, press.autos (main) 2
-By category: ev 6, trends 1
-- drafted for **press.autos**: Geely E5 Canada shipment tops 1,000 units without price announcement (WordPress ID 6027, 3 review notes)
-- model page update queued for **Mahindra Beacon** (press.autos India): Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design
-- drafted for **press.autos India**: Maruti Suzuki Samurai expected at Bharat Auto Expo in February 2027 (WordPress ID 2148, 6 review notes)
-- drafted for **press.autos India**: Maruti Suzuki Y2V electric SUV spotted in test, launch set for late 2027 (WordPress ID 2150, 5 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
