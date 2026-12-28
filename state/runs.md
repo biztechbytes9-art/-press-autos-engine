@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-28 23:35 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1798392719&_=1798500719 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
+- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1798392719&_=1798500839 (Caused by NewConne). Is Core 0.7.1+ installed?
+
+<!-- run -->
 # Run 2026-12-28 19:07 UTC
 
 Discovered 121 recent items, 15 candidate stories above score 0.45.
@@ -568,33 +578,4 @@ Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 0 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-24 13:56 UTC
-
-Discovered 128 recent items, 12 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 6.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | motorcycles | IN | press.autos India | Bajaj Pulsar NS125 Updated With TFT Display and Google Maps, Prices Start at Rs 1 Lakh |
-| 0.58 | motorsport | global | press.autos (main) | Toyota GR Celica Rally1 To Make World Debut Next Month |
-| 0.50 | motorcycles | IN | press.autos India | TVS Apache RTE Race Bike Sets Two New Performance Records – Details |
-| 0.47 | motorcycles | IN | press.autos India | TVS Apache RTE Clocks 288 Kmph, Claims New Quarter Mile Drag Record |
-
-By site: press.autos India 3, press.autos (main) 1
-By category: motorcycles 3, motorsport 1
-- model page update queued for **Bajaj Pulsar NS125** (press.autos India): Bajaj Pulsar NS125 Updated With TFT Display and Google Maps, Prices Start at Rs 1 Lakh
-- skipped (no readable source): Toyota GR Celica Rally1 To Make World Debut Next Month
-- drafted for **press.autos India**: TVS Apache RTE sets 9.962‑second quarter‑mile record in India (WordPress ID 2156, 5 review notes)
-- model page update queued for **TVS Apache RTE** (press.autos India): TVS Apache RTE Clocks 288 Kmph, Claims New Quarter Mile Drag Record
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2), motor1.com (HTTP 403 x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
