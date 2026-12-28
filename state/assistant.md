@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-28 12:33 UTC
+
+**press.autos**: 6 pending engine drafts
+- Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027: SEO 42/100
+- BYD Seagull price set at $10,000 as US Congress moves to ban Chinese vehicles: SEO 50/100
+- Electric BMW M3 prototype beats M4 GT4 EVO in Paul Ricard test: SEO 58/100
+- Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads: SEO 33/100
+- 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027: SEO 42/100
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 50/100
+**press.autos India**: 50 pending engine drafts
+- TVS Apache leads 150‑200 cc motorcycle sales in India in November 2026: SEO 8/100
+- JSU Motors hints at iCAUR V23 or Jaecoo J5 for early 2027 launch: SEO 17/100
+- Maruti Suzuki and Tata Motors to launch four compact SUVs under Rs 10 lakh: SEO 25/100
+- Hyundai IONIQ P electric SUV to debut in India on 16 January 2027: SEO 42/100
+- Triumph Tiger 1200 GT Pro launched in India at Rs 20.99 lakh: SEO 25/100
+- Maruti Suzuki announces 2027 model updates and new SUVs: SEO 17/100
+- Tata Motors plans separate showrooms for Avinya premium range: SEO 25/100
+- Toyota Innova Hycross Limo price announced at Rs 19.99 lakh ex‑showroom: SEO 50/100
+- Maruti Suzuki Samurai expected at Bharat Auto Expo in February 2027: SEO 50/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-28 03:25 UTC
 
 **press.autos**: 4 pending engine drafts
@@ -589,27 +612,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-20 22:53 UTC
-
-**press.autos**: 24 pending engine drafts
-- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
-- Zeekr 8X gets 115 kWh battery and up to 765 km CLTC range in China: SEO 33/100
-- BYD Qin Plus EV price launch in China starts at $15,000: SEO 58/100
-- Skoda Epiq earns five‑star Euro NCAP rating with Safety Pack: SEO 25/100
-- Tesla Assisted Driving wins EU‑wide hands‑free approval: SEO 58/100
-- Lewis Hamilton holds unilateral 2028 Ferrari option after Vasseur resignation: SEO 33/100
-- BMW electric M3 to debut on 6 January 2027 as electric sibling of new ICE M3: SEO 42/100
-- Mercedes-AMG GLC 53 Electric unveiled with 680 hp and simulated engine sound: SEO 42/100
-- 2029 Nissan Skyline scheduled for spring 2027 launch in Japan with 3.0‑L twin‑tu: SEO 50/100
-- Perodua QV‑E EV project hits 62 vendors and 300 engineers: SEO 25/100
-**press.autos India**: 50 pending engine drafts
-- CEER Exobot SUV design patent filed in India with 850 bhp and 2.9 s 0‑100: SEO 42/100
-- JSU Motors to launch six models in India, starting with Combat SUV: SEO 8/100
-- TVS two-wheeler sales November 2026 rise 9.62% to 400,526 units: SEO 50/100
-- Tata Motors to launch Tata Safari.ev and two more SUVs in early 2027: SEO 8/100
-- Honda Avancier Hybrid SUV could debut at 2027 Auto Expo in India: SEO 58/100
-
-Drafts checked this run: 15.
 
