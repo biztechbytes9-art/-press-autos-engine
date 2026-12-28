@@ -1,4 +1,35 @@
 <!-- run -->
+# Run 2026-12-28 06:31 UTC
+
+Discovered 71 recent items, 12 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
+GDELT: 11 items (2 searches ok, 1 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.63 | trends | US | press.autos (main) | China BYD is racing ahead in EV sales . Congress is pumping the brakes on sales in the U . S . |
+| 0.59 | trends | IN | press.autos India | 150–200cc Motorcycle Sales Nov 2026 – Apache, Pulsar, Unicorn, XSR, R15, MT15, KTM, Xpulse |
+| 0.57 | evs | global | press.autos (main) | Chery QQ5 revealed as 2nd EV in revived model series |
+| 0.57 | suvs | IN | press.autos India | Mahindra & Hyundai To Kick Off New Year On A High – 2 Big Launches Confirmed |
+| 0.55 | reviews | MY | press.autos (main) | Proton X30 AMA02 – more teasers confirm adaptive cruise control, Sailun tyres, rear disc brakes; Jan launch |
+| 0.57 | motorcycles | IN | press.autos India | TVS Apache New Gen Launch In 2027 – To Rival Updated Pulsars |
+| 0.48 | motorcycles | MY | press.autos (main) | Aveta Nova 250 ES Brother Edition scooter limited to 100 units at RM14,888 in Malaysia |
+| 0.53 | suvs | IN | press.autos India | Mahindra Thar Roxx To Receive Major Mechanical Updates In 2027 |
+| 0.53 | suvs | IN | press.autos India | New-Gen Kia Sonet Likely Arriving In 2027 – Top 10 Things We Know So Far |
+
+By site: press.autos India 5, press.autos (main) 4
+By category: suvs 3, trends 2, motorcycles 2, evs 1, reviews 1
+- drafted for **press.autos**: BYD Seagull price set at $10,000 as US Congress moves to ban Chinese vehicles (WordPress ID 6428, 6 review notes)
+- drafted for **press.autos India**: TVS Apache leads 150‑200 cc motorcycle sales in India in November 2026 (WordPress ID 2200, 11 review notes)
+- drafted for **press.autos**: Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027 (WordPress ID 6430, 4 review notes)
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-27 23:55 UTC
 
 Discovered 70 recent items, 4 candidate stories above score 0.45.
@@ -583,14 +614,4 @@ By category: ev 2, tech 1, motorcycles 1
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-23 21:00 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-- press.autos: could not read stories (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797951383&_=1798059383 (Caused by NewConnectionE). Is Core 0.7.1+ installed?
-- press.autos India: could not read stories (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/pa/v1/stories?since=1797951383&_=1798059503 (Caused by NewConne). Is Core 0.7.1+ installed?
 
