@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-28 23:03 UTC
+
+**press.autos**: 7 pending engine drafts
+- Volkswagen ID. Up spotted in Germany, launch set for 2027 at €20,000: SEO 17/100
+- BYD Seagull price set at $10,000 as US Congress moves to ban Chinese vehicles: SEO 50/100
+- Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027: SEO 42/100
+- Electric BMW M3 prototype beats M4 GT4 EVO in Paul Ricard test: SEO 58/100
+- Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads: SEO 33/100
+- 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027: SEO 42/100
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 50/100
+**press.autos India**: 50 pending engine drafts
+- India electric car sales double in November 2026 to 36,471 units: SEO 50/100
+- Norton Manx R and Atlas launch in India on 28 January 2027: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- TVS Apache leads 150‑200 cc motorcycle sales in India in November 2026: SEO 8/100
+- JSU Motors hints at iCAUR V23 or Jaecoo J5 for early 2027 launch: SEO 17/100
+- Maruti Suzuki and Tata Motors to launch four compact SUVs under Rs 10 lakh: SEO 25/100
+- Hyundai IONIQ P electric SUV to debut in India on 16 January 2027: SEO 42/100
+- Triumph Tiger 1200 GT Pro launched in India at Rs 20.99 lakh: SEO 25/100
+- Maruti Suzuki announces 2027 model updates and new SUVs: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-28 12:33 UTC
 
 **press.autos**: 6 pending engine drafts
@@ -604,12 +627,4 @@ Drafts checked this run: 15.
 **press.autos India**: 50 pending engine drafts
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-21 02:45 UTC
-
-- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
-- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
-
-Drafts checked this run: 0.
 
