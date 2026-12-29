@@ -1,4 +1,45 @@
 <!-- run -->
+# Run 2026-12-29 12:36 UTC
+
+Discovered 139 recent items, 20 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 9, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.67 | ev | IN | press.autos India | Upcoming Tata Avinya X Electric SUV – Design, Specs, Features, Launch & More |
+| 0.66 | ev | global | press.autos (main) | Volkswagen's New Budget EV Brings Back A Familiar Name |
+| 0.61 | motorcycles | IN | press.autos India | TVS-Owned British Motorcycle Brand Norton Set for India Debut |
+| 0.66 | commercial | US | press.autos (main) | Ram Recalls Over 62,000 Trucks Over Potentially Rupturing Airbags |
+| 0.60 | ev | IN | press.autos India | Tata Safari EV Caught Undisguised Ahead Of January Launch |
+| 0.65 | ev | global | press.autos (main) | Volkswagen ID. Up: VW’s $22,000 EV With Rivian Software Has A Name |
+| 0.59 | suvs | IN | press.autos India | Mercedes-Benz Confirms 5 Launches At 2027 Auto Expo, New GLB To Debut |
+| 0.62 | ev | MY | press.autos (main) | TQ Wuling Starlight EV open for booking in Malaysia – 7-seat CKD MPV, 540 km CLTC, RM130k est |
+| 0.58 | trends | IN | press.autos India | 125cc Motorcycle Sales Nov 2026 – Shine, Pulsar, Raider, Splendor, Glamour, Xtreme |
+| 0.59 | commercial | US | press.autos (main) | Ford F-Series Is Still America's Best-Selling Truck After 50 Years |
+| 0.58 | motorcycles | IN | press.autos India | 2027 KTM 160 Duke Launch Price Rs 1.93 L – 20 PS, Quickshifter, 10 Yr Warranty |
+| 0.58 | ev | global | press.autos (main) | BMW Could Unveil Its New Electric i1 At The 2027 Munich Motor Show |
+| 0.58 | suvs | IN | press.autos India | Mahindra Beacon Teased Again: Luxury Soft-Close Doors And Frameless Windows Confirmed |
+| 0.55 | ev | ID | press.autos (main) | Toyota teases EV, GR models for Indonesia in 2027 – bZ3X SUV, GR GT supercar headed to ASEAN? |
+| 0.52 | ev | IN | press.autos India | Upcoming EV Launches 2027 – Hyundai, Mahindra, Tata, MG, Renault, JSW |
+
+By site: press.autos India 8, press.autos (main) 7
+By category: ev 8, motorcycles 2, commercial 2, suvs 2, trends 1
+- drafted for **press.autos India**: Tata Avinya X electric SUV to debut at Feb 2027 Auto Expo with Rs 35‑40 lakh price (WordPress ID 2211, 7 review notes)
+- skipped (no readable source): Volkswagen's New Budget EV Brings Back A Familiar Name
+- drafted for **press.autos India**: Norton Manx R and Atlas set for India launch by January 2027 (WordPress ID 2213, 3 review notes)
+- skipped (no readable source): Ram Recalls Over 62,000 Trucks Over Potentially Rupturing Airbags
+- drafted for **press.autos**: TQ Wuling Starlight EV bookings open in Malaysia with RM129,800 price (WordPress ID 6447, 3 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1), motor1.com (HTTP 403 x2).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-29 03:02 UTC
 
 Discovered 146 recent items, 3 candidate stories above score 0.45.
@@ -571,14 +612,4 @@ By category: suvs 1, motorcycles 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-24 20:54 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
