@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-29 14:01 UTC
+
+**press.autos**: 9 pending engine drafts
+- TQ Wuling Starlight EV bookings open in Malaysia with RM129,800 price: SEO 33/100
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 58/100
+- Ferrari electric hypercar hinted by Vietnam patent filing: SEO 58/100
+- Volkswagen ID. Up spotted in Germany, launch set for 2027 at €20,000: SEO 17/100
+- BYD Seagull price set at $10,000 as US Congress moves to ban Chinese vehicles: SEO 50/100
+- Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027: SEO 42/100
+- Electric BMW M3 prototype beats M4 GT4 EVO in Paul Ricard test: SEO 58/100
+- Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads: SEO 33/100
+- 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+- Norton Manx R and Atlas set for India launch by January 2027: SEO 25/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Tata Avinya X electric SUV to debut at Feb 2027 Auto Expo with Rs 35‑40 lakh pri: SEO 33/100
+- Norton Manx R and Atlas launch in India on 28 January 2027: SEO 25/100
+- India electric car sales double in November 2026 to 36,471 units: SEO 50/100
+- TVS Apache leads 150‑200 cc motorcycle sales in India in November 2026: SEO 8/100
+- JSU Motors hints at iCAUR V23 or Jaecoo J5 for early 2027 launch: SEO 17/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-29 05:00 UTC
 
 **press.autos**: 8 pending engine drafts
@@ -604,27 +627,4 @@ Drafts checked this run: 0.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-21 19:33 UTC
-
-**press.autos**: 28 pending engine drafts
-- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
-- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
-- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
-- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
-- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
-- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
-- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
-- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
-- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
-- Zeekr 9X price and pre‑booking start in Malaysia from RM800,000: SEO 58/100
-- Hyundai Project N GT unveiled as first rear‑wheel‑drive entry‑level customer rac: SEO 50/100
-- Study finds EVs could be $2,900 cheaper than gas cars by 2036‑38: SEO 17/100
-- KTM 490 Duke set for 2027 debut with parallel‑twin engine: SEO 50/100
-- Subaru Trailseeker price revealed from $39,995 as electric SUV teaser launches: SEO 25/100
-**press.autos India**: 50 pending engine drafts
-
-Drafts checked this run: 15.
 
