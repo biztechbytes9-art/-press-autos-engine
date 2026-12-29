@@ -1,4 +1,38 @@
 <!-- run -->
+# Run 2026-12-29 21:18 UTC
+
+Discovered 164 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Sources not working: RushLane (failed (415)).
+Room left today: press.autos 8, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.63 | ev | global | press.autos (main) | BYD's Megawatt EV Charging Network Is Expanding At Breakneck Speed |
+| 0.57 | motorcycles | IN | press.autos India | Updated KTM 160 Duke Launched at Rs 1.93 Lakh: Gets Quickshifter, Traction Control & More! |
+| 0.60 | ev | global | press.autos (main) | BMW may have a luxury EV hit on its hands, and the sales numbers back it up |
+| 0.50 | trends | IN | press.autos India | From flex fuels to plug-in hybrids, India&#039;s auto industry widened its mobility bets in 2026 |
+| 0.49 | suvs | IN | press.autos India | Mercedes-Benz to Showcase New GLB, AMG GT EV and Maybach S680 at Bharat Mobility Show 2027 |
+| 0.48 | ev | IN | press.autos India | Tata Safari EV Caught Undisguised Ahead Of January Launch |
+| 0.48 | suvs | IN | press.autos India | Mercedes-Benz Confirms 5 Launches At 2027 Auto Expo, New GLB To Debut |
+
+By site: press.autos India 5, press.autos (main) 2
+By category: ev 3, suvs 2, motorcycles 1, trends 1
+- skipped (no readable source): BYD's Megawatt EV Charging Network Is Expanding At Breakneck Speed
+- drafted for **press.autos India**: KTM 160 Duke price rises to Rs 1.93 lakh with quickshifter and 10‑year warranty (WordPress ID 2218, 3 review notes)
+- drafted for **press.autos**: BMW iX3 outsells rivals, tops Europe luxury EV SUV sales in Q3 and November 2026 (WordPress ID 6450, 5 review notes)
+- skipped (no readable source): From flex fuels to plug-in hybrids, India&#039;s auto industry widened its mobility bets in 2026
+- drafted for **press.autos India**: Tata Safari.ev spotted ahead of January launch (WordPress ID 2219, 5 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x2), insideevs.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-29 20:58 UTC
 
 ## press.autos social sharing
@@ -573,28 +607,6 @@ By category: trends 2, ev 2, suvs 2, motorcycles 1, motorsport 1
 - skipped (no readable source): Toyota’s Iconic Egg-Shaped Minivan Could Return As An Electric Vehicle
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x2), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-25 06:02 UTC
-
-Discovered 102 recent items, 6 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 6.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.59 | suvs | IN | press.autos India | Kia Sonet Achieves 6 Lakh Sales Milestone Before New-Gen Launch |
-| 0.46 | trends | IN | press.autos India | Tata Mulling Arena-Nexa Style Showrooms – Focus On Retail, Service |
-
-By site: press.autos India 2
-By category: suvs 1, trends 1
-- drafted for **press.autos India**: Kia Sonet sales top 600,000 units in India ahead of new‑gen launch (WordPress ID 2161, 4 review notes)
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
