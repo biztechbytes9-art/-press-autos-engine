@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-30 02:18 UTC
+
+**press.autos**: 10 pending engine drafts
+- BMW iX3 outsells rivals, tops Europe luxury EV SUV sales in Q3 and November 2026: SEO 25/100
+- TQ Wuling Starlight EV bookings open in Malaysia with RM129,800 price: SEO 33/100
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 58/100
+- Ferrari electric hypercar hinted by Vietnam patent filing: SEO 58/100
+- BYD Seagull price set at $10,000 as US Congress moves to ban Chinese vehicles: SEO 50/100
+- Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027: SEO 42/100
+- Electric BMW M3 prototype beats M4 GT4 EVO in Paul Ricard test: SEO 58/100
+- Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads: SEO 33/100
+- 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+- KTM 160 Duke price rises to Rs 1.93 lakh with quickshifter and 10‑year warranty: SEO 42/100
+- Tata Safari.ev spotted ahead of January launch: SEO 25/100
+- Tata Avinya X electric SUV to debut at Feb 2027 Auto Expo with Rs 35‑40 lakh pri: SEO 33/100
+- Norton Manx R and Atlas set for India launch by January 2027: SEO 25/100
+- Norton Manx R and Atlas launch in India on 28 January 2027: SEO 25/100
+- India electric car sales double in November 2026 to 36,471 units: SEO 50/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-29 21:42 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -634,12 +657,4 @@ Drafts checked this run: 0.
 **press.autos India**: 50 pending engine drafts
 
 Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-22 09:39 UTC
-
-- press.autos: skipped (HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Fai)
-- press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
-
-Drafts checked this run: 0.
 
