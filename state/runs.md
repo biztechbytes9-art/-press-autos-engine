@@ -1,4 +1,38 @@
 <!-- run -->
+# Run 2026-12-30 02:50 UTC
+
+Discovered 154 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | ev | global | press.autos (main) | BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid |
+| 0.61 | ev | IN | press.autos India | 4 New Maruti Suzuki Hybrid & Electric Cars To Wait For In 2027 |
+| 0.55 | commercial | global | press.autos (main) | 300 XCMG autonomous, battery-swapping haul trucks get trucks to work |
+| 0.51 | suvs | IN | press.autos India | Mercedes-Benz Confirms 5 Launches At 2027 Auto Expo, New GLB To Debut |
+| 0.51 | suvs | IN | press.autos India | Mahindra Beacon Teased Again: Luxury Soft-Close Doors And Frameless Windows Confirmed |
+| 0.50 | ev | IN | press.autos India | Upcoming EV Launches 2027 – Hyundai, Mahindra, Tata, MG, Renault, JSW |
+| 0.50 | ev | IN | press.autos India | Mercedes-Benz to Showcase New GLB, AMG GT EV and Maybach S680 at Bharat Mobility Show 2027 |
+| 0.47 | motorcycles | IN | press.autos India | 125cc Motorcycle Sales Nov 2026 – Shine, Pulsar, Raider, Splendor, Glamour, Xtreme |
+
+By site: press.autos India 6, press.autos (main) 2
+By category: ev 4, suvs 2, commercial 1, motorcycles 1
+- drafted for **press.autos**: BMW iX5 60 xDrive range lifted to 734 km (456 mi) for 2027 model (WordPress ID 6453, 5 review notes)
+- drafted for **press.autos India**: Maruti Suzuki to unveil four hybrid and electric models in 2027 (WordPress ID 2223, 7 review notes)
+- model page update queued for **Mercedes-Benz GLB** (press.autos India): Mercedes-Benz Confirms 5 Launches At 2027 Auto Expo, New GLB To Debut
+- model page update queued for **Mahindra Beacon** (press.autos India): Mahindra Beacon Teased Again: Luxury Soft-Close Doors And Frameless Windows Confirmed
+- drafted for **press.autos India**: Hyundai Ioniq P joins wave of new electric SUVs in India 2027 (WordPress ID 2224, 7 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x3).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-29 21:56 UTC
 
 ## press.autos social sharing
@@ -552,36 +586,4 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 0 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-25 19:57 UTC
-
-Discovered 85 recent items, 6 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.52 | suvs | global | press.autos (main) | BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV |
-| 0.50 | motorcycles | IN | press.autos India | Next Gen Bajaj Pulsar 220F Launch In Early 2027 – TFT, Maps, USD |
-| 0.43 | reviews | global | press.autos (main) | A London Streetwear Brand Just Put Its Stamp On A One-Off Bentley Continental GT Speed |
-| 0.47 | commercial | IN | press.autos India | Isuzu maps India growth strategy, localisation push to open up opportunities for component makers |
-| 0.46 | suvs | IN | press.autos India | Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch |
-| 0.44 | suvs | IN | press.autos India | Mahindra Vision S Spotted Testing Again Ahead Of Launch |
-
-By site: press.autos India 4, press.autos (main) 2
-By category: suvs 3, motorcycles 1, reviews 1, commercial 1
-- drafted for **press.autos**: Rotterdam court upholds EU ban on BYD Ti 7 after JLR relief request denied (WordPress ID 6082, 8 review notes)
-- model page update queued for **Bajaj Pulsar 220F** (press.autos India) (new page created, pending): Next Gen Bajaj Pulsar 220F Launch In Early 2027 – TFT, Maps, USD
-- drafted for **press.autos**: Bentley Continental GT Speed gets exclusive Picante streetwear branding (WordPress ID 6084, 6 review notes)
-- skipped (no readable source): Isuzu maps India growth strategy, localisation push to open up opportunities for component makers
-- model page update queued for **Mahindra Beacon** (press.autos India): Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
