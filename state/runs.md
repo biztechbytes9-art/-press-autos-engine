@@ -1,4 +1,46 @@
 <!-- run -->
+# Run 2026-12-30 11:59 UTC
+
+Discovered 130 recent items, 19 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Sources not working: RushLane (failed (415)).
+Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.68 | ev | CN | press.autos (main) | Denza Z launched in China – fastest EV on Nürburgring, 1,604 PS, up to 409 km WLTP range, RM335k to RM844k |
+| 0.53 | ev | IN | press.autos India | Tata Safari EV Spied Without Camouflage for First Time |
+| 0.67 | ev | DE | press.autos (main) | Europe Is Finally Fixing One Of The Most Annoying Things About EV Charging |
+| 0.52 | trends | IN | press.autos India | Chinese juggernaut puts Japanese carmakers on the defensive |
+| 0.64 | ev | global | press.autos (main) | The Electric Porsche 718 Has A Debut Date, And Its Top Trim Will Be Called GTS |
+| 0.50 | suvs | IN | press.autos India | Toyota Fortuner’s New Rival? Hyundai’s Big 7-Seater SUV Spotted Testing! |
+| 0.59 | used-cars | global | press.autos (main) | Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate |
+| 0.47 | motorcycles | IN | press.autos India | RE 650 Twins Tripper Navigation Accessory Launched For Rs 4,750 |
+| 0.58 | motorsport | global | press.autos (main) | Red Bull details what caused Verstappen's mysterious issue in 2026 |
+| 0.46 | motorcycles | IN | press.autos India | Triumph Bonneville T40 Getting Tubeless Spoked Wheels Soon |
+| 0.58 | tech | US | press.autos (main) | Stellantis Pulls Out Of Two U.S. Battery Plants, Leaving Samsung SDI In Full Control |
+| 0.53 | trends | MY | press.autos (main) | Nov 2026 Malaysian vehicle sales down by 3.4% – MAA |
+| 0.53 | reviews | global | press.autos (main) | Porsche May Build A Modern 930 'Whaletail' With A PDK Manual: Report |
+| 0.50 | trends | MY | press.autos (main) | Malaysian fuel prices Dec 31-Jan 6, 2027 – no change; diesel at RM4.22, RON95 at RM3.37, RON97 at RM3.70 |
+
+By site: press.autos (main) 9, press.autos India 5
+By category: ev 4, trends 3, motorcycles 2, suvs 1, used-cars 1, motorsport 1, tech 1, reviews 1
+- drafted for **press.autos**: Denza Z launches in China with 1,604 PS powertrain and Nürburgring claim (WordPress ID 6456, 6 review notes)
+- drafted for **press.autos India**: Tata Safari EV spotted without camouflage ahead of Q1 2027 launch (WordPress ID 2229, 5 review notes)
+- skipped (no readable source): Europe Is Finally Fixing One Of The Most Annoying Things About EV Charging
+- skipped (no readable source): Chinese juggernaut puts Japanese carmakers on the defensive
+- skipped (no readable source): The Electric Porsche 718 Has A Debut Date, And Its Top Trim Will Be Called GTS
+- drafted for **press.autos**: Bugatti EB110 Super Sport auction in Paris set for €7‑8 million estimate (WordPress ID 6458, 4 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x2), motorsport.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-30 02:50 UTC
 
 Discovered 154 recent items, 10 candidate stories above score 0.45.
@@ -569,16 +611,6 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
 <!-- run -->
 # Run 2026-12-25 20:56 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-25 20:13 UTC
 
 ## press.autos social sharing
 
