@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-30 09:57 UTC
+
+**press.autos**: 11 pending engine drafts
+- BMW iX5 60 xDrive range lifted to 734 km (456 mi) for 2027 model: SEO 33/100
+- BMW iX3 outsells rivals, tops Europe luxury EV SUV sales in Q3 and November 2026: SEO 25/100
+- TQ Wuling Starlight EV bookings open in Malaysia with RM129,800 price: SEO 33/100
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 58/100
+- Ferrari electric hypercar hinted by Vietnam patent filing: SEO 58/100
+- Volkswagen ID. Up spotted in Germany, launch set for 2027 at €20,000: SEO 17/100
+- BYD Seagull price set at $10,000 as US Congress moves to ban Chinese vehicles: SEO 50/100
+- Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027: SEO 42/100
+- Electric BMW M3 prototype beats M4 GT4 EVO in Paul Ricard test: SEO 58/100
+- Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads: SEO 33/100
+- 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+- Hyundai Ioniq P joins wave of new electric SUVs in India 2027: SEO 67/100; did: 2 Wikimedia Commons photo(s) added with credits
+- Maruti Suzuki to unveil four hybrid and electric models in 2027: SEO 17/100
+- KTM 160 Duke price rises to Rs 1.93 lakh with quickshifter and 10‑year warranty: SEO 42/100
+- Tata Safari.ev spotted ahead of January launch: SEO 25/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-30 02:18 UTC
 
 **press.autos**: 10 pending engine drafts
@@ -634,27 +657,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-22 17:16 UTC
-
-**press.autos**: 33 pending engine drafts
-- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
-- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
-- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
-- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
-- Chevrolet Silverado EV price and range details for 2027 models: SEO 33/100
-- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
-- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
-- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
-- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
-- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
-- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
-- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
-- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
-- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
-- Rossi names Bezzecchi, Bagnaia and Acosta as favourites for 2027 MotoGP under 85: SEO 17/100
-**press.autos India**: 50 pending engine drafts
-
-Drafts checked this run: 15.
 
