@@ -1,4 +1,33 @@
 <!-- run -->
+# Run 2026-12-31 23:40 UTC
+
+Discovered 143 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.59 | ev | global | press.autos (main) | EV Charging Is Set To Improve In A Big Way In 2027. Here’s How |
+| 0.52 | trends | IN | press.autos India | EV Sales Rise Nearly 50% In Jan-Nov 2026, Competition To Heat Up |
+| 0.51 | trends | IN | press.autos India | Tata Car Sales Breakup Jan to Nov 2026 – Punch, Nexon Cross 2 Lakh, Sierra Overtakes Tiago |
+| 0.47 | ev | IN | press.autos India | Next-Gen Hyundai Creta Electric Spied Testing, Gets Pleos Connect, Boss Mode |
+| 0.46 | trends | IN | press.autos India | BYD India Sales Cross 8,500 Units In 2026 – Grows 38% |
+
+By site: press.autos India 4, press.autos (main) 1
+By category: trends 3, ev 2
+- skipped (no readable source): EV Charging Is Set To Improve In A Big Way In 2027. Here’s How
+- drafted for **press.autos India**: India EV registrations surge 48% to 3.21 million in Jan‑Nov 2026 (WordPress ID 2240, 7 review notes)
+- drafted for **press.autos India**: Tata Motors sales hit 709,835 units in India Jan‑Nov 2026 (WordPress ID 2241, 4 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), insideevs.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-31 21:35 UTC
 
 ## press.autos social sharing
@@ -603,14 +632,4 @@ By category: ev 1, motorcycles 1
 - drafted for **press.autos**: 2027 Nissan Leaf price rises as S+ trim is dropped (WordPress ID 6413, 5 review notes)
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-26 19:46 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 15 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
