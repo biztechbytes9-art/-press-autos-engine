@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-31 20:42 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-31 18:01 UTC
 
 Discovered 181 recent items, 11 candidate stories above score 0.45.
@@ -621,14 +631,4 @@ By category: trends 2, used-cars 1, motorcycles 1, suvs 1, ev 1
 - drafted for **press.autos India**: Tata Motors plans separate showrooms for Avinya premium range (WordPress ID 2186, 4 review notes)
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-26 18:26 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 15 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
