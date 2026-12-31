@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-31 00:09 UTC
+
+**press.autos**: 13 pending engine drafts
+**press.autos India**: 50 pending engine drafts
+- Hyundai Ioniq P joins wave of new electric SUVs in India 2027: SEO 67/100
+- KTM 160 Duke price rises to Rs 1.93 lakh with quickshifter and 10‑year warranty: SEO 42/100
+- Tata Safari.ev spotted ahead of January launch: SEO 25/100
+- Tata Avinya X electric SUV to debut at Feb 2027 Auto Expo with Rs 35‑40 lakh pri: SEO 33/100
+- Norton Manx R and Atlas set for India launch by January 2027: SEO 25/100
+- Norton Manx R and Atlas launch in India on 28 January 2027: SEO 25/100
+- India electric car sales double in November 2026 to 36,471 units: SEO 50/100
+- TVS Apache leads 150‑200 cc motorcycle sales in India in November 2026: SEO 8/100
+- JSU Motors hints at iCAUR V23 or Jaecoo J5 for early 2027 launch: SEO 17/100
+- Maruti Suzuki and Tata Motors to launch four compact SUVs under Rs 10 lakh: SEO 25/100
+- Hyundai IONIQ P electric SUV to debut in India on 16 January 2027: SEO 42/100
+- Triumph Tiger 1200 GT Pro launched in India at Rs 20.99 lakh: SEO 25/100
+- Maruti Suzuki announces 2027 model updates and new SUVs: SEO 17/100
+- Tata Motors plans separate showrooms for Avinya premium range: SEO 25/100
+- Toyota Innova Hycross Limo price announced at Rs 19.99 lakh ex‑showroom: SEO 50/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-30 23:18 UTC
 
 **press.autos**: 13 pending engine drafts
@@ -646,29 +669,6 @@ Drafts checked this run: 15.
 - Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
 - Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
 - Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
-**press.autos India**: 50 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-23 02:58 UTC
-
-**press.autos**: 34 pending engine drafts
-- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
-- Chevrolet Silverado EV price and range details for 2027 models: SEO 33/100
-- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
-- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
-- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
-- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
-- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
-- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
-- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
-- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
-- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
-- Cincinnati deploys two Gillig Low Floor electric buses: SEO 67/100
-- Toyota RAV4 Hybrid battery replacement can cost $2,500‑$9,000 outside warranty: SEO 33/100
-- Rimac Nevera production ends at 71 units, no successor planned: SEO 50/100
-- Mid-size SUV sales hit 80,198 units in November 2026, up 19.2% YoY: SEO 50/100
 **press.autos India**: 50 pending engine drafts
 
 Drafts checked this run: 15.
