@@ -1,4 +1,36 @@
 <!-- run -->
+# Run 2026-12-31 01:10 UTC
+
+Discovered 182 recent items, 6 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 31 items (1 searches ok, 2 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.58 | ev | ES | press.autos (main) | BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028 |
+| 0.53 | motorcycles | IN | press.autos India | Royal Enfield Interceptor 650, Continental GT 650 Get Tripper Navigation Accessory For Rs 4,750 |
+| 0.58 | suvs | US | press.autos (main) | Land Rover Recalls 15,000 Luxury SUVs Over A Rear Suspension Problem |
+| 0.51 | ev | IN | press.autos India | India’s EV market ends 2026 on a high, gears up for a tougher race in 2027 |
+| 0.45 | suvs | IN | press.autos India | Renault Triber Turbo CNG Launch in January 2027: Twin CNG Tanks, 100 PS Turbo Engine Expected |
+| 0.41 | trends | IN | press.autos India | Skoda, VW Sales Breakup Nov 2026 – Kylaq, Slavia, Kushaq, Taigun, Virtus, Kodiaq |
+
+By site: press.autos India 4, press.autos (main) 2
+By category: ev 2, suvs 2, motorcycles 1, trends 1
+- drafted for **press.autos**: BYD to install up to 300 Flash Charging stations in Spain by 2028 (WordPress ID 6464, 3 review notes)
+- drafted for **press.autos India**: Royal Enfield Tripper Navigation accessory launches for Rs 4,750 (WordPress ID 2231, 4 review notes)
+- skipped (no readable source): Land Rover Recalls 15,000 Luxury SUVs Over A Rear Suspension Problem
+- skipped (no readable source): India’s EV market ends 2026 on a high, gears up for a tougher race in 2027
+- drafted for **press.autos India**: Skoda Kylaq outsells VW India lineup by 1,177 units in November 2026 (WordPress ID 2233, 7 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-30 23:18 UTC
 
 ## press.autos social sharing
@@ -591,31 +623,6 @@ By category: ev 3, motorcycles 2
 - model page update queued for **Hyundai Ioniq P** (press.autos India): Hyundai Ioniq P Interior Caught On Test Revealing New Details
 
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-26 00:00 UTC
-
-Discovered 67 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (1 searches ok, 3 failed, 3 skipped: time limit).
-Room left today: press.autos 7, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.58 | trends | CN | press.autos (main) | China Records 10.8 Million Vehicle Recalls In 2026, Tesla Accounts For 53 Percent |
-| 0.37 | suvs | IN | press.autos India | Mahindra Vision S Spotted Testing Again Ahead Of Launch |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: trends 1, suvs 1
-- skipped (no readable source): China Records 10.8 Million Vehicle Recalls In 2026, Tesla Accounts For 53 Percent
-- drafted for **press.autos India**: Mahindra Vision S spotted in camouflage ahead of 2027 launch (WordPress ID 2164, 4 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
 
 Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
