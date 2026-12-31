@@ -1,4 +1,39 @@
 <!-- run -->
+# Run 2026-12-31 18:01 UTC
+
+Discovered 181 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 27 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | motorsport | global | press.autos (main) | "We are against time": Why Cadillac had to stop thinking long term |
+| 0.63 | ev | IN | press.autos India | BYD Sealion 7 Dynamic Price Increased By Rs 1 Lakh From January 2027 |
+| 0.60 | motorcycles | global | press.autos (main) | Honda's Electric Trials Motorcycle Experiment Is Starting To Pay Off In A Big Way |
+| 0.60 | suvs | IN | press.autos India | Renault Triber CNG To Be Launched In January 2027 |
+| 0.58 | used-cars | US | press.autos (main) | Sales of new electric vehicles dropped in Massachusetts in 2026 , but used EVs soared |
+| 0.55 | trends | IN | press.autos India | EV Sales Rise Nearly 50% In Jan-Nov 2026, Competition To Heat Up |
+| 0.53 | trends | IN | press.autos India | Tata Car Sales Breakup Jan to Nov 2026 – Punch, Nexon Cross 2 Lakh, Sierra Overtakes Tiago |
+| 0.52 | ev | IN | press.autos India | Next-Gen Hyundai Creta Electric Spied Testing, Gets Pleos Connect, Boss Mode |
+| 0.50 | trends | IN | press.autos India | BYD India Sales Cross 8,500 Units In 2026 – Grows 38% |
+| 0.48 | suvs | IN | press.autos India | Upcoming Tata Curvv i-CNG Spied Before 2027 Launch – Details |
+
+By site: press.autos India 7, press.autos (main) 3
+By category: trends 3, ev 2, suvs 2, motorsport 1, motorcycles 1, used-cars 1
+- drafted for **press.autos**: Cadillac Formula 1 team under pressure to deliver short‑term results (WordPress ID 6466, 2 review notes)
+- drafted for **press.autos India**: BYD Sealion 7 price rises to Rs 42.90 lakh from January 2027 (WordPress ID 2236, 4 review notes)
+- skipped (no readable source): Honda's Electric Trials Motorcycle Experiment Is Starting To Pay Off In A Big Way
+- drafted for **press.autos India**: Renault Triber CNG version to launch in January 2027 (WordPress ID 2238, 5 review notes)
+
+Source pages that couldn't be read: autosport.com (HTTP 403 x1), gaadiwaadi.com (too little text (paywall or bot check?) x2), moneycontrol.com (HTTP 403 x1), motorsport.com (HTTP 403 x1), rideapart.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-31 09:27 UTC
 
 Discovered 121 recent items, 13 candidate stories above score 0.45.
@@ -596,36 +631,4 @@ Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 15 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-26 13:07 UTC
-
-Discovered 59 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.58 | suvs | IN | press.autos India | Kia Sonet Crosses 6 Lakh Sales Milestone in India: Automatic Variants Account for 23% of Total Sales! |
-| 0.58 | motorsport | global | press.autos (main) | F1 2026 recap: Williams fails to deliver |
-| 0.56 | tech | IN | press.autos India | Mahindra EV Can Slow Down For Potholes – Says Anand Mahindra In New Year Address |
-| 0.55 | trends | IN | press.autos India | CNG Car Sales November 2026: Volumes Surge 21% To 1.14 Lakh Units |
-| 0.53 | motorcycles | IN | press.autos India | TVS’ Norton Bikes To Officially Launch In India Next Month – 3 Models Incoming? |
-| 0.50 | ev | IN | press.autos India | Hyundai Ioniq P Interior Spied Ahead of January 2027 Launch, Gets New Pleos Infotainment System |
-| 0.47 | suvs | IN | press.autos India | New Chery SUV Patented In India – Likely To Be Based On Tivoli |
-
-By site: press.autos India 6, press.autos (main) 1
-By category: suvs 2, motorsport 1, tech 1, trends 1, motorcycles 1, ev 1
-- model page update queued for **Kia Sonet** (press.autos India): Kia Sonet Crosses 6 Lakh Sales Milestone in India: Automatic Variants Account for 23% of Total Sales!
-- drafted for **press.autos**: Williams finishes ninth in 2026 Formula One drivers' championship with 16 points (WordPress ID 6384, 4 review notes)
-- drafted for **press.autos India**: Mahindra XEV 9e STILUXE gets SixthSense Drive to slow for potholes (WordPress ID 2167, 9 review notes)
-- drafted for **press.autos India**: CNG car sales in India rise 21.4% to 114,467 units in November 2026 (WordPress ID 2168, 7 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1), motorsport.com (HTTP 403 x1).
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
