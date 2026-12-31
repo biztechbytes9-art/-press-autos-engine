@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2026-12-31 15:48 UTC
+
+**press.autos**: 14 pending engine drafts
+- BYD to install up to 300 Flash Charging stations in Spain by 2028: SEO 25/100
+- Denza Z launches in China with 1,604 PS powertrain and Nürburgring claim: SEO 58/100
+- Bugatti EB110 Super Sport auction in Paris set for €7‑8 million estimate: SEO 50/100
+- BMW iX5 60 xDrive range lifted to 734 km (456 mi) for 2027 model: SEO 33/100
+- BMW iX3 outsells rivals, tops Europe luxury EV SUV sales in Q3 and November 2026: SEO 25/100
+- TQ Wuling Starlight EV bookings open in Malaysia with RM129,800 price: SEO 33/100
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 58/100
+- Ferrari electric hypercar hinted by Vietnam patent filing: SEO 58/100
+- Volkswagen ID. Up spotted in Germany, launch set for 2027 at €20,000: SEO 17/100
+- BYD Seagull price set at $10,000 as US Congress moves to ban Chinese vehicles: SEO 50/100
+- Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027: SEO 42/100
+- Electric BMW M3 prototype beats M4 GT4 EVO in Paul Ricard test: SEO 58/100
+- Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads: SEO 33/100
+- 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+- Skoda Kylaq outsells VW India lineup by 1,177 units in November 2026: SEO 33/100
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2026-12-31 07:28 UTC
 
 **press.autos**: 14 pending engine drafts
@@ -649,27 +672,4 @@ Drafts checked this run: 15.
 - press.autos India: skipped (HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', po)
 
 Drafts checked this run: 0.
-
-<!-- run -->
-# Assistant 2026-12-23 18:15 UTC
-
-**press.autos**: 38 pending engine drafts
-- KTM November 2026 sales fall 11.26% to 9,761 units: SEO 58/100
-- VinFast VF 8 SUV gets free DrgnFly e‑bike and charger from $40,400: SEO 17/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
-- Chevrolet Silverado EV price and range details for 2027 models: SEO 42/100
-- Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh): SEO 25/100
-- Porsche 718 Boxster EV reveal set for 23 February 2027: SEO 50/100
-- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
-- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
-- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100; did: 2 Wikimedia Commons photo(s) added with credits
-- Jaguar launches special handling kit for classic E‑Type from £4,996: SEO 17/100
-- Aston Martin Dreadnought unveiled for 2027 Dakar Rally entry: SEO 58/100
-- EV registrations in Canada rise 46.5% in Q3 2026: SEO 17/100
-- Audi plans rugged SUV for North America on Scout Motors platform: SEO 42/100
-- Peugeot e‑T16 hyper hatch rumored to enter production: SEO 25/100
-**press.autos India**: 50 pending engine drafts
-
-Drafts checked this run: 15.
 
