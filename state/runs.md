@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2026-12-31 21:05 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2026-12-31 20:42 UTC
 
 ## press.autos social sharing
@@ -603,32 +613,4 @@ Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 15 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-26 18:59 UTC
-
-Discovered 79 recent items, 8 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 9, press.autos India 2. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.53 | used-cars | US | press.autos (main) | Why 2003-2004 Ford Mustang SVT Cobras Are Rising In Value |
-| 0.51 | trends | IN | press.autos India | 2027 Maruti Car Launches – Fronx, WagonR, YMC, Y43, G Vitara, Jimny |
-| 0.48 | trends | IN | press.autos India | Tata Motors Planning Separate Showrooms for Premium Cars, Could Follow Maruti’s Nexa-Arena Strategy |
-| 0.48 | motorcycles | IN | press.autos India | TVS’ Norton Bikes To Officially Launch In India Next Month – 3 Models Incoming? |
-| 0.46 | suvs | IN | press.autos India | New Chery SUV Patented In India – Likely To Be Based On Tivoli |
-| 0.46 | ev | IN | press.autos India | Hyundai Ioniq P Interior Spied Ahead of January 2027 Launch, Gets New Pleos Infotainment System |
-
-By site: press.autos India 5, press.autos (main) 1
-By category: trends 2, used-cars 1, motorcycles 1, suvs 1, ev 1
-- drafted for **press.autos**: 2003‑2004 Ford Mustang SVT Cobra value to hit $44,000 in 2027 (WordPress ID 6410, 7 review notes)
-- drafted for **press.autos India**: Maruti Suzuki announces 2027 model updates and new SUVs (WordPress ID 2185, 7 review notes)
-- drafted for **press.autos India**: Tata Motors plans separate showrooms for Avinya premium range (WordPress ID 2186, 4 review notes)
-
-Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
 
