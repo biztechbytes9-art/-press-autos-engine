@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2027-01-01 21:01 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2027-01-01 16:46 UTC
 
 Discovered 106 recent items, 11 candidate stories above score 0.45.
@@ -625,33 +635,4 @@ Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 15 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-27 13:19 UTC
-
-Discovered 65 recent items, 9 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.59 | suvs | IN | press.autos India | Maruti And Tata To Launch 4 New Compact SUVs Under Rs. 10 Lakh |
-| 0.53 | trends | IN | press.autos India | Toyota Sales Breakup Nov 2026 – Hyryder Leads, Innova Crysta Overtakes Hycross |
-| 0.51 | suvs | IN | press.autos India | Toyota Planning 3 New SUVs For India Including Next-Gen Fortuner |
-| 0.50 | suvs | IN | press.autos India | Hyundai Creta And Kia Seltos To Get Strong-Hybrid Engines In 2027 |
-| 0.50 | suvs | IN | press.autos India | JSW Motors Hints At Second Car Launch – Will It Be Jaecoo J5 Or iCAUR V23? |
-| 0.48 | suvs | IN | press.autos India | 5+ New 6- & 7-Seaters Likely Arriving In 2027 In India |
-
-By site: press.autos India 6
-By category: suvs 5, trends 1
-- drafted for **press.autos India**: Maruti Suzuki and Tata Motors to launch four compact SUVs under Rs 10 lakh (WordPress ID 2195, 5 review notes)
-- drafted for **press.autos**: Toyota domestic sales dip 15.96% in November 2026 as Hyryder leads (WordPress ID 6416, 5 review notes)
-
-Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
