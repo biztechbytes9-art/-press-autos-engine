@@ -1,4 +1,14 @@
 <!-- run -->
+# Run 2027-01-01 21:51 UTC
+
+## press.autos social sharing
+
+- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
+- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
+### press.autos: 0 stories in the last 30 h
+### press.autos India: 0 stories in the last 30 h
+
+<!-- run -->
 # Run 2027-01-01 21:29 UTC
 
 ## press.autos social sharing
@@ -611,28 +621,4 @@ Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 15 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-27 18:55 UTC
-
-Discovered 68 recent items, 5 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Sources not working: RushLane (failed (415)).
-Room left today: press.autos 9, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.63 | ev | CN | press.autos (main) | BYD is bringing 1,500 kW flash charging to China’s coldest highways |
-| 0.50 | suvs | IN | press.autos India | Toyota Planning 3 New SUVs For India Including Next-Gen Fortuner |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: ev 1, suvs 1
-- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
-- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
