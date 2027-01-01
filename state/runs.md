@@ -1,4 +1,35 @@
 <!-- run -->
+# Run 2027-01-01 06:58 UTC
+
+Discovered 120 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 9.
+GDELT: 11 items (1 searches ok, 3 failed, 3 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.71 | trends | IN | press.autos India | India passenger vehicle sales cross 50 lakh for first time in 2026 , EV demand jumps 89 pc |
+| 0.61 | suvs | MY | press.autos (main) | Proton X30 name confirmed for AMA02 – all we know about “Malaysia’s Global SUV” before Jan launch |
+| 0.65 | trends | IN | press.autos India | Kia India 2026 Annual Sales Hit Record 3.31 Lakh Units – Up 18% |
+| 0.63 | trends | IN | press.autos India | Hyundai India Sales Dec 2026 Up 8.65% – Annual Sales Cross 8.24 Lakh, Highest Ever |
+| 0.63 | suvs | IN | press.autos India | Mahindra&#039;s SUV sales surge 23% in December to hit 62,612 units |
+| 0.55 | ev | IN | press.autos India | Upcoming 7-Seater Electric & Hybrid SUVs In 2027 In India |
+| 0.53 | trends | IN | press.autos India | Cars Discontinued In 2026 Calendar Year – Maruti, VW, MG, Tata |
+
+By site: press.autos India 6, press.autos (main) 1
+By category: trends 4, suvs 2, ev 1
+- drafted for **press.autos India**: India passenger vehicle registrations top 53.74 lakh in 2026, EV demand jumps 88.8% (WordPress ID 2243, 2 review notes)
+- drafted for **press.autos**: Proton X30 name confirmed ahead of January 2027 launch in Malaysia (WordPress ID 6470, 6 review notes)
+- drafted for **press.autos India**: Kia India sales hit record 330,842 units in 2026, up 18% (WordPress ID 2244, 3 review notes)
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1), moneycontrol.com (HTTP 403 x1).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2026-12-31 23:40 UTC
 
 Discovered 143 recent items, 6 candidate stories above score 0.45.
@@ -610,26 +641,4 @@ By category: used-cars 1
 Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-26 23:41 UTC
-
-Discovered 76 recent items, 2 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 7.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 8, press.autos India 0. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | ev | US | press.autos (main) | Nissan Just Killed Its Cheapest And Longest-Range Leaf |
-| 0.50 | motorcycles | IN | press.autos India | TVS’ Norton Bikes To Officially Launch In India Next Month – 3 Models Incoming? |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: ev 1, motorcycles 1
-- drafted for **press.autos**: 2027 Nissan Leaf price rises as S+ trim is dropped (WordPress ID 6413, 5 review notes)
-
-Drafted this run: 1. Paid AI spend today: $0.00 (free models cost $0).
 
