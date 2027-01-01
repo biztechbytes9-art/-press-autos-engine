@@ -1,4 +1,38 @@
 <!-- run -->
+# Run 2027-01-01 23:39 UTC
+
+Discovered 94 recent items, 10 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 8, press.autos India 2. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.53 | tech | global | press.autos (main) | GM Envisions A Steering Wheel With Interchangeable Controls |
+| 0.53 | trends | IN | press.autos India | Skoda Records Its Highest-Ever Sales In 2026 With 77,172 Units |
+| 0.52 | trends | IN | press.autos India | Royal Enfield Posts Record Monthly Sales Of 1.51 Lakh Units In Dec 2026 |
+| 0.52 | trends | IN | press.autos India | Maruti Suzuki Sales Drop 19% In Dec, Annual Sales Hit New Record |
+| 0.52 | suvs | IN | press.autos India | New Gen Hyundai Creta Global Debut In H1 – India Launch Soon After? |
+| 0.52 | trends | IN | press.autos India | Tata Car Sales Dec 2026 Up 17% – Nexon, Punch Cross 2.3 Lakh Each In 2026 |
+| 0.50 | trends | IN | press.autos India | Honda Car Sales Dec 2026 Up 8.42% – Alpha Electric SUV Gets Encouraging Initial Response |
+| 0.48 | trends | IN | press.autos India | Toyota India Sales Dec 2026 Nears 35k – Annual Sales 3.59 Lakh |
+| 0.47 | trends | IN | press.autos India | Maruti Suzuki eyes double-digit growth in Q4 as bookings top 2 lakh units |
+
+By site: press.autos India 8, press.autos (main) 1
+By category: trends 7, tech 1, suvs 1
+- skipped (no readable source): GM Envisions A Steering Wheel With Interchangeable Controls
+- drafted for **press.autos India**: Skoda India sales hit record 77,172 units in 2026 (WordPress ID 2248, 2 review notes)
+- drafted for **press.autos**: New gen Hyundai Creta to debut globally in H1 2027 (WordPress ID 6475, 10 review notes)
+- skipped (no readable source): Maruti Suzuki eyes double-digit growth in Q4 as bookings top 2 lakh units
+
+Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x2), gaadiwaadi.com (too little text (paywall or bot check?) x1), motor1.com (HTTP 403 x1).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2027-01-01 21:51 UTC
 
 ## press.autos social sharing
@@ -610,15 +644,5 @@ Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 - Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
 - Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
 ### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
-
-<!-- run -->
-# Run 2026-12-27 19:12 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 15 stories in the last 30 h
 ### press.autos India: 0 stories in the last 30 h
 
