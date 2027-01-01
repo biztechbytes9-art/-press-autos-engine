@@ -1,4 +1,41 @@
 <!-- run -->
+# Run 2027-01-01 16:46 UTC
+
+Discovered 106 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
+Room left today: press.autos 9, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.64 | trends | IN | press.autos India | India’s PV sales race past 5 million in 2026; Maruti’s supply woes help Mahindra, Tata narrow gap in December |
+| 0.64 | ev | global | press.autos (main) | BMW's iX3 Won This EV Range Test. But The Mercedes GLC Came Surprisingly Close |
+| 0.60 | trends | IN | press.autos India | Hero MotoCorp Sales Dec 2026 Up 19% To 5.45 Lakh Units – Vida EV Sales Jump 133% |
+| 0.62 | ev | US | press.autos (main) | Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch |
+| 0.60 | ev | IN | press.autos India | Honda Car Sales Dec 2026 Up 8.42% – Alpha Electric SUV Gets Encouraging Initial Response |
+| 0.59 | tech | US | press.autos (main) | Stellantis Is Selling Its Entire Stake In An Indiana Battery Venture For $812 Million |
+| 0.59 | trends | IN | press.autos India | Maruti Suzuki Sales Drop 19% In Dec, Annual Sales Hit New Record |
+| 0.58 | trends | IN | press.autos India | Toyota India Sales Dec 2026 Nears 35k – Annual Sales 3.59 Lakh |
+| 0.57 | motorcycles | IN | press.autos India | Royal Enfield Posts Record Monthly Sales Of 1.51 Lakh Units In Dec 2026 |
+| 0.57 | trends | IN | press.autos India | Maruti Suzuki eyes double-digit growth in Q4 as bookings top 2 lakh units |
+| 0.57 | trends | IN | press.autos India | Skoda Records Its Highest-Ever Sales In 2026 With 77,172 Units |
+
+By site: press.autos India 8, press.autos (main) 3
+By category: trends 6, ev 3, tech 1, motorcycles 1
+- drafted for **press.autos India**: India passenger vehicle sales exceed 5 million in 2026 (WordPress ID 2245, 9 review notes)
+- skipped (no readable source): BMW's iX3 Won This EV Range Test. But The Mercedes GLC Came Surprisingly Close
+- drafted for **press.autos India**: Hero MotoCorp December 2026 sales rise 19.31% to 5.44 lakh units (WordPress ID 2246, 4 review notes)
+- skipped (no readable source): Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch
+- drafted for **press.autos**: Stellantis sells 49% StarPlus Energy stake to Samsung SDI for $812 million (WordPress ID 6472, 5 review notes)
+
+Source pages that couldn't be read: insideevs.com (HTTP 403 x2).
+
+Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2027-01-01 06:58 UTC
 
 Discovered 120 recent items, 10 candidate stories above score 0.45.
@@ -617,28 +654,4 @@ By category: suvs 5, trends 1
 Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x1).
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-27 05:43 UTC
-
-Discovered 48 recent items, 1 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 4 failed, 3 skipped: time limit).
-Sources not working: RushLane (failed (415)), GaadiWaadi (failed (415)).
-Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.54 | used-cars | IN | press.autos India | Pre-owned luxury car market feels the heat of India-EU FTA as buyers defer purchase |
-
-By site: press.autos India 1
-By category: used-cars 1
-- skipped (no readable source): Pre-owned luxury car market feels the heat of India-EU FTA as buyers defer purchase
-
-Source pages that couldn't be read: auto.economictimes.indiatimes.com (too little text (paywall or bot check?) x1).
-
-Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
 
