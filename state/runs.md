@@ -1,4 +1,34 @@
 <!-- run -->
+# Run 2027-01-02 13:43 UTC
+
+Discovered 66 recent items, 11 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Sources not working: RushLane (failed (415)).
+Room left today: press.autos 10, press.autos India 4. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.65 | ev | CN | press.autos (main) | The Chinese Government Is Bringing Back Subsidies To Combat Slowing EV Sales |
+| 0.61 | trends | IN | press.autos India | Tata Motors Sells 7.8 Lakh Cars In 2026, EV Sales Cross 1.5 Lakh Units |
+| 0.60 | tech | CN | press.autos (main) | BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks |
+| 0.57 | trends | IN | press.autos India | Renault India Sales Grow 26.9% In 2026, New Duster Drives Volumes |
+| 0.58 | motorsport | global | press.autos (main) | Valtteri Bottas: Cadillac reliability failures cost me 50% of the season |
+| 0.56 | trends | IN | press.autos India | Hyundai Posts Record 8.24 Lakh Sales In 2026 – Creta, Venue, Exter, Aura |
+| 0.56 | trends | IN | press.autos India | Toyota Clocks Over 3.91 Lakh Sales In 2026 Amid Major Product Push |
+| 0.54 | trends | IN | press.autos India | Three New Car Brands Set to Enter India in 2027: BMW Alpina, Genesis and Tata Avinya |
+
+By site: press.autos India 5, press.autos (main) 3
+By category: trends 5, ev 1, tech 1, motorsport 1
+- waiting: press.autos — HTTPSConnectionPool(host='press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+- waiting: press.autos India — HTTPSConnectionPool(host='india.press.autos', port=443): Max retries exceeded with url: /wp-json/wp/v2/users/me?context=edit (Caused by NewConnectionError("HTTPSConnection(host='india.press.autos', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) Stories for it are kept and retried next run.
+
+Drafted this run: 0. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2027-01-02 06:12 UTC
 
 Discovered 67 recent items, 8 candidate stories above score 0.45.
@@ -643,27 +673,4 @@ By category: suvs 3, trends 2, motorcycles 2, evs 1, reviews 1
 - drafted for **press.autos**: Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027 (WordPress ID 6430, 4 review notes)
 
 Drafted this run: 3. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-27 23:55 UTC
-
-Discovered 70 recent items, 4 candidate stories above score 0.45.
-Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 8.
-GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
-Room left today: press.autos 9, press.autos India 5. Spend today: $0.00.
-AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
-
-### Chosen by triage
-
-| Score | Category | Country | Would go to | Story |
-| --- | --- | --- | --- | --- |
-| 0.64 | ev | global | press.autos (main) | New electric BMW M3 proves to be quicker than BMW M4 GT4 [video] |
-| 0.46 | ev | IN | press.autos India | JSW Motors Hints At Second Car Launch – Will It Be Jaecoo J5 Or iCAUR V23? |
-
-By site: press.autos (main) 1, press.autos India 1
-By category: ev 2
-- drafted for **press.autos**: Electric BMW M3 prototype beats M4 GT4 EVO in Paul Ricard test (WordPress ID 6425, 5 review notes)
-- drafted for **press.autos India**: JSU Motors hints at iCAUR V23 or Jaecoo J5 for early 2027 launch (WordPress ID 2197, 5 review notes)
-
-Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
 
