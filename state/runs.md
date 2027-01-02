@@ -1,4 +1,35 @@
 <!-- run -->
+# Run 2027-01-02 06:12 UTC
+
+Discovered 67 recent items, 8 candidate stories above score 0.45.
+Sources working: Toyota USA pressroom 20, Toyota product news 20, Electrek 150, InsideEVs 20, Motor1 20, Carscoops 20, Paul Tan Malaysia 20, RideApart 20, Asphalt & Rubber 25, Motorsport.com 50, Autosport 50, RushLane 8, GaadiWaadi 8, MotorBeam 15, Motoroids 10, ET Auto 10.
+GDELT: 0 items (0 searches ok, 3 failed, 4 skipped: time limit).
+Room left today: press.autos 10, press.autos India 6. Spend today: $0.00.
+AI models available: gemini-flash-lite, groq-qwen, groq-gpt-oss, gemini-flash.
+
+### Chosen by triage
+
+| Score | Category | Country | Would go to | Story |
+| --- | --- | --- | --- | --- |
+| 0.66 | ev | IN | press.autos India | Tata Safari EV Launch on January 13: 75kWh Battery, Triple Screens and More Expected |
+| 0.60 | trends | IN | press.autos India | TVS Motor Sales Dec 2026 Up 27% To 4.22 Lakh – Electric 2W Sales Jump 83% |
+| 0.58 | trends | IN | press.autos India | Mahindra Registers Its Highest Ever Yearly SUV Sales In 2026 |
+| 0.57 | trends | IN | press.autos India | Tata Motors Sells 7.8 Lakh Cars In 2026, EV Sales Cross 1.5 Lakh Units |
+| 0.51 | trends | IN | press.autos India | Kia Garners Over 3.30 Lakh Sales In 2026, Seltos Sales Grow By 83% |
+| 0.49 | trends | IN | press.autos India | Nissan Ends 2026 With Its Best Monthly Sales In A Decade |
+| 0.45 | suvs | IN | press.autos India | 2027 Maruti WagonR Facelift Spied – Bigger Touchscreen, Improved Crashworthiness Expected |
+
+By site: press.autos India 7
+By category: trends 5, ev 1, suvs 1
+- model page update queued for **Tata Safari EV** (press.autos India): Tata Safari EV Launch on January 13: 75kWh Battery, Triple Screens and More Expected
+- drafted for **press.autos India**: TVS motor sales December 2026 jump 27% to 4.22 lakh units (WordPress ID 2251, 3 review notes)
+- drafted for **press.autos India**: Mahindra SUV sales hit record 63,466 units in 2026 (WordPress ID 2252, 3 review notes)
+
+Source pages that couldn't be read: gaadiwaadi.com (too little text (paywall or bot check?) x2).
+
+Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
+
+<!-- run -->
 # Run 2027-01-01 23:39 UTC
 
 Discovered 94 recent items, 10 candidate stories above score 0.45.
@@ -635,14 +666,4 @@ By category: ev 2
 - drafted for **press.autos India**: JSU Motors hints at iCAUR V23 or Jaecoo J5 for early 2027 launch (WordPress ID 2197, 5 review notes)
 
 Drafted this run: 2. Paid AI spend today: $0.00 (free models cost $0).
-
-<!-- run -->
-# Run 2026-12-27 20:12 UTC
-
-## press.autos social sharing
-
-- Instagram: not set up yet (secrets IG_USER_ID, IG_ACCESS_TOKEN)
-- Pinterest: not set up yet (secrets PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN)
-### press.autos: 0 stories in the last 30 h
-### press.autos India: 0 stories in the last 30 h
 
