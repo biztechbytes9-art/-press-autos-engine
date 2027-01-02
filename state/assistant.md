@@ -1,4 +1,27 @@
 <!-- run -->
+# Assistant 2027-01-02 08:34 UTC
+
+**press.autos**: 18 pending engine drafts
+- New gen Hyundai Creta to debut globally in H1 2027: SEO 67/100
+- Proton X30 name confirmed ahead of January 2027 launch in Malaysia: SEO 50/100
+- Stellantis sells 49% StarPlus Energy stake to Samsung SDI for $812 million: SEO 33/100
+- Cadillac Formula 1 team under pressure to deliver short‑term results: SEO 33/100
+- BYD to install up to 300 Flash Charging stations in Spain by 2028: SEO 25/100
+- Denza Z launches in China with 1,604 PS powertrain and Nürburgring claim: SEO 58/100
+- Bugatti EB110 Super Sport auction in Paris set for €7‑8 million estimate: SEO 50/100
+- BMW iX5 60 xDrive range lifted to 734 km (456 mi) for 2027 model: SEO 33/100
+- BMW iX3 outsells rivals, tops Europe luxury EV SUV sales in Q3 and November 2026: SEO 25/100
+- TQ Wuling Starlight EV bookings open in Malaysia with RM129,800 price: SEO 33/100
+- 2027 Nissan Leaf price rises as S+ trim is dropped: SEO 58/100
+- Ferrari electric hypercar hinted by Vietnam patent filing: SEO 58/100
+- Volkswagen ID. Up spotted in Germany, launch set for 2027 at €20,000: SEO 17/100
+- BYD Seagull price set at $10,000 as US Congress moves to ban Chinese vehicles: SEO 50/100
+- Chery QQ5 unveiled as next EV in revived QQ series, China launch early 2027: SEO 42/100
+**press.autos India**: 50 pending engine drafts
+
+Drafts checked this run: 15.
+
+<!-- run -->
 # Assistant 2027-01-02 01:43 UTC
 
 **press.autos**: 18 pending engine drafts
@@ -629,29 +652,6 @@ Drafts checked this run: 15.
 
 <!-- run -->
 # Assistant 2026-12-25 11:09 UTC
-
-**press.autos**: 43 pending engine drafts
-- BMW i3 battery architecture cuts weight with foam‑bonded round cells: SEO 33/100
-- Manuel Gonzalez joins Trackhouse Racing on Aprilia RS‑GP27 for 2027 MotoGP: SEO 17/100
-- Honda HRC Civic Type R confirmed for production, Tokyo showcase Jan 2027: SEO 42/100
-- Slate Auto electric pickup starts production in Indiana with $24,950 price: SEO 50/100
-- TVS Ronin dominates 205‑340cc motorcycle segment with 39.89% share in November 2: SEO 8/100
-- Volkswagen ID. Tiguan gets 90 kWh battery, 443‑mile range: SEO 33/100
-- Volkswagen Polo sedan in Africa receives 2‑star Global NCAP safety rating: SEO 42/100
-- VinFast VF 8 SUV gets free DrgnFly e‑bike and charger from $40,400: SEO 17/100
-- KTM November 2026 sales fall 11.26% to 9,761 units: SEO 58/100
-- Nio ET5 Touring unveiled in China with prices from 278,800 yuan: SEO 58/100
-- Chevrolet Silverado EV price and range details for 2027 models: SEO 42/100
-- Norton Manx R First Edition priced at £50,000 (≈ Rs 59.32 lakh): SEO 25/100
-- Porsche 718 Boxster EV reveal set for 23 February 2027: SEO 50/100
-- Geely E5 Canada shipment tops 1,000 units without price announcement: SEO 42/100
-- Zeekr 009 Grand launched in China with 925 PS and 720 km range: SEO 58/100
-**press.autos India**: 50 pending engine drafts
-
-Drafts checked this run: 15.
-
-<!-- run -->
-# Assistant 2026-12-25 03:26 UTC
 
 **press.autos**: 43 pending engine drafts
 - BMW i3 battery architecture cuts weight with foam‑bonded round cells: SEO 33/100
